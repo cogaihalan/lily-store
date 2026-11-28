@@ -1,6 +1,6 @@
 export const IMAGE_BASE_URL = "https://img.rentzy.vn";
 export const INSTAGRAM_URL = "https://www.instagram.com/tiemdonhahelenn";
-export const ITEMS_PER_PAGE = 18;
+export const ITEMS_PER_PAGE = 9;
 
 export function getImageUrl(path?: string | null): string {
   if (!path) return "";
