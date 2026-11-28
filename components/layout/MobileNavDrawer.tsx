@@ -7,7 +7,6 @@ import {
   ChevronRight,
   Menu,
   Search,
-  Shirt,
   Sparkles,
   X,
 } from "lucide-react";
@@ -260,16 +259,6 @@ export function MobileNavDrawer({ open, onClose }: MobileNavDrawerProps) {
               </div>
             )}
           </div>
-
-          {/* Phối đồ theo dịp */}
-          <Link
-            href="/phoi-do"
-            onClick={onClose}
-            className="flex min-h-12 w-full items-center gap-2 border-b border-pink-border/80 font-display text-sm font-bold text-pink-text transition-colors hover:text-pink-primary"
-          >
-            <Shirt className="h-4 w-4 text-pink-primary" />
-            Phối đồ theo dịp
-          </Link>
 
           {/* Thanh lý */}
           <button
