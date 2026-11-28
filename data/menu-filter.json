@@ -1,0 +1,4231 @@
+{
+  "categories": [
+      {
+          "id": 1,
+          "code": "Pant",
+          "name": "Quần",
+          "parentId": 102,
+          "path": "1",
+          "logoUrl": "/product/aab85843-40fb-4dfa-a1a2-3b98334b8659.jfif",
+          "description": "",
+          "order": 5
+      },
+      {
+          "id": 3,
+          "code": "Long pant",
+          "name": "Quần Dài",
+          "parentId": 1,
+          "path": "1/3",
+          "logoUrl": "/product/5f305f87-6b9f-49d9-beb8-e2f677240eb0.jfif",
+          "description": "",
+          "order": 2
+      },
+      {
+          "id": 5,
+          "code": "Short pant",
+          "name": "Quần Ngắn/ Shorts",
+          "parentId": 1,
+          "path": "1/5",
+          "logoUrl": "/product/5e27ea4a-d77e-4e63-ae41-60a083dc2ae2.jfif",
+          "description": "",
+          "order": 1
+      },
+      {
+          "id": 50,
+          "code": "Capri pants",
+          "name": "Quần Lửng",
+          "parentId": 1,
+          "path": "1/50",
+          "logoUrl": "/product/efd0bff7-e680-4e13-bbb1-54b35382be28.jpg",
+          "order": 3
+      },
+      {
+          "id": 80,
+          "code": "Quần Tây",
+          "name": "Quần Tây",
+          "parentId": 1,
+          "path": "1/80",
+          "logoUrl": "/product/9e0714cf-984e-4274-9035-bd5bae604758.jpg"
+      },
+      {
+          "id": 95,
+          "code": "JEANS",
+          "name": "Quần Jean/ Denim",
+          "parentId": 1,
+          "path": "1/95",
+          "logoUrl": "/product/84856227-8dd5-4c08-8764-4a25bd621063.jpg"
+      },
+      {
+          "id": 102,
+          "code": "Trang Phục",
+          "name": "Trang Phục",
+          "path": "102"
+      },
+      {
+          "id": 2,
+          "code": "Skirt",
+          "name": "Chân váy",
+          "parentId": 102,
+          "path": "2",
+          "logoUrl": "/product/56d9b06e-681f-440e-bae5-50eee9a8c69c.jfif",
+          "description": "",
+          "order": 4
+      },
+      {
+          "id": 20,
+          "code": "Midi skirt",
+          "name": "Chân váy midi",
+          "parentId": 2,
+          "path": "2/20",
+          "logoUrl": "/product/cbd660fc-d563-4619-8f55-a4a78dad6fb8.jpeg",
+          "order": 4
+      },
+      {
+          "id": 21,
+          "code": "Pencil skirt",
+          "name": "Chân váy bút chì",
+          "parentId": 2,
+          "path": "2/21",
+          "logoUrl": "/product/32e19763-f1ea-4760-b5ee-6e85f44360f1.png",
+          "order": 1
+      },
+      {
+          "id": 4,
+          "code": "Mini skirt",
+          "name": "Chân váy ngắn",
+          "parentId": 2,
+          "path": "2/4",
+          "order": 2
+      },
+      {
+          "id": 6,
+          "code": "Maxi skirt",
+          "name": "Chân váy maxi",
+          "parentId": 2,
+          "path": "2/6",
+          "logoUrl": "/product/4bc7c8e2-2716-4be5-b76a-c1637fd6f17d.jfif",
+          "description": "",
+          "order": 3
+      },
+      {
+          "id": 69,
+          "code": "Chân váy đuôi cá",
+          "name": "Chân váy đuôi cá",
+          "parentId": 2,
+          "path": "2/69",
+          "logoUrl": "/product/1a67156d-e705-4439-8945-41a1c83c2483.png"
+      },
+      {
+          "id": 31,
+          "code": "Bikini",
+          "name": "Đồ bơi",
+          "parentId": 102,
+          "path": "31",
+          "logoUrl": "/product/39e77d87-c498-47a4-a00e-d8e38a32d70d.png",
+          "order": 8
+      },
+      {
+          "id": 32,
+          "code": "Two pieces",
+          "name": "Đồ bơi 2 mảnh",
+          "parentId": 31,
+          "path": "31/32",
+          "logoUrl": "/product/9fa8eead-fd64-4ca5-b8cc-b24e753da8a9.png",
+          "order": 1
+      },
+      {
+          "id": 33,
+          "code": "Monokini",
+          "name": "Đồ bơi liền",
+          "parentId": 31,
+          "path": "31/33",
+          "logoUrl": "/product/b1c39170-f177-4b08-b082-c888936d1d49.png",
+          "order": 2
+      },
+      {
+          "id": 58,
+          "code": "Bikini set",
+          "name": "Set đồ bơi",
+          "parentId": 31,
+          "path": "31/58",
+          "logoUrl": "/product/95f6ce71-7692-4045-a5cb-d57046d9f919.jpg",
+          "order": 4
+      },
+      {
+          "id": 35,
+          "code": " Overalls",
+          "name": "Đồ liền thân",
+          "parentId": 102,
+          "path": "35",
+          "logoUrl": "/product/d36c109f-10bf-454e-9b25-567f742e2d13.png",
+          "order": 7
+      },
+      {
+          "id": 36,
+          "code": "Jumpsuit",
+          "name": "Jumpsuit",
+          "parentId": 35,
+          "path": "35/36",
+          "logoUrl": "/product/65247aea-bd56-4120-aa84-968dddd225cb.png",
+          "order": 1
+      },
+      {
+          "id": 38,
+          "code": "Set",
+          "name": "Set bộ",
+          "parentId": 102,
+          "path": "38",
+          "logoUrl": "/product/540dc81f-8c52-4ad0-b7e0-3da1c4c7989a.png",
+          "order": 6
+      },
+      {
+          "id": 51,
+          "code": "Vest set",
+          "name": "Set vest + váy",
+          "parentId": 38,
+          "path": "38/51",
+          "logoUrl": "/product/438b0700-4e9b-41e3-958a-293a61998e7e.jpg",
+          "order": 1
+      },
+      {
+          "id": 52,
+          "code": "Dress set",
+          "name": "Set đầm",
+          "parentId": 38,
+          "path": "38/52",
+          "logoUrl": "/product/cfd141f0-9476-4c27-90c2-5b1d1f6afdf7.jpg",
+          "order": 2
+      },
+      {
+          "id": 53,
+          "code": "Other set",
+          "name": "Set khác",
+          "parentId": 38,
+          "path": "38/53",
+          "logoUrl": "/product/45583983-0183-43f1-b47a-646674b80e82.jpg",
+          "order": 3
+      },
+      {
+          "id": 66,
+          "code": "Set áo váy",
+          "name": "Set áo váy",
+          "parentId": 38,
+          "path": "38/66",
+          "logoUrl": "/product/66b47915-2282-4407-a72e-67b04c9a0757.png",
+          "description": "Sét áo và chân váy"
+      },
+      {
+          "id": 70,
+          "code": "Set Vest",
+          "name": "Set Vest + quần",
+          "parentId": 38,
+          "path": "38/70",
+          "logoUrl": "/product/d1e11448-873c-4ebd-87ef-89ad65906de0.jpg"
+      },
+      {
+          "id": 87,
+          "code": "Set áo quần",
+          "name": "Set áo quần",
+          "parentId": 38,
+          "path": "38/87",
+          "logoUrl": "/product/c076582c-22e5-40c1-a63e-835791682600.png"
+      },
+      {
+          "id": 39,
+          "code": "Accessories",
+          "name": "Phụ kiện",
+          "path": "39",
+          "logoUrl": "/product/a5ee961e-4fc0-4ed4-bb0f-ba626327eab2.png",
+          "order": 10
+      },
+      {
+          "id": 40,
+          "code": "Other accessories",
+          "name": "Phụ kiện khác",
+          "parentId": 39,
+          "path": "39/40",
+          "logoUrl": "/product/fdbd292e-49df-4904-a78c-5b5d0c732cc0.png",
+          "order": 3
+      },
+      {
+          "id": 42,
+          "code": "Hat - Cap",
+          "name": "Mũ - nón - mấn",
+          "parentId": 39,
+          "path": "39/42",
+          "logoUrl": "/product/3db356e1-dc2b-42ce-a921-c563c1afa45a.jpg",
+          "description": "",
+          "order": 2
+      },
+      {
+          "id": 43,
+          "code": "Jewelry",
+          "name": "Trang sức",
+          "parentId": 39,
+          "path": "39/43",
+          "logoUrl": "/product/2361ba50-1dd7-4e91-9bce-8ba8546aa043.png",
+          "order": 1
+      },
+      {
+          "id": 41,
+          "code": "Ao dai",
+          "name": "Áo dài/ Đồ truyền thống",
+          "parentId": 102,
+          "path": "41",
+          "logoUrl": "/product/6d7e7954-565a-4ebf-958f-95912bea1d46.png",
+          "order": 11
+      },
+      {
+          "id": 72,
+          "code": "Áo dài suông",
+          "name": "Áo dài suông",
+          "parentId": 41,
+          "path": "41/72",
+          "logoUrl": "/product/0bab86f7-f863-4229-8f5c-9498381adab3.png"
+      },
+      {
+          "id": 73,
+          "code": "Áo dài ôm",
+          "name": "Áo dài ôm",
+          "parentId": 41,
+          "path": "41/73",
+          "logoUrl": "/product/3b258c89-9cb2-4548-81fd-7c02f89435e5.jpg"
+      },
+      {
+          "id": 75,
+          "code": "Traditional Set",
+          "name": "Set bộ truyền thống",
+          "parentId": 41,
+          "path": "41/75",
+          "logoUrl": "/product/72dc2006-d585-410d-929a-57c845e3cd63.png"
+      },
+      {
+          "id": 54,
+          "code": "Maternity clothes",
+          "name": "Đồ bầu",
+          "parentId": 102,
+          "path": "54",
+          "logoUrl": "/product/a8492f30-f377-41fe-a879-32d5bfc8fd66.jpg",
+          "order": 12
+      },
+      {
+          "id": 76,
+          "code": "Đầm bầu dài",
+          "name": "Đầm bầu dài",
+          "parentId": 54,
+          "path": "54/76",
+          "logoUrl": "/product/6a2c6f8d-c3b5-4c7d-93ac-d2cc2adb04f5.png"
+      },
+      {
+          "id": 77,
+          "code": "Đầm bầu ngắn",
+          "name": "Đầm bầu ngắn",
+          "parentId": 54,
+          "path": "54/77",
+          "logoUrl": "/product/4e4b19df-071e-4bd5-8113-2dc36e55fa33.png"
+      },
+      {
+          "id": 78,
+          "code": "Đầm bầu midi",
+          "name": "Đầm bầu midi",
+          "parentId": 54,
+          "path": "54/78",
+          "logoUrl": "/product/54ea1f14-c64f-4f0f-a6a0-cee936779fdb.png"
+      },
+      {
+          "id": 55,
+          "code": "Shoes - Sandal",
+          "name": "Giày dép",
+          "path": "55",
+          "logoUrl": "/product/1d9a897f-c879-4c6d-8ebe-fd51d13faa8b.jpg",
+          "order": 13
+      },
+      {
+          "id": 7,
+          "code": "Dress",
+          "name": "Đầm/ Váy",
+          "parentId": 102,
+          "path": "7",
+          "logoUrl": "/product/765df86e-845b-46d6-9755-65b01e95ffe3.jfif",
+          "description": "",
+          "order": 1
+      },
+      {
+          "id": 100,
+          "code": "Đầm maxi",
+          "name": "Đầm maxi",
+          "parentId": 7,
+          "path": "7/100",
+          "logoUrl": "/product/aa4e7ebc-0b16-40c6-8d3d-c5f576aa6236.jpg"
+      },
+      {
+          "id": 12,
+          "code": "Cocktail dress",
+          "name": "Đầm ngắn",
+          "parentId": 7,
+          "path": "7/12",
+          "logoUrl": "/product/a17e6170-6588-432a-a0d4-b70baa82ba14.jfif",
+          "order": 3
+      },
+      {
+          "id": 67,
+          "code": "Đầm ngắn body ",
+          "name": "Đầm ngắn body ",
+          "parentId": 12,
+          "path": "7/12/67",
+          "logoUrl": "/product/c0058dca-67ce-4771-8f1f-cc4db53723fc.png"
+      },
+      {
+          "id": 17,
+          "code": "Midi dress",
+          "name": "Đầm midi",
+          "parentId": 7,
+          "path": "7/17",
+          "logoUrl": "/product/b8c57432-4aa6-4842-8d18-c20fe126327f.jfif",
+          "order": 4
+      },
+      {
+          "id": 84,
+          "code": "Đầm midi bồng/xoè",
+          "name": "Đầm midi bồng/xoè",
+          "parentId": 17,
+          "path": "7/17/84",
+          "logoUrl": "/product/d7ee1c25-a966-4172-ada1-225bf44310e8.png"
+      },
+      {
+          "id": 18,
+          "code": "Maxi dress",
+          "name": "Đầm dài",
+          "parentId": 7,
+          "path": "7/18",
+          "logoUrl": "/product/f49097c4-3632-418d-bb0f-f1bb703ffae9.jfif",
+          "order": 2
+      },
+      {
+          "id": 92,
+          "code": "Đầm dài bồng/xoè",
+          "name": "Đầm dài bồng/xoè",
+          "parentId": 18,
+          "path": "7/18/92",
+          "logoUrl": "/product/5b72a031-ec84-48ec-8541-de466a540ea5.png"
+      },
+      {
+          "id": 93,
+          "code": "Đầm ......",
+          "name": "Đầm......",
+          "parentId": 18,
+          "path": "7/18/93",
+          "logoUrl": "/product/5c3e898e-57b7-4865-af51-a9299bb1f281.png"
+      },
+      {
+          "id": 94,
+          "code": "Đầm dạ hội",
+          "name": "Đầm dạ hội",
+          "parentId": 18,
+          "path": "7/18/94",
+          "logoUrl": "/product/51cedb38-33fa-4696-b60b-d598fb7ff155.png"
+      },
+      {
+          "id": 19,
+          "code": "Black tie",
+          "name": "Đầm dạ hội",
+          "parentId": 7,
+          "path": "7/19",
+          "logoUrl": "/product/2bc2221b-eb80-4ca4-881f-7220ace85188.jfif",
+          "order": 1
+      },
+      {
+          "id": 25,
+          "code": "Bodycon dress",
+          "name": "Đầm bodycon",
+          "parentId": 7,
+          "path": "7/25",
+          "logoUrl": "/product/9a3e1a2d-8590-4d01-8711-35a8758f0d26.png",
+          "order": 5
+      },
+      {
+          "id": 8,
+          "code": "Top",
+          "name": "Áo",
+          "parentId": 102,
+          "path": "8",
+          "logoUrl": "/product/ecf6f2c9-9585-4a75-af48-75948855aa6a.jfif",
+          "description": "",
+          "order": 2
+      },
+      {
+          "id": 10,
+          "code": "Blouse",
+          "name": "Áo sơ mi",
+          "parentId": 8,
+          "path": "8/10",
+          "logoUrl": "/product/0a3acfed-a7b1-4144-b7ce-fd21b062b26e.jfif",
+          "order": 4
+      },
+      {
+          "id": 101,
+          "code": "Áo bra",
+          "name": "Áo bra",
+          "parentId": 8,
+          "path": "8/101",
+          "logoUrl": "/product/1263120c-9295-470c-87ae-7d45aa5ce31d.jpg"
+      },
+      {
+          "id": 103,
+          "code": "Áo bodysuit",
+          "name": "Áo bodysuit",
+          "parentId": 8,
+          "path": "8/103",
+          "logoUrl": "/product/88c2dc65-5abd-4236-a8dc-32dba2d4d901.jpg"
+      },
+      {
+          "id": 11,
+          "code": "T-shirt",
+          "name": "Áo thun",
+          "parentId": 8,
+          "path": "8/11",
+          "logoUrl": "/product/a3ed1dbd-453c-493a-9be1-ae6cff0d4f3e.jfif",
+          "order": 3
+      },
+      {
+          "id": 22,
+          "code": "Fashion top",
+          "name": "Áo kiểu",
+          "parentId": 8,
+          "path": "8/22",
+          "logoUrl": "/product/d7c4dfb3-e274-493a-b0aa-b2fdf6d6400c.png",
+          "order": 1
+      },
+      {
+          "id": 23,
+          "code": "Sexy top",
+          "name": "Áo hai dây",
+          "parentId": 8,
+          "path": "8/23",
+          "logoUrl": "/product/f0e572b5-53a2-42f8-a711-69a05d268222.png",
+          "order": 5
+      },
+      {
+          "id": 49,
+          "code": "Croptop",
+          "name": "Áo croptop",
+          "parentId": 8,
+          "path": "8/49",
+          "logoUrl": "/product/b372402c-c3ad-4d93-a4bc-16f296f5ac49.jpg",
+          "order": 2
+      },
+      {
+          "id": 64,
+          "code": "Corset",
+          "name": "Áo Corset",
+          "parentId": 8,
+          "path": "8/64",
+          "logoUrl": "/product/4a018f2a-256f-45dc-a888-935c951de8ee.jpg",
+          "description": "Áo corset có lưng dây đan"
+      },
+      {
+          "id": 9,
+          "code": "Outerwear",
+          "name": "Áo khoác",
+          "parentId": 102,
+          "path": "9",
+          "logoUrl": "/product/d13b363c-31c4-4e8a-af1e-6520138f4af8.jfif",
+          "description": "",
+          "order": 3
+      },
+      {
+          "id": 13,
+          "code": "Jeans - Leather - Bomber jacket ",
+          "name": "Áo jeans - Áo da - Áo bomber",
+          "parentId": 9,
+          "path": "9/13",
+          "logoUrl": "/product/68508021-44b0-4d8b-a561-ccab9fdb3b2c.jfif",
+          "order": 3
+      },
+      {
+          "id": 14,
+          "code": "Cardigan",
+          "name": "Áo len - Cardigan",
+          "parentId": 9,
+          "path": "9/14",
+          "logoUrl": "/product/bc035f6c-df1b-47a9-bf40-9ad59a5eb276.jfif",
+          "order": 4
+      },
+      {
+          "id": 15,
+          "code": "Fur coat",
+          "name": "Áo lông",
+          "parentId": 9,
+          "path": "9/15",
+          "logoUrl": "/product/7d406693-c881-40d8-a151-1d1c7472c784.jfif",
+          "order": 5
+      },
+      {
+          "id": 24,
+          "code": "Vest - Blazer - Waistcoat",
+          "name": "Áo Vest - Blazer - Ghi lê",
+          "parentId": 9,
+          "path": "9/24",
+          "logoUrl": "/product/19923da4-5eb1-4e10-86c4-2d922c1ae8d9.png",
+          "order": 1
+      },
+      {
+          "id": 62,
+          "code": "Cape",
+          "name": "Áo choàng",
+          "parentId": 9,
+          "path": "9/62",
+          "logoUrl": "/product/c30f810a-fe5c-4015-856c-b0527b41fc76.jpg"
+      }
+  ],
+  "brands": [
+      {
+          "id": 440,
+          "name": " XCESSMODE",
+          "description": "Slow fashion sort of love.",
+          "logo": "/product/31cc7a0b-8b7e-4f3a-b4c6-c4edecb87611.png",
+          "isEnabled": true
+      },
+      {
+          "id": 466,
+          "name": "aaia.stusios",
+          "description": "Based in Ho Chi Minh City",
+          "logo": "/product/7eb530a7-146b-47da-adc7-511e23cfe54b.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 470,
+          "name": "AEVA Atelier",
+          "description": "Design and Fashion",
+          "logo": "/product/c801e369-abef-48a3-bae7-01953ffa19ba.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 496,
+          "name": "Aiai Studio",
+          "description": "Feeling good, dressing better",
+          "logo": "/product/e7a482cb-05c7-4d50-b3f0-bd0300d4f449.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 116,
+          "name": "Angeletta",
+          "description": "Thương hiệu thiết kế thời trang cao cấp",
+          "logo": "/product/d7e4c197-69b2-413f-8686-01ecaf084a10.png",
+          "isEnabled": true
+      },
+      {
+          "id": 166,
+          "name": "Ayserkris",
+          "description": "Based on Ha Noi",
+          "logo": "/product/f8caebe6-6735-4c16-a00e-4d5bdf8668ae.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 471,
+          "name": "Balmsóu",
+          "description": "Ig @balmsou_official",
+          "logo": "/product/73e2b9c5-849d-4563-b495-232e5a573040.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 151,
+          "name": "Bandage Dress",
+          "description": "Thời trang nữ US & UK & BANDAGE CAO CẤP",
+          "logo": "/product/fa4c7a3f-980a-492d-acf1-51c444ee396a.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 355,
+          "name": "BARC.GARMENT",
+          "description": "Embellishment Yourself !",
+          "logo": "/product/18695240-7be8-439c-8e86-a339105096ba.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 174,
+          "name": "Beloved",
+          "description": "Based on HN",
+          "logo": "/product/7338d8da-e0a6-435d-b864-12deb341db22.png",
+          "isEnabled": true
+      },
+      {
+          "id": 507,
+          "name": "BIGENA",
+          "description": "Thank you for being part of our journey",
+          "logo": "/product/fedf6647-de97-479e-8c49-7d0cce4750be.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 388,
+          "name": "BONJOUR",
+          "description": "CONTEMPORARY - ELEGANT - CHARISMATIC\nhttps://www.facebook.com/bonjourindanang",
+          "logo": "/product/0809fb16-d278-4c8b-9658-7807b4d9afcc.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 172,
+          "name": "BUPBES",
+          "description": "Based on Sai Gon. \nHotline: 0944994582\n",
+          "logo": "/product/818676f4-fe0b-4c84-8baa-1774e9acecb8.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 310,
+          "name": "BY JENNY",
+          "description": "BY JENNY - Thiết kế & Thời trang",
+          "logo": "/product/a8a9149a-2704-4289-97b3-23be7f058502.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 126,
+          "name": "BYDI",
+          "description": "BYDI - đồng hành và tôn vinh vẻ đẹp của Nàng. Hotline 0867767576",
+          "logo": "/product/2407ae57-6477-4c65-b144-31edf3f7c95d.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 389,
+          "name": "Calissandra Atelier",
+          "description": "Where Elegance Meets Artistry \nhttps://www.facebook.com/calissandra.atelier\n",
+          "logo": "/product/7d53efeb-3957-4f95-b144-ceb5b051203e.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 129,
+          "name": "Calista De Minh Thanh",
+          "description": "Bất kì ai cũng có thể trở nên toả sáng, \nhãy để Calista giúp bạn làm điều đó.",
+          "logo": "/product/6d3d82d6-80d7-4f9d-9ea1-c2ae6c165f10.png",
+          "isEnabled": true
+      },
+      {
+          "id": 6,
+          "name": "CHATS / CDAM",
+          "description": "Chats - A creative Vietnamese fashion brand founded in Hanoi, designed by Cuong Dam. C.Dam - made of you!",
+          "logo": "/product/205f6ae9-b803-41bf-a233-90505fb59e0d.jpeg",
+          "isEnabled": true
+      },
+      {
+          "id": 444,
+          "name": "CHEN",
+          "description": "A Vietnamese fashion house rooted in Elegance and Sensuality",
+          "logo": "/product/ce807773-2ae1-41d4-8643-ea1b0dd0385c.png",
+          "isEnabled": true
+      },
+      {
+          "id": 474,
+          "name": "CHÉRIEON",
+          "description": "Chérieon\nWorldwide Shipping",
+          "isEnabled": true
+      },
+      {
+          "id": 508,
+          "name": "COCO COUTURE",
+          "description": "STORE: 174/40 Đặng Văn Ngữ, Phường Phú Nhuận\n(Hoặc lối vào tại 281/39/16 Lê Văn Sỹ, Phường Tân Sơn Hòa)\n0345670379 ( SMS - ZaLo )\n",
+          "logo": "/product/f7f8de8c-5bc5-455f-82be-91b4354705bb.jpeg",
+          "isEnabled": true
+      },
+      {
+          "id": 77,
+          "name": "COCO SIN",
+          "description": "COCOSIN is Vietnamese fashion brand based in Ho Chi Minh since 2012. We offer splendidly trendy clothes for women with affordable price.",
+          "logo": "/product/a893373c-1438-4b83-b8c7-77d2b9c5c941.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 503,
+          "name": "DAHLIA ATELIER",
+          "description": "WORLDWIDE SHIPPING \nHotline: (+84) 969 546 944\nShipping from HCM City, Vietnam",
+          "logo": "/product/459777ab-15cb-43db-8732-3fe53f802f96.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 456,
+          "name": "Daisy and Rose",
+          "description": "Daisy.n.Rose\n•high-end tailor house\n•founded in 2016",
+          "logo": "/product/b7e8facd-7100-49c3-8fa7-9ed46459880d.png",
+          "isEnabled": true
+      },
+      {
+          "id": 17,
+          "name": "Darling Diva",
+          "description": "Darling Diva nơi bạn tìm thấy sự quyến rũ của chính mình",
+          "logo": "/product/b1ef0791-a78a-409c-b494-bf1412e2eb4f.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 111,
+          "name": "Das La Vie",
+          "description": "Design & tayloring measurements - limmited stock",
+          "logo": "/product/69abfcbb-0220-45bf-ba1b-4ebfe0793bd3.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 97,
+          "name": "DATT",
+          "description": "Thương hiệu thiết kế thời trang cao cấp.\nHotline: 0961919998",
+          "logo": "/product/e174b14b-febb-4d55-84db-9bb82e0ab143.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 15,
+          "name": "De Nio",
+          "description": "Women's Clothing.\nHotline: 0915935838\nStore HCM: 0964830411",
+          "logo": "/product/0d2c323b-5356-424c-839a-42ec509c1f77.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 16,
+          "name": "DEAR JOSÉ",
+          "description": "Shop: www.dearjose.com\nCustomer Service: +84 79 845 0679\nStore: 0901437569",
+          "logo": "/product/3c1421f0-4389-4c0a-9955-6918cf96d8eb.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 326,
+          "name": "December Chris ",
+          "description": "We aim to redefine minimal and classy fashion for confident-independent-sophisticated women.",
+          "logo": "/product/20c8d237-2565-4de8-99d4-1067c021ecd3.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 484,
+          "name": "DELICIAE",
+          "description": "Worldwide shipping",
+          "logo": "/product/0565a558-06c6-4ad3-94d1-251b9c1e775c.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 458,
+          "name": "DER MOND",
+          "description": "Empowering you with the beauty of WISDOM and CHARM in our CLASSIC design",
+          "logo": "/product/a4f5c4ee-26a7-44fc-b8b8-f78b147eae98.png",
+          "isEnabled": true
+      },
+      {
+          "id": 487,
+          "name": "Dési Studio",
+          "description": "My soul in your choice",
+          "logo": "/product/12170bd2-1987-4204-9a65-a2f48c6d503c.png",
+          "isEnabled": true
+      },
+      {
+          "id": 473,
+          "name": "DeTHEIA",
+          "description": "DeTHEIA Store:\n• 77 Ba Trieu street, Cua Nam ward, Ha Noi \n• May 10 Store, 95 Bach Dang street, Hong Bang ward, Hai Phong City, Viet Nam\n• 1st floor/196 Nguyen Dinh Chieu street, Xuan Hoa ward, Ho Chi Minh City, Viet Nam\nHotline: +84 91 663 11 88",
+          "isEnabled": true
+      },
+      {
+          "id": 505,
+          "name": "DEZUS",
+          "description": "Thiết kế và thời trang",
+          "logo": "/product/9cbbeede-3707-4ac5-ae22-9ab57f3188da.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 479,
+          "name": "DINS Swimwear",
+          "description": "Swimwear Store",
+          "logo": "/product/431716b2-a9c6-421f-9d62-0afd6ad117c4.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 340,
+          "name": "DOUBLEBIZZ",
+          "description": "doublebizz2022@gmail.com for more collaboration",
+          "logo": "/product/8cdb0ffd-3787-47e6-a84e-90f349525713.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 486,
+          "name": "Du Nhiên",
+          "description": "Du Nhiên tự hào là đơn vị trẻ tiên phong đưa “tơ tằm truyền thống Việt Nam” ứng dụng vào đời sống hiện đại.",
+          "logo": "/product/b4511fc4-6b9b-4568-b58d-26596007ea18.jpeg",
+          "isEnabled": true
+      },
+      {
+          "id": 448,
+          "name": "Dune De Label",
+          "description": "Bikini ~ Swimwear ~ Ready to wear",
+          "logo": "/product/f0c1a5ef-2c6f-42e0-b5f4-2d9ab5a55e07.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 445,
+          "name": "DUU.STU",
+          "description": " Lazy but chic",
+          "logo": "/product/d1c0eca3-5eaa-49ee-a82b-795479254764.png",
+          "isEnabled": true
+      },
+      {
+          "id": 265,
+          "name": "ĐING ĐANG",
+          "description": "ĐING ĐANG - Nơi những xúc cảm xưa– nay gặp gỡ, những rung động hoài niệm cùng bản thể tự do bất quy tắc giao thoa",
+          "logo": "/product/62a0389e-f3a5-427f-bd06-dbb2ce8651c9.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 269,
+          "name": "EDINI",
+          "description": "EDINI - Ra đời để sắp xếp lại những giá trị và tôn vinh tinh thần “indie” trong mỗi cô gái hiện đại",
+          "logo": "/product/3938f142-9248-4d5a-b125-b15e65caebcd.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 483,
+          "name": "em.MAD",
+          "description": "Based in Hanoi\n",
+          "logo": "/product/a691e91c-5ba6-4f85-9d25-46da3baf8ab9.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 469,
+          "name": "EMPAL",
+          "description": "Design and Fashion",
+          "logo": "/product/cbde74dc-2545-46e8-ac14-512cda334381.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 511,
+          "name": "ENKA VIỆT NAM",
+          "description": "ENKA không chỉ là brand thời trang, mà còn là người bạn đồng hành trong mọi phiên bản của nàng",
+          "logo": "/product/0f3fc576-c09f-4096-92f0-9bf1b2b4b8e4.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 23,
+          "name": "ERYS STUDIO",
+          "description": "Elegance with a hint of sexiness, simplicity without banality, ERYS is doubtlessly a flawless reflection of modern women – young, stubborn but still immensely attractive with full of confidence.",
+          "logo": "/product/3b756f29-c84b-4eac-81e7-310db40794bb.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 213,
+          "name": "ESTHER",
+          "description": "Quần áo (Thương hiệu)",
+          "logo": "/product/e15f0547-d518-4371-9b52-6d4e1c012644.jpeg",
+          "isEnabled": true
+      },
+      {
+          "id": 337,
+          "name": "ESTHER STUDIOS",
+          "description": "You’re becoming who you are meant to be….",
+          "logo": "/product/fcb3d5b0-6bd8-474c-a5ef-681bea0b8c70.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 161,
+          "name": "FANCì CLUB",
+          "description": "VIETNAM BASED\nHotline: 075283991/ 0706540868",
+          "logo": "/product/a37c4443-2b5b-4c36-b303-98070f2b63b7.png",
+          "isEnabled": true
+      },
+      {
+          "id": 472,
+          "name": "FEIIN Atelier",
+          "description": "Based in HCM",
+          "logo": "/product/8ebd532e-5ba9-4970-908f-05da5cf5c578.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 409,
+          "name": "Felixx Brand ",
+          "description": "Felixx Brand ",
+          "logo": "/product/622bd5c5-5863-407d-9114-101d0097477b.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 377,
+          "name": "FENG Atelier ",
+          "description": "Gió bên hiên nhà Maison LONG",
+          "logo": "/product/458b8c45-6374-4fda-a6c2-3d74fbbe9633.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 510,
+          "name": "FIND YA WINGS",
+          "description": "Thiết kế nội địa Trung",
+          "logo": "/product/84b88f63-51e1-4cbb-bc15-cd9c37df07aa.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 322,
+          "name": "Firefly Studio",
+          "description": "Firefly Studio",
+          "logo": "/product/5645603f-68e5-40ba-bee0-230ff998acfd.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 83,
+          "name": "GIANA",
+          "description": "Girl at heart.\nDiscover the world of #GIANA\nHotline: 0934192345",
+          "logo": "/product/a1c5ee10-7c44-4584-9cd3-a1e23d826b16.png",
+          "isEnabled": true
+      },
+      {
+          "id": 481,
+          "name": "GILL BABY",
+          "description": "JOIN OUR TRENDY CLUB!",
+          "logo": "/product/0c291319-5e7b-4411-ad7d-84577686be3b.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 26,
+          "name": "Glamdoll",
+          "description": "Fashion for girls by girl",
+          "logo": "/product/faf51c79-f2ec-4ed2-a6e4-9be4829b5755.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 443,
+          "name": "Glossy Club",
+          "description": "Glossy Club",
+          "logo": "/product/de61ce4b-ae6f-408c-99d0-d2fb2a17ed22.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 110,
+          "name": "H2B à La Mode",
+          "description": "Thương hiệu thời trang thiết kế cao cấp.\nHotline: 0779958916",
+          "logo": "/product/ea5cf4cc-d74d-40dd-9217-01d99dd56766.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 262,
+          "name": "HA VU",
+          "description": "HA VU - Thiết kế & Thời trang",
+          "logo": "/product/3cda8b9f-bf8b-4b0c-8814-cc99e1b670e5.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 352,
+          "name": "Hangkao",
+          "description": "Cửa hàng quần áo",
+          "logo": "/product/cedc37d4-e6ec-457b-b5a9-4567f192bf0b.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 494,
+          "name": "HEBE Design",
+          "description": " HEBE stands for stylish glamorous fashion",
+          "logo": "/product/13b0fcba-f3eb-408f-aa4a-a19091b8e707.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 499,
+          "name": "HEIDI HN",
+          "description": "A sense of glamor",
+          "logo": "/product/fbb812f0-5abe-441b-82e8-4b8ac59f1014.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 425,
+          "name": "Huelleyhuelley",
+          "description": "Worldwide Shipping\n",
+          "logo": "/product/6c440b1d-9d76-49b3-9381-9919693407d2.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 196,
+          "name": "HUELLEYROSE",
+          "description": "@huelleyrose\nCửa hàng quần áo",
+          "logo": "/product/6e4e490b-37b0-48f4-9177-1be28a91a32b.jpeg",
+          "isEnabled": true
+      },
+      {
+          "id": 80,
+          "name": "Huong Boutique",
+          "description": "Định hướng phong cách thời trang.",
+          "logo": "/product/d2a23b14-e184-4610-bb9d-5f1d436e700c.JPG",
+          "isEnabled": true
+      },
+      {
+          "id": 286,
+          "name": "IAMCOCO",
+          "description": "IAMCOCO - Quần áo",
+          "logo": "/product/c428c51a-ab72-4929-9609-d222f046a37c.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 321,
+          "name": "ibiboss__",
+          "description": "ibiboss__",
+          "logo": "/product/3ec7b4b5-0306-401c-90cc-8bd4e8258744.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 370,
+          "name": "iebikinis",
+          "description": "Handcrafted one by one\nHotline:  0835699993",
+          "isEnabled": true
+      },
+      {
+          "id": 282,
+          "name": "INTO.EIGHT",
+          "description": "INTO.EIGHT - Trang phục & quần áo",
+          "logo": "/product/67fb23b1-be22-48ae-a56f-79d40e7c3c8e.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 380,
+          "name": "JENNIE CHOO / JC de JC",
+          "description": "Forever an extra-ordinary princess",
+          "logo": "/product/cee66997-e0c8-4713-b0cd-c053f0b43537.jpeg",
+          "isEnabled": true
+      },
+      {
+          "id": 490,
+          "name": "JEOR",
+          "description": "Fashion that feels - fashion that gives",
+          "logo": "/product/5d12585e-b2e6-4c4d-ad95-1acd61c3d921.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 254,
+          "name": "JIRENE",
+          "description": "JIRENE - Thiết kế & Thời trang",
+          "logo": "/product/d3d8a427-0bea-44e8-8639-396f61de54b4.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 500,
+          "name": "JOLIE LADY",
+          "description": "Thiết kế & Thời Trang",
+          "logo": "/product/37bb5b3a-9905-4b34-b5fd-83526b6f52f3.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 268,
+          "name": "Joséphine ",
+          "description": "Joséphine  - Thiết kế & Thời trang",
+          "logo": "/product/519d90e2-ed8e-4306-aa73-98ef6e8d2d09.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 171,
+          "name": "JUBIN STUDIO",
+          "description": "Vẻ đẹp thanh lịch, sắc sảo cùng tinh thần chủ động, phóng khoáng cho các cô gái, Jubin ra đời với những thiết kế tối giản nhưng vẫn ấn tượng trong từng chi tiết",
+          "logo": "/product/2296e7ce-4948-4a3e-8e82-39c6e5230a41.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 115,
+          "name": "K CLOSET",
+          "description": "K CLOSET là thương hiệu thời trang thiết kế Việt dành cho phái đẹp. K CLOSET mang đến tinh thần thiết kế: \"Nữ tính, thanh lịch, tinh tế và sang trọng.\"",
+          "logo": "/product/723c4c6f-aefc-4b9c-8c4f-e06632302e00.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 489,
+          "name": "KAD Design",
+          "description": "KAD BRAND - Nơi chiếc váy kể câu chuyện của nàng.",
+          "logo": "/product/a920308c-c082-4c39-84c0-36da9cb3f5de.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 36,
+          "name": "KAMOSET",
+          "description": "We're KAMOSET, an online Women's Designer Clothing store. We elevate your inside-out beauty. Let be your own muse.",
+          "logo": "/product/027b253b-090f-4837-b489-20609a84a5e9.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 193,
+          "name": "KEIRA TONG",
+          "description": "Launched in September 2022, Keira Tong is a gift that elite women worldwide choose to give themselves",
+          "logo": "/product/1d292835-1ae1-4f43-a74c-c8e0ee54e0e0.jpeg",
+          "isEnabled": true
+      },
+      {
+          "id": 192,
+          "name": "KISSERINE",
+          "description": "Cửa hàng quần áo nữ",
+          "logo": "/product/d47a5d3e-dda0-4aed-b77c-15ea7a70380b.jpeg",
+          "isEnabled": true
+      },
+      {
+          "id": 179,
+          "name": "L Seoul / LSOUL",
+          "description": "Based in Viet Nam",
+          "logo": "/product/1942616a-5d3c-4dca-aa52-e183acfcc48c.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 330,
+          "name": "La Vierge ",
+          "description": "Where every tough ignites desire ",
+          "logo": "/product/1f1c4067-c256-4b62-9e37-8f935f36f258.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 368,
+          "name": "Lace.Lingerielover ",
+          "description": "Established in 2018, we are handmade lingerie brand with love",
+          "logo": "/product/193716d7-9d4a-4ad7-bdb8-70e6bb9245ad.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 495,
+          "name": "LALAVIS",
+          "description": "Design & fashion",
+          "logo": "/product/4052c1f7-05b9-4d62-946a-c3e84bbeb54f.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 177,
+          "name": "LALIN",
+          "description": "Lalin mong mỏi trở thành nơi gặp gỡ những niềm cảm hứng trên quãng thanh xuân của mỗi cô gái...",
+          "logo": "/product/7501b0eb-63bd-46b1-b5ae-859feaf936b8.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 279,
+          "name": "LALING",
+          "description": "LALING by LINH PHUNG BRAND",
+          "logo": "/product/0d332e6d-37e9-43d5-9e75-18ce2540b40a.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 504,
+          "name": "LAMAI Atelier",
+          "description": "LAMAI is where handcrafted fashion meets the quiet power of femininity.",
+          "logo": "/product/45e22664-acb7-466b-87ad-461a446dc1df.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 461,
+          "name": "lamoss.bikinii",
+          "description": "Bikini-Dress",
+          "logo": "/product/eac22317-7a97-4420-bc18-f91550d8d697.png",
+          "isEnabled": true
+      },
+      {
+          "id": 39,
+          "name": "LANE JT",
+          "description": "Women's Clothing.",
+          "logo": "/product/795a7222-243c-45d0-a6b3-932458249c6b.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 117,
+          "name": "Larmes",
+          "description": "Thương hiệu thiết kế thời trang Larmes với phong cách sang trọng, tinh tế cùng nàng diện từ công sở đến các buổi tiệc sang trọng.",
+          "logo": "/product/351650e5-058a-43ab-92b2-426dde308098.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 208,
+          "name": "LAVIICI",
+          "description": "Thiết kế & Thời trang",
+          "logo": "/product/c448fe74-91ba-4407-82c0-7e02e9190ca3.jpeg",
+          "isEnabled": true
+      },
+      {
+          "id": 405,
+          "name": "LE SOLEIL",
+          "description": "LE SOLEIL là thương hiệu thời trang thiết kế cao cấp trẻ trung - hiện đại",
+          "logo": "/product/4c23bd3e-c0b1-49b3-8aae-86f57ec510d6.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 113,
+          "name": "LÉGER",
+          "description": "\"Awake the muse inside you\"",
+          "logo": "/product/684f01b0-9359-4529-ae66-4607ce0c03c4.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 463,
+          "name": "LEMON LOVE",
+          "description": "LemonLove - Made of you",
+          "logo": "/product/e8169d30-0677-48d8-8655-8823a1c641fa.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 78,
+          "name": "LINH PHUNG BRAND",
+          "description": "LINH PHUNG là đứa con tinh thần đầu tiên của Linh, với niềm đam mê và mong muốn mang đến cho khách hàng những trải nghiệm hoàn toàn khác biệt trong thị trường thời trang thiết kế tại Việt Nam.",
+          "logo": "/product/1fbc7b01-dba0-4af4-96f3-d9733ad09247.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 316,
+          "name": "LINISS.OFFICIAL",
+          "description": "Liniss là thương hiệu thời trang nữ theo định hướng hiện đại và cá tính mang trong mình sự khác biệt và nét đặc trưng riêng.\nCác thiết kế của Liniss thể hiện vẻ đẹp đa chiều, tôn vinh sự quyến rũ, nữ quyền và độc lập.",
+          "logo": "/product/b0be343b-cf64-41ba-a35c-092390f7cb98.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 46,
+          "name": "LONG NG/ PHUNG MINH LONG",
+          "description": "Enjoy your life with LONG NG - Life with so many interesting things that need you to discover, we will bring the happiest & most meaningful things for you.",
+          "logo": "/product/fc5bbf60-3c15-40f4-b924-b6a1ea4b8557.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 112,
+          "name": "Lovelyn",
+          "description": "Asian Designer Brand",
+          "logo": "/product/846e67cf-8aef-45ca-b604-d15555086fa7.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 468,
+          "name": "LUCILLA ",
+          "description": "LUCILLA by JOSÉPHINE",
+          "logo": "/product/81e953d9-e259-4876-8f18-b8eaa7e22cff.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 485,
+          "name": "Lueysor",
+          "description": "Instagram: lueysor.official",
+          "logo": "/product/c9680e22-9dc4-4123-a0c8-07d654e679e7.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 92,
+          "name": "MADDY HATES ROSE",
+          "description": "Ngọt ngào - Lãng mạn -Mộng mơ\nThời trang thiết kế dành cho phái đẹp",
+          "logo": "/product/fbb06d3a-04be-4ee5-a366-d1aea2ef7057.png",
+          "isEnabled": true
+      },
+      {
+          "id": 134,
+          "name": "Maël Femme",
+          "description": "Sẵn sàng giúp các nàng toả sáng tại mọi bữa tiệc dù ngoài trời hay trong nhà. ",
+          "logo": "/product/1ea54f0c-1c2f-4bd1-baa4-1873ff509b1b.png",
+          "isEnabled": true
+      },
+      {
+          "id": 492,
+          "name": "Mailei Solie",
+          "description": "Mailéi Solie\n",
+          "logo": "/product/4b98739e-44e6-43e0-ab57-e88f98132d91.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 333,
+          "name": "Marble Rose ",
+          "description": "Thương hiệu hướng tới sự tối giản, tính trường tồn và nâng niu trải nghiệm người mặc.",
+          "logo": "/product/bd617f8e-283b-4710-9a4b-90df899e387d.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 275,
+          "name": "MARE",
+          "description": "MARE - Quần áo nữ",
+          "logo": "/product/9963001a-849f-443b-a1e5-64e59ef07d39.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 475,
+          "name": "Méli",
+          "description": "110B1 PHẠM NGỌC THẠCH, TRUNG TỰ, HÀ NỘI\nTẦNG 2, 56 BÀ TRIỆU, PHƯỜNG CỬA NAM, HÀ NỘI\nTẦNG 2, 132 NGUYỄN TRÃI, PHƯỜNG BẾN THÀNH, TP. HỒ CHÍ MINH",
+          "logo": "/product/5c3ed867-2cdd-4dda-8a13-5b49307d57e4.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 506,
+          "name": "MERNE",
+          "description": "Modern - Elegant - Powerful\nMERNE - OWN YOUR STYLE, AS YOU ALWAYS\nHotline : 076 622 0123",
+          "logo": "/product/479b79d6-9297-491d-9f0c-f1f4acf4dbc6.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 204,
+          "name": "MIN swimwear",
+          "description": "Swimwear",
+          "logo": "/product/f012ed46-d5d2-4ea7-9075-f173681cff0d.jpeg",
+          "isEnabled": true
+      },
+      {
+          "id": 369,
+          "name": "MIRAE",
+          "description": "Woman's clothing store",
+          "logo": "/product/a4789675-6bfe-427e-9400-b24d927bd2f1.jpeg",
+          "isEnabled": true
+      },
+      {
+          "id": 150,
+          "name": "MOLLYNISTA",
+          "description": "Các sản phẩm và hình ảnh được thiết kế và đăng ký độc quyền thuộc tài sản của MOLLYNISTA. Mọi sự sao chép dưới bất cứ hình thức là vi phạm luật sở hữu trí tuệ Việt Nam.",
+          "logo": "/product/c1d66bdf-c1e6-4a82-baaf-67782de74168.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 297,
+          "name": "MONICO",
+          "description": "MONICO",
+          "logo": "/product/1f0a9f1c-535a-4140-918d-dc26673af239.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 276,
+          "name": "MONTSAND",
+          "description": "MONTSAND - Thiết kế & Thời trang",
+          "logo": "/product/93a9fda2-7bd7-43cc-9b4b-4732c8a88038.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 446,
+          "name": "MOOD.EMODE",
+          "description": "Tailor House - Atelie",
+          "logo": "/product/7a046b31-5070-42c3-ac4b-d3367e36d584.png",
+          "isEnabled": true
+      },
+      {
+          "id": 284,
+          "name": "MOORIS",
+          "description": "A designed fashion brand estanlished in 2022 and proundly made in Vietnam",
+          "logo": "/product/b9b277ad-5532-44dc-b6aa-03e834061fa7.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 502,
+          "name": "MUCH MORE",
+          "description": "MORE OF ME.MINE TO BE\nA new label,born in Vietnam.\nWorldwide Shipping Available\nThe next more.",
+          "logo": "/product/e9f674b2-fbdc-4f8a-a031-6198d196d75b.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 501,
+          "name": "Muddy Rocky",
+          "description": "Hàng thiết kế nội địa Trung",
+          "logo": "/product/bc1f7b32-9d5b-48fb-afc9-dc15aeced0cb.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 54,
+          "name": "MUST HAVE",
+          "description": "Thương hiệu thời trang thiết kế MUST HAVE - mang tới sự mới mẻ trong phong cách xoay quanh gam màu chủ đạo trắng và đen, những phom dáng, đường nét táo bạo nhưng vẫn không kém phần tinh tế, sang trọng.",
+          "logo": "/product/7518aa87-debe-45a9-b8fe-ae1d278041ad.png",
+          "isEnabled": true
+      },
+      {
+          "id": 477,
+          "name": "N27 CORNER",
+          "description": "N27 CORNER",
+          "logo": "/product/f5b299db-8424-4c6b-b22d-78cdaf37b38b.png",
+          "isEnabled": true
+      },
+      {
+          "id": 498,
+          "name": "Nana baobeii",
+          "description": "Cửa hàng quần áo",
+          "logo": "/product/00ad170b-8192-4831-bc34-6ae9d6ee590b.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 394,
+          "name": "NGỌC NGHIÊN ",
+          "description": "NGỌC NGHIÊN  – Áo dài từ lụa tơ tằm cao cấp thế hệ mới.\nHo Chi Minh City.",
+          "logo": "/product/d628aeb9-ca52-4de8-b5d6-5f37eec30995.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 464,
+          "name": "NUDEE",
+          "description": "NÜDEE",
+          "logo": "/product/69c58d08-7852-48ff-9960-ab56031e4bf6.png",
+          "isEnabled": true
+      },
+      {
+          "id": 57,
+          "name": "Oceana London",
+          "description": "OCEANA is a design studio established in 2007 by designer & human Ms. Dang Thuy Duong.",
+          "logo": "/product/9df7bd76-4208-45f2-9a95-df1b0f8e2b73.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 198,
+          "name": "OÍA STUDIOS",
+          "description": "Quần áo thương hiệu",
+          "logo": "/product/80a84c0b-d991-414e-9f0f-1f53f2f66a16.jpeg",
+          "isEnabled": true
+      },
+      {
+          "id": 103,
+          "name": "OnOn MADE / ONONMM",
+          "description": "Thương hiệu thời trang thiết kế cao cấp",
+          "logo": "/product/54731ded-2c08-4804-8f63-8aa2a85512b8.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 378,
+          "name": "Ours.studio ",
+          "description": "Instagram: Ours_stu\nBase in Saigon",
+          "logo": "/product/7c5250a3-f36e-4d18-bd66-a513843efc65.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 189,
+          "name": "Páramo",
+          "description": "- Thời trang thiết kế có tính ứng dụng cao.\n- Các thiết kế Páramo được ra đời dựa trên đặc trưng cơ thể phụ nữ Việt Nam",
+          "logo": "/product/73150ee2-59dc-4e1a-a6ae-14687672bf03.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 291,
+          "name": "PERLA CI",
+          "description": "PERLA CI - Quần áo",
+          "logo": "/product/59834d05-243f-4a8d-bfa0-69d4a23383dd.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 386,
+          "name": "Petbychang",
+          "description": "Thời trang thiết kế\n",
+          "logo": "/product/ebe45128-8cbf-4953-aee4-7b3c3793e399.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 287,
+          "name": "PHAM",
+          "description": "Quần áo nữ",
+          "logo": "/product/86bdb678-f841-4122-9d65-115a7b169661.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 307,
+          "name": "PHAN LINH CHI",
+          "description": "PHAN LINH CHI - Fashion has two purposes: comfort and love. Beauty comes when fashion succeeds",
+          "logo": "/product/3dfdcfc5-96f7-4e23-a381-abc4434d8957.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 493,
+          "name": "Princssclub",
+          "description": "Princssclub",
+          "isEnabled": true
+      },
+      {
+          "id": 451,
+          "name": "RÉSEL STUDIO",
+          "description": "Slow fasion • Produced in-house",
+          "logo": "/product/68d92efd-ba0d-41aa-bade-b48a7b2239c4.png",
+          "isEnabled": true
+      },
+      {
+          "id": 327,
+          "name": "RIDKID",
+          "description": "Dresses do not define yourself, but the best one does",
+          "logo": "/product/7a913598-f0f6-4e36-a5b8-960f3480b657.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 124,
+          "name": "Rosie",
+          "description": "Thiết kế thời trang",
+          "logo": "/product/111346ca-37bd-4a55-a82d-85488222b35f.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 482,
+          "name": "RUE de RUE",
+          "description": "Design & fashion",
+          "logo": "/product/176cbbfc-743a-4341-b6dd-1541e6f5aab4.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 491,
+          "name": "SANT SOUSI",
+          "description": "Clothing Brand",
+          "logo": "/product/9670d741-63b2-4aa5-9b0c-be69c9d3c6b8.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 361,
+          "name": "SAUVEE",
+          "description": "In order to be irreplaceable one must always be different",
+          "logo": "/product/2d618185-631a-477b-9362-22a8669cd48a.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 447,
+          "name": "SAY Studios ",
+          "description": "SAY Studios",
+          "logo": "/product/7a70e43d-5d51-49dd-8126-cdf9b447fa4c.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 222,
+          "name": "Sensore.studio",
+          "description": "Sensore studio",
+          "isEnabled": true
+      },
+      {
+          "id": 462,
+          "name": "SHE BY SHJ",
+          "description": "A clothing brand which based in Vietnam with a whole idea of on-trend and fashionable clothing.",
+          "logo": "/product/88372070-9951-4d05-af00-7ecb904a745a.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 465,
+          "name": "SIMOI.design",
+          "description": "SI MOI - Chuyên thiết kế, based online in HaNoi",
+          "logo": "/product/30b2cf26-a888-4eb4-9ac1-a4a412606bac.png",
+          "isEnabled": true
+      },
+      {
+          "id": 135,
+          "name": "Sissy Nation",
+          "description": "Sissy Nation là đứa con tinh thần của 2 cô gái Việt Nam với mong muốn mang đến những thiết kế thời thượng quyến rũ nhưng không kém phần sang trọng cá tính ",
+          "logo": "/product/8eeec6a9-671f-4c4e-af97-69f7141e3fdd.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 65,
+          "name": "Sò Vintage",
+          "description": "Theo đuổi phong cách vintage - bohemian phóng khoáng và đầy màu sắc, Sò Vintage vẫn luôn làm mới mình từng ngày để trở thành một thương hiệu đặc biệt cho những cô gái theo đuổi phong cách cũng rất đặc biệt này.",
+          "logo": "/product/cad22486-565e-4631-9b0f-ad56a2957513.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 292,
+          "name": "Sodópe.CLUB ",
+          "description": "Sodope.CLUB is a fashion brand base in Vietnam. Shop our signature designer clothing with a catalog of mini skirts, corsets, crop tops, dresses.\n\nHotline: 0775 753 655\n",
+          "logo": "/product/e0432713-bc22-4cbe-9014-af1368d6ff38.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 509,
+          "name": "Sophrosyne.atelier",
+          "description": "Tầng 4, số 9 ngõ 35 Tôn Thất Thiệp, Hanoi",
+          "logo": "/product/b7b58246-bc15-404f-bc5d-af57343af52c.jpeg",
+          "isEnabled": true
+      },
+      {
+          "id": 467,
+          "name": "StressMama",
+          "description": "WELCOME TO STRESSMAMA",
+          "logo": "/product/95a6fcce-1260-4893-a56d-9a2d367aad0f.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 476,
+          "name": "TEBI",
+          "description": "Welcome to the world of Tebi. The only licensed seller of Oh Polly and Bo+Tee brands in Vietnam.\n",
+          "logo": "/product/939abac4-dab7-47bd-b613-cb050d732343.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 48,
+          "name": "The MAVEN",
+          "description": "MAVEN is a local brand founded in the heart of Ho Chi Minh - Vietnam with an aim to bring the valuable and meaningful things from our creative designers and meticulous hands of our industrious tailors.",
+          "logo": "/product/6e37e7e9-75c4-470d-831d-2b15d5254327.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 253,
+          "name": "THE SOUL",
+          "description": "THE SOUL - Làm mới từ những điều đã cũ",
+          "logo": "/product/4206d8e3-711e-4179-8ac5-006cc05eaaab.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 314,
+          "name": "The SWAN Ateliere",
+          "description": "The Swan Ateliere Vietnam\nInstagram: @theswanateliere",
+          "logo": "/product/577b2d8a-77d9-4334-a3d1-0aae0309d82e.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 442,
+          "name": "Tinymood.official",
+          "description": "LEADING YOU TO YOURSELF",
+          "logo": "/product/6e0211e8-178a-4343-90c4-648c9ae474ea.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 105,
+          "name": "Trio Ji",
+          "description": "Trio Ji khai thác hình ảnh người phụ nữ độc lập, mạnh mẽ nhưng vẫn đầy chất tinh tế của các cô gái hiện đại.",
+          "logo": "/product/2120bf7a-0779-48ac-8a3b-74d86d3288df.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 497,
+          "name": "VELVET VENOM",
+          "description": "Slow Fashion - Handcrafted",
+          "logo": "/product/630a82fc-5cd9-4441-9123-bcff92e789d8.png",
+          "isEnabled": true
+      },
+      {
+          "id": 302,
+          "name": "Viery",
+          "description": "Viery - Thiết kế & Thời trang",
+          "logo": "/product/7a9248ac-8504-4e15-9484-3afbaa1865da.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 478,
+          "name": "Vintage.Gout",
+          "description": "15 Hai Ba Trung (Q3), Xuan Hoa Ward, Ho Chi Minh city\n10:00AM-10:00PM\n0938997829",
+          "logo": "/product/6101521d-6c32-4cb6-b9d1-0cf841aa8fa9.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 323,
+          "name": "Vontier De Montier",
+          "description": "A gift to indulge yourself and embody elegance in every momentq",
+          "logo": "/product/644e7972-397e-408c-979d-636fa790bf7c.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 306,
+          "name": "WEWEAR",
+          "description": "WEWEAR - Thiết kế & Thời trang",
+          "logo": "/product/2b0abb4d-24f2-44b9-95aa-86d32aaec89d.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 280,
+          "name": "WHITE ANT",
+          "description": "WHITE ANT - Local Brand thời trang cao cấp, định hướng thời trang bền vững",
+          "logo": "/product/8459571e-52fa-4cbf-acc4-e8d722131e97.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 73,
+          "name": "WHITE PLAN",
+          "description": "Thời trang thiết kế cao cấp.",
+          "logo": "/product/34304850-49bb-438b-83f2-fc33c7b0be24.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 164,
+          "name": "XÉO XỌ",
+          "description": "Xéo Xọ thành lập rất ngẫu nhiên bởi Hương và Hằng, trong một ngày bình thường ở Hà Nội, chúng tôi đi bên nhau và nghĩ mình nên làm gì đó, suy nghĩ lúc ấy rất đơn giản, muốn làm quần áo, muốn ai cũng có đồ đẹp để mặc. ",
+          "logo": "/product/77eda94b-ab53-4b68-857c-584554ad8e8c.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 455,
+          "name": "XINHHA",
+          "description": "Ready-to-wear Design",
+          "logo": "/product/8e293070-0c7b-4e96-ac84-3e288cd97b4f.jpg",
+          "isEnabled": true
+      },
+      {
+          "id": 215,
+          "name": "XY BYMYXY",
+          "description": "Thời trang & Thiết Kế.\nMay mặc (Thương hiệu)",
+          "logo": "/product/9b0820b9-8d26-4adc-a3b8-6af50695c167.jpeg",
+          "isEnabled": true
+      },
+      {
+          "id": 75,
+          "name": "ZARA",
+          "description": "Zara là một trong những công ty thời trang quốc tế lớn nhất. Zara thuộc Inditex, một trong những tập đoàn phân phối lớn nhất thế giới.",
+          "logo": "/product/0f7efcff-6c18-40d9-b62c-1a57b7c6d1cd.jpg",
+          "isEnabled": true
+      }
+  ],
+  "attributes": [
+      {
+          "id": 1,
+          "code": "Color",
+          "name": "Color",
+          "valueType": "VALUE_TYPE_COLOR",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "isSystem": true,
+          "values": [
+              {
+                  "id": 158,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#000000",
+                  "createdDate": "2021-07-26T08:18:11Z",
+                  "updatedDate": "2021-07-26T08:18:11Z",
+                  "attributeValueOrder": 1,
+                  "name": "Đen",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 156,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#0000FF",
+                  "createdDate": "2021-07-26T08:18:11Z",
+                  "updatedDate": "2021-07-26T08:18:11Z",
+                  "attributeValueOrder": 2,
+                  "name": "Xanh dương",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 367,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#1f800b",
+                  "createdDate": "2025-08-27T07:59:41Z",
+                  "updatedDate": "2025-08-27T07:59:41Z",
+                  "attributeValueOrder": 3,
+                  "name": "Xanh lá",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 154,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#7952B3",
+                  "createdDate": "2021-07-26T08:18:11Z",
+                  "updatedDate": "2021-07-26T08:18:11Z",
+                  "attributeValueOrder": 4,
+                  "name": "Tím",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 366,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#800000",
+                  "createdDate": "2025-08-27T07:59:41Z",
+                  "updatedDate": "2025-08-27T07:59:41Z",
+                  "attributeValueOrder": 5,
+                  "name": "Đỏ đô",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 307,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#92f7fc",
+                  "createdDate": "2024-11-20T09:45:10Z",
+                  "updatedDate": "2024-11-20T09:45:10Z",
+                  "attributeValueOrder": 6,
+                  "name": "Xanh ngọc",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 245,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#B2B2B2",
+                  "createdDate": "2021-08-31T08:14:11Z",
+                  "updatedDate": "2021-08-31T08:14:11Z",
+                  "attributeValueOrder": 7,
+                  "name": "Xám",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 320,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#bf9d82",
+                  "createdDate": "2025-01-07T09:42:58Z",
+                  "updatedDate": "2025-01-07T09:42:58Z",
+                  "attributeValueOrder": 8,
+                  "name": "Nâu",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 328,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#DEEFCC",
+                  "createdDate": "2025-02-22T09:24:34Z",
+                  "updatedDate": "2025-02-22T09:24:34Z",
+                  "attributeValueOrder": 9,
+                  "name": "Xanh mint",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 308,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#e8cca9",
+                  "createdDate": "2024-11-25T08:56:13Z",
+                  "updatedDate": "2024-11-25T08:56:13Z",
+                  "attributeValueOrder": 10,
+                  "name": "Nude/Be",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 152,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#F21170",
+                  "createdDate": "2021-07-26T08:18:11Z",
+                  "updatedDate": "2021-07-26T08:18:11Z",
+                  "attributeValueOrder": 11,
+                  "name": "Hồng",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 364,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#FCF7E6",
+                  "createdDate": "2025-08-27T07:54:08Z",
+                  "updatedDate": "2025-08-27T07:54:08Z",
+                  "attributeValueOrder": 12,
+                  "name": "Trắng kem",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 147,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#FDB3D6",
+                  "createdDate": "2021-07-26T08:18:11Z",
+                  "updatedDate": "2021-07-26T08:18:11Z",
+                  "attributeValueOrder": 13,
+                  "name": "Hồng pastel",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 365,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#FF0000",
+                  "createdDate": "2025-08-27T07:59:41Z",
+                  "updatedDate": "2025-08-27T07:59:41Z",
+                  "attributeValueOrder": 14,
+                  "name": "Đỏ",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 150,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#FF7600",
+                  "createdDate": "2021-07-26T08:18:11Z",
+                  "updatedDate": "2021-07-26T08:18:11Z",
+                  "attributeValueOrder": 15,
+                  "name": "Cam",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 265,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#FFFDD0",
+                  "createdDate": "2022-03-15T08:04:44Z",
+                  "updatedDate": "2022-03-15T08:04:44Z",
+                  "attributeValueOrder": 16,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 148,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#FFFF00",
+                  "createdDate": "2021-07-26T08:18:11Z",
+                  "updatedDate": "2021-07-26T08:18:11Z",
+                  "attributeValueOrder": 17,
+                  "name": "Vàng",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 157,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "#FFFFFF",
+                  "createdDate": "2021-07-26T08:18:11Z",
+                  "updatedDate": "2021-07-26T08:18:11Z",
+                  "attributeValueOrder": 18,
+                  "name": "Trắng",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 421,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "Ánh kim bạc",
+                  "createdDate": "2025-10-14T01:50:00Z",
+                  "updatedDate": "2025-10-14T01:50:00Z",
+                  "attributeValueOrder": 21,
+                  "name": "Ánh kim bạc",
+                  "imageUrl": "/product/946e820e-d98e-4b17-a3ba-333a7537dba1.png"
+              },
+              {
+                  "id": 419,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "Ánh kim khác",
+                  "createdDate": "2025-10-13T07:05:15Z",
+                  "updatedDate": "2025-10-13T07:05:15Z",
+                  "attributeValueOrder": 19,
+                  "name": "Ánh kim khác",
+                  "imageUrl": "/product/33d78a7f-dde9-4a7e-9727-31f1937dcb2e.JPG"
+              },
+              {
+                  "id": 422,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "Ánh kim vàng",
+                  "createdDate": "2025-10-14T01:50:00Z",
+                  "updatedDate": "2025-10-14T01:50:00Z",
+                  "attributeValueOrder": 22,
+                  "name": "Ánh kim vàng",
+                  "imageUrl": "/product/4a1eeac2-b2b5-45dc-b1a1-d36af1dcf4a1.png"
+              },
+              {
+                  "id": 420,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "Nhiều màu",
+                  "createdDate": "2025-10-13T07:59:06Z",
+                  "updatedDate": "2025-10-13T07:59:06Z",
+                  "attributeValueOrder": 20,
+                  "name": "Nhiều màu",
+                  "imageUrl": "/product/550c33d8-0a98-4bd6-b448-0f1bc9e94682.png"
+              },
+              {
+                  "id": 431,
+                  "attributeId": 1,
+                  "type": "STRING",
+                  "value": "Trắng-Đen",
+                  "createdDate": "2025-11-11T02:58:12Z",
+                  "updatedDate": "2025-11-11T02:58:12Z",
+                  "attributeValueOrder": 23,
+                  "name": "Trắng-Đen",
+                  "imageUrl": "/product/256e072b-c1ab-4225-a60e-23d146bfa0f3.png"
+              }
+          ],
+          "createdDate": "2021-06-27T15:14:55Z",
+          "updatedDate": "2021-06-27T15:14:55Z",
+          "imageUrl": "",
+          "isEnabled": true
+      },
+      {
+          "id": 2,
+          "code": "Size Trang Phục",
+          "name": "Size Trang Phục",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "isSystem": true,
+          "values": [
+              {
+                  "id": 208,
+                  "attributeId": 2,
+                  "type": "STRING",
+                  "value": "F",
+                  "createdDate": "2021-07-30T07:09:14Z",
+                  "updatedDate": "2021-07-30T07:09:14Z",
+                  "attributeValueOrder": 9,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 105,
+                  "attributeId": 2,
+                  "type": "STRING",
+                  "value": "L",
+                  "createdDate": "2021-07-20T17:22:40Z",
+                  "updatedDate": "2021-07-20T17:22:40Z",
+                  "attributeValueOrder": 7,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 272,
+                  "attributeId": 2,
+                  "type": "STRING",
+                  "value": "L+",
+                  "createdDate": "2024-06-03T02:27:51Z",
+                  "updatedDate": "2024-06-03T02:27:51Z",
+                  "attributeValueOrder": 8,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 106,
+                  "attributeId": 2,
+                  "type": "STRING",
+                  "value": "M",
+                  "createdDate": "2021-07-20T17:22:40Z",
+                  "updatedDate": "2021-07-20T17:22:40Z",
+                  "attributeValueOrder": 5,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 271,
+                  "attributeId": 2,
+                  "type": "STRING",
+                  "value": "M+",
+                  "createdDate": "2024-06-03T02:27:51Z",
+                  "updatedDate": "2024-06-03T02:27:51Z",
+                  "attributeValueOrder": 6,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 107,
+                  "attributeId": 2,
+                  "type": "STRING",
+                  "value": "S",
+                  "createdDate": "2021-07-20T17:22:40Z",
+                  "updatedDate": "2021-07-20T17:22:40Z",
+                  "attributeValueOrder": 3,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 270,
+                  "attributeId": 2,
+                  "type": "STRING",
+                  "value": "S+",
+                  "createdDate": "2024-06-03T02:27:51Z",
+                  "updatedDate": "2024-06-03T02:27:51Z",
+                  "attributeValueOrder": 4,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 108,
+                  "attributeId": 2,
+                  "type": "STRING",
+                  "value": "XS",
+                  "createdDate": "2021-07-20T17:22:40Z",
+                  "updatedDate": "2021-07-20T17:22:40Z",
+                  "attributeValueOrder": 1,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 339,
+                  "attributeId": 2,
+                  "type": "STRING",
+                  "value": "XS+",
+                  "createdDate": "2025-07-14T07:56:41Z",
+                  "updatedDate": "2025-07-14T07:56:41Z",
+                  "attributeValueOrder": 2,
+                  "name": "",
+                  "imageUrl": ""
+              }
+          ],
+          "createdDate": "2021-06-27T15:15:42Z",
+          "updatedDate": "2021-06-27T15:15:42Z",
+          "imageUrl": "",
+          "isEnabled": true,
+          "attributeOrder": 1
+      },
+      {
+          "id": 3,
+          "code": "SizeGiay",
+          "name": "Size Giày",
+          "valueType": "VALUE_TYPE_NUMBER",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "values": [
+              {
+                  "id": 23,
+                  "attributeId": 3,
+                  "type": "NUMBER",
+                  "value": "35",
+                  "createdDate": "2021-07-20T17:23:14Z",
+                  "updatedDate": "2021-07-20T17:23:14Z",
+                  "attributeValueOrder": 1
+              },
+              {
+                  "id": 24,
+                  "attributeId": 3,
+                  "type": "NUMBER",
+                  "value": "36",
+                  "createdDate": "2021-07-20T17:23:14Z",
+                  "updatedDate": "2021-07-20T17:23:14Z",
+                  "attributeValueOrder": 2
+              },
+              {
+                  "id": 25,
+                  "attributeId": 3,
+                  "type": "NUMBER",
+                  "value": "37",
+                  "createdDate": "2021-07-20T17:23:14Z",
+                  "updatedDate": "2021-07-20T17:23:14Z",
+                  "attributeValueOrder": 3
+              },
+              {
+                  "id": 26,
+                  "attributeId": 3,
+                  "type": "NUMBER",
+                  "value": "38",
+                  "createdDate": "2021-07-20T17:23:14Z",
+                  "updatedDate": "2021-07-20T17:23:14Z",
+                  "attributeValueOrder": 4
+              },
+              {
+                  "id": 27,
+                  "attributeId": 3,
+                  "type": "NUMBER",
+                  "value": "39",
+                  "createdDate": "2021-07-20T17:23:14Z",
+                  "updatedDate": "2021-07-20T17:23:14Z",
+                  "attributeValueOrder": 5
+              },
+              {
+                  "id": 28,
+                  "attributeId": 3,
+                  "type": "NUMBER",
+                  "value": "40",
+                  "createdDate": "2021-07-20T17:23:14Z",
+                  "updatedDate": "2021-07-20T17:23:14Z",
+                  "attributeValueOrder": 6
+              }
+          ],
+          "createdDate": "2021-07-01T14:26:52Z",
+          "updatedDate": "2021-07-01T14:26:52Z",
+          "imageUrl": "",
+          "isEnabled": true,
+          "attributeOrder": 2
+      },
+      {
+          "id": 4,
+          "code": "Occasion",
+          "name": "Dịp",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "isSystem": true,
+          "values": [
+              {
+                  "id": 415,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Bar - Club",
+                  "createdDate": "2025-09-19T06:13:19Z",
+                  "updatedDate": "2025-09-19T06:13:19Z",
+                  "attributeValueOrder": 3,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 398,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Birthday (Chụp Ảnh - Đi Tiệc)",
+                  "createdDate": "2025-09-16T04:37:00Z",
+                  "updatedDate": "2025-09-16T04:37:00Z",
+                  "attributeValueOrder": 4,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 439,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Chúc Tết (Đầm Váy)",
+                  "createdDate": "2026-01-21T09:30:39Z",
+                  "updatedDate": "2026-01-21T09:30:39Z",
+                  "attributeValueOrder": 13,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 301,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Công Sở",
+                  "createdDate": "2024-11-16T04:45:22Z",
+                  "updatedDate": "2024-11-16T04:45:22Z",
+                  "attributeValueOrder": 5,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 442,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Cưỡi Ngựa",
+                  "createdDate": "2026-04-03T04:28:32Z",
+                  "updatedDate": "2026-04-03T04:28:32Z",
+                  "attributeValueOrder": 23,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 385,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Dạ Hội ",
+                  "createdDate": "2025-09-16T03:28:24Z",
+                  "updatedDate": "2025-09-16T03:28:24Z",
+                  "attributeValueOrder": 6,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 399,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Dạo Phố - Café",
+                  "createdDate": "2025-09-16T04:37:00Z",
+                  "updatedDate": "2025-09-16T04:37:00Z",
+                  "attributeValueOrder": 7,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 400,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Doanh Nhân - Hội Thảo ",
+                  "createdDate": "2025-09-16T04:37:00Z",
+                  "updatedDate": "2025-09-16T04:37:00Z",
+                  "attributeValueOrder": 8,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 404,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Du lịch - Dạo phố",
+                  "createdDate": "2025-09-16T04:37:00Z",
+                  "updatedDate": "2025-09-16T04:37:00Z",
+                  "attributeValueOrder": 9,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 402,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Du Lịch Biển (Bikini - Maxi - Set bộ)",
+                  "createdDate": "2025-09-16T04:37:00Z",
+                  "updatedDate": "2025-09-16T04:37:00Z",
+                  "attributeValueOrder": 10,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 401,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Du Lịch Sang Chảnh",
+                  "createdDate": "2025-09-16T04:37:00Z",
+                  "updatedDate": "2025-09-16T04:37:00Z",
+                  "attributeValueOrder": 11,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 274,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Hằng Ngày ",
+                  "createdDate": "2024-11-14T04:19:52Z",
+                  "updatedDate": "2024-11-14T04:19:52Z",
+                  "attributeValueOrder": 1,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 277,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Hẹn Hò",
+                  "createdDate": "2024-11-14T04:19:52Z",
+                  "updatedDate": "2024-11-14T04:19:52Z",
+                  "attributeValueOrder": 2,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 403,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Lễ Tết (Áo dài - Yếm - Lam)",
+                  "createdDate": "2025-09-16T04:37:00Z",
+                  "updatedDate": "2025-09-16T04:37:00Z",
+                  "attributeValueOrder": 12,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 388,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Sự kiện - Thảm đỏ",
+                  "createdDate": "2025-09-16T03:28:24Z",
+                  "updatedDate": "2025-09-16T03:28:24Z",
+                  "attributeValueOrder": 14,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 386,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Tiệc Cocktail",
+                  "createdDate": "2025-09-16T03:28:24Z",
+                  "updatedDate": "2025-09-16T03:28:24Z",
+                  "attributeValueOrder": 15,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 275,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Tiệc Du Thuyền ",
+                  "createdDate": "2024-11-14T04:19:52Z",
+                  "updatedDate": "2024-11-14T04:19:52Z",
+                  "attributeValueOrder": 16,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 381,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Tiệc Nhẹ",
+                  "createdDate": "2025-09-15T10:21:48Z",
+                  "updatedDate": "2025-09-15T10:21:48Z",
+                  "attributeValueOrder": 17,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 287,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Tiệc Sang Chảnh ",
+                  "createdDate": "2024-11-14T04:26:06Z",
+                  "updatedDate": "2024-11-14T04:26:06Z",
+                  "attributeValueOrder": 18,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 436,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Đi Tiệc Cưới",
+                  "createdDate": "2025-11-11T15:54:41Z",
+                  "updatedDate": "2025-11-11T15:54:41Z",
+                  "attributeValueOrder": 22,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 387,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Đồ Cưới (Pre-wedding/ Váy Cưới/ Đi Bàn)",
+                  "createdDate": "2025-09-16T03:28:24Z",
+                  "updatedDate": "2025-09-16T03:28:24Z",
+                  "attributeValueOrder": 21,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 273,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Đồ Thể Thao",
+                  "createdDate": "2024-11-14T04:19:52Z",
+                  "updatedDate": "2024-11-14T04:19:52Z",
+                  "attributeValueOrder": 19,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 276,
+                  "attributeId": 4,
+                  "type": "STRING",
+                  "value": "Đồ Thu - Đông",
+                  "createdDate": "2024-11-14T04:19:52Z",
+                  "updatedDate": "2024-11-14T04:19:52Z",
+                  "attributeValueOrder": 20,
+                  "name": "",
+                  "imageUrl": ""
+              }
+          ],
+          "createdDate": "2021-07-01T14:28:57Z",
+          "updatedDate": "2021-07-01T14:28:57Z",
+          "imageUrl": "",
+          "isEnabled": true,
+          "attributeOrder": 3
+      },
+      {
+          "id": 5,
+          "code": "Style",
+          "name": "Phong Cách",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "isSystem": true,
+          "values": [
+              {
+                  "id": 117,
+                  "attributeId": 5,
+                  "type": "STRING",
+                  "value": "Cá tính",
+                  "createdDate": "2021-07-21T16:15:25Z",
+                  "updatedDate": "2021-07-21T16:15:25Z",
+                  "attributeValueOrder": 6
+              },
+              {
+                  "id": 161,
+                  "attributeId": 5,
+                  "type": "STRING",
+                  "value": "Casual",
+                  "createdDate": "2021-07-30T05:45:45Z",
+                  "updatedDate": "2021-07-30T05:45:45Z",
+                  "attributeValueOrder": 1
+              },
+              {
+                  "id": 288,
+                  "attributeId": 5,
+                  "type": "STRING",
+                  "value": "Công chúa/ Nàng Thơ",
+                  "createdDate": "2024-11-14T04:28:05Z",
+                  "updatedDate": "2024-11-14T04:28:05Z",
+                  "attributeValueOrder": 5
+              },
+              {
+                  "id": 163,
+                  "attributeId": 5,
+                  "type": "STRING",
+                  "value": "Gợi cảm",
+                  "createdDate": "2021-07-30T05:45:45Z",
+                  "updatedDate": "2021-07-30T05:45:45Z",
+                  "attributeValueOrder": 7
+              },
+              {
+                  "id": 120,
+                  "attributeId": 5,
+                  "type": "STRING",
+                  "value": "Năng động",
+                  "createdDate": "2021-07-21T16:15:25Z",
+                  "updatedDate": "2021-07-21T16:15:25Z",
+                  "attributeValueOrder": 8
+              },
+              {
+                  "id": 122,
+                  "attributeId": 5,
+                  "type": "STRING",
+                  "value": "Thanh lịch",
+                  "createdDate": "2021-07-21T16:15:25Z",
+                  "updatedDate": "2021-07-21T16:15:25Z",
+                  "attributeValueOrder": 3
+              },
+              {
+                  "id": 291,
+                  "attributeId": 5,
+                  "type": "STRING",
+                  "value": "Thể Thao",
+                  "createdDate": "2024-11-14T04:28:05Z",
+                  "updatedDate": "2024-11-14T04:28:05Z",
+                  "attributeValueOrder": 9
+              },
+              {
+                  "id": 289,
+                  "attributeId": 5,
+                  "type": "STRING",
+                  "value": "Tiểu Thư",
+                  "createdDate": "2024-11-14T04:28:05Z",
+                  "updatedDate": "2024-11-14T04:28:05Z",
+                  "attributeValueOrder": 4
+              },
+              {
+                  "id": 290,
+                  "attributeId": 5,
+                  "type": "STRING",
+                  "value": "Tối Giản",
+                  "createdDate": "2024-11-14T04:28:05Z",
+                  "updatedDate": "2024-11-14T04:28:05Z",
+                  "attributeValueOrder": 2
+              },
+              {
+                  "id": 293,
+                  "attributeId": 5,
+                  "type": "STRING",
+                  "value": "Truyền thống",
+                  "createdDate": "2024-11-14T04:29:26Z",
+                  "updatedDate": "2024-11-14T04:29:26Z",
+                  "attributeValueOrder": 10
+              },
+              {
+                  "id": 384,
+                  "attributeId": 5,
+                  "type": "STRING",
+                  "value": "Vintage",
+                  "createdDate": "2025-09-16T03:21:51Z",
+                  "updatedDate": "2025-09-16T03:21:51Z",
+                  "attributeValueOrder": 11
+              },
+              {
+                  "id": 292,
+                  "attributeId": 5,
+                  "type": "STRING",
+                  "value": "Y2K",
+                  "createdDate": "2024-11-14T04:28:05Z",
+                  "updatedDate": "2024-11-14T04:28:05Z",
+                  "attributeValueOrder": 12
+              }
+          ],
+          "createdDate": "2021-07-01T14:30:11Z",
+          "updatedDate": "2021-07-01T14:30:11Z",
+          "imageUrl": "",
+          "isEnabled": true,
+          "attributeOrder": 4
+      },
+      {
+          "id": 6,
+          "code": "Bag material",
+          "name": "Chất liệu túi",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "values": [
+              {
+                  "id": 144,
+                  "attributeId": 6,
+                  "type": "STRING",
+                  "value": "Canvas",
+                  "createdDate": "2021-07-23T07:31:06Z",
+                  "updatedDate": "2021-07-23T07:31:06Z",
+                  "attributeValueOrder": 1,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 142,
+                  "attributeId": 6,
+                  "type": "STRING",
+                  "value": "Da giả (PU)",
+                  "createdDate": "2021-07-23T07:31:06Z",
+                  "updatedDate": "2021-07-23T07:31:06Z",
+                  "attributeValueOrder": 2,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 430,
+                  "attributeId": 6,
+                  "type": "STRING",
+                  "value": "Da lộn ",
+                  "createdDate": "2025-10-27T04:27:44Z",
+                  "updatedDate": "2025-10-27T04:27:44Z",
+                  "attributeValueOrder": 10,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 141,
+                  "attributeId": 6,
+                  "type": "STRING",
+                  "value": "Da thật",
+                  "createdDate": "2021-07-23T07:31:06Z",
+                  "updatedDate": "2021-07-23T07:31:06Z",
+                  "attributeValueOrder": 3,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 325,
+                  "attributeId": 6,
+                  "type": "STRING",
+                  "value": "Hợp kim",
+                  "createdDate": "2025-01-15T16:38:25Z",
+                  "updatedDate": "2025-01-15T16:38:25Z",
+                  "attributeValueOrder": 4,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 143,
+                  "attributeId": 6,
+                  "type": "STRING",
+                  "value": "Jeans",
+                  "createdDate": "2021-07-23T07:31:06Z",
+                  "updatedDate": "2021-07-23T07:31:06Z",
+                  "attributeValueOrder": 5,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 146,
+                  "attributeId": 6,
+                  "type": "STRING",
+                  "value": "Mây đan",
+                  "createdDate": "2021-07-23T07:31:06Z",
+                  "updatedDate": "2021-07-23T07:31:06Z",
+                  "attributeValueOrder": 6,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 145,
+                  "attributeId": 6,
+                  "type": "STRING",
+                  "value": "Nhựa",
+                  "createdDate": "2021-07-23T07:31:06Z",
+                  "updatedDate": "2021-07-23T07:31:06Z",
+                  "attributeValueOrder": 7,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 326,
+                  "attributeId": 6,
+                  "type": "STRING",
+                  "value": "Vải",
+                  "createdDate": "2025-01-15T16:38:25Z",
+                  "updatedDate": "2025-01-15T16:38:25Z",
+                  "attributeValueOrder": 8,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 310,
+                  "attributeId": 6,
+                  "type": "STRING",
+                  "value": "Voan",
+                  "createdDate": "2024-12-02T08:16:25Z",
+                  "updatedDate": "2024-12-02T08:16:25Z",
+                  "attributeValueOrder": 9,
+                  "name": "",
+                  "imageUrl": ""
+              }
+          ],
+          "createdDate": "2021-07-23T07:31:06Z",
+          "updatedDate": "2021-07-23T07:31:06Z",
+          "imageUrl": "/product/01a7a2c3-19eb-47f5-84d8-4f5468cbfe1d.png",
+          "isEnabled": true,
+          "attributeOrder": 10
+      },
+      {
+          "id": 7,
+          "code": "Clothing material",
+          "name": "Chất liệu vải",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "isSystem": true,
+          "values": [
+              {
+                  "id": 311,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Cát Hàn ",
+                  "createdDate": "2024-12-04T10:33:23Z",
+                  "updatedDate": "2024-12-04T10:33:23Z",
+                  "attributeValueOrder": 1,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 236,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Chần bông - Phao",
+                  "createdDate": "2021-07-31T13:33:52Z",
+                  "updatedDate": "2021-07-31T13:33:52Z",
+                  "attributeValueOrder": 2,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 210,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Cotton",
+                  "createdDate": "2021-07-30T07:12:22Z",
+                  "updatedDate": "2021-07-30T07:12:22Z",
+                  "attributeValueOrder": 3,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 231,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Da",
+                  "createdDate": "2021-07-31T12:18:42Z",
+                  "updatedDate": "2021-07-31T12:18:42Z",
+                  "attributeValueOrder": 4,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 330,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Da lộn",
+                  "createdDate": "2025-03-07T05:59:29Z",
+                  "updatedDate": "2025-03-07T05:59:29Z",
+                  "attributeValueOrder": 5,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 335,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Denim",
+                  "createdDate": "2025-03-20T03:54:31Z",
+                  "updatedDate": "2025-03-20T03:54:31Z",
+                  "attributeValueOrder": 6,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 246,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Gấm",
+                  "createdDate": "2021-09-02T15:25:02Z",
+                  "updatedDate": "2021-09-02T15:25:02Z",
+                  "attributeValueOrder": 7,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 209,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Jeans",
+                  "createdDate": "2021-07-30T07:12:22Z",
+                  "updatedDate": "2021-07-30T07:12:22Z",
+                  "attributeValueOrder": 8,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 253,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Kaki",
+                  "createdDate": "2021-10-20T03:37:51Z",
+                  "updatedDate": "2021-10-20T03:37:51Z",
+                  "attributeValueOrder": 9,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 428,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Kaki thun",
+                  "createdDate": "2025-10-18T10:50:25Z",
+                  "updatedDate": "2025-10-18T10:50:25Z",
+                  "attributeValueOrder": 35,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 170,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Kate",
+                  "createdDate": "2021-07-30T05:59:31Z",
+                  "updatedDate": "2021-07-30T05:59:31Z",
+                  "attributeValueOrder": 10,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 175,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Len",
+                  "createdDate": "2021-07-30T05:59:31Z",
+                  "updatedDate": "2021-07-30T05:59:31Z",
+                  "attributeValueOrder": 11,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 298,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Len Dệt Kim ",
+                  "createdDate": "2024-11-14T07:38:20Z",
+                  "updatedDate": "2024-11-14T07:38:20Z",
+                  "attributeValueOrder": 12,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 173,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Linen",
+                  "createdDate": "2021-07-30T05:59:31Z",
+                  "updatedDate": "2021-07-30T05:59:31Z",
+                  "attributeValueOrder": 13,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 230,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Lông",
+                  "createdDate": "2021-07-31T10:15:33Z",
+                  "updatedDate": "2021-07-31T10:15:33Z",
+                  "attributeValueOrder": 14,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 300,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Lông nhân tạo",
+                  "createdDate": "2024-11-14T08:10:55Z",
+                  "updatedDate": "2024-11-14T08:10:55Z",
+                  "attributeValueOrder": 15,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 166,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Lụa",
+                  "createdDate": "2021-07-30T05:59:31Z",
+                  "updatedDate": "2021-07-30T05:59:31Z",
+                  "attributeValueOrder": 16,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 251,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Lụa bóng",
+                  "createdDate": "2021-10-18T06:26:24Z",
+                  "updatedDate": "2021-10-18T06:26:24Z",
+                  "attributeValueOrder": 17,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 296,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Lưới ",
+                  "createdDate": "2024-11-14T04:33:12Z",
+                  "updatedDate": "2024-11-14T04:33:12Z",
+                  "attributeValueOrder": 18,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 221,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Nhung",
+                  "createdDate": "2021-07-30T13:53:39Z",
+                  "updatedDate": "2021-07-30T13:53:39Z",
+                  "attributeValueOrder": 19,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 174,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Organza",
+                  "createdDate": "2021-07-30T05:59:31Z",
+                  "updatedDate": "2021-07-30T05:59:31Z",
+                  "attributeValueOrder": 20,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 249,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Polyester",
+                  "createdDate": "2021-10-13T03:36:32Z",
+                  "updatedDate": "2021-10-13T03:36:32Z",
+                  "attributeValueOrder": 21,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 168,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Ren",
+                  "createdDate": "2021-07-30T05:59:31Z",
+                  "updatedDate": "2021-07-30T05:59:31Z",
+                  "attributeValueOrder": 22,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 484,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Ren thêu kim sa",
+                  "createdDate": "2026-06-17T04:27:20Z",
+                  "updatedDate": "2026-06-17T04:27:20Z",
+                  "attributeValueOrder": 37,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 269,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Sequin - Đính đá",
+                  "createdDate": "2023-12-22T03:56:38Z",
+                  "updatedDate": "2023-12-22T03:56:38Z",
+                  "attributeValueOrder": 23,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 312,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Sợi tổng hợp ",
+                  "createdDate": "2024-12-04T10:33:23Z",
+                  "updatedDate": "2024-12-04T10:33:23Z",
+                  "attributeValueOrder": 24,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 215,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Tafta",
+                  "createdDate": "2021-07-30T07:52:50Z",
+                  "updatedDate": "2021-07-30T07:52:50Z",
+                  "attributeValueOrder": 25,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 222,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Thun lạnh",
+                  "createdDate": "2021-07-30T14:01:23Z",
+                  "updatedDate": "2021-07-30T14:01:23Z",
+                  "attributeValueOrder": 26,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 297,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Tơ",
+                  "createdDate": "2024-11-14T07:38:20Z",
+                  "updatedDate": "2024-11-14T07:38:20Z",
+                  "attributeValueOrder": 27,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 331,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Tuyết Nhung",
+                  "createdDate": "2025-03-07T05:59:29Z",
+                  "updatedDate": "2025-03-07T05:59:29Z",
+                  "attributeValueOrder": 28,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 237,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Tweed",
+                  "createdDate": "2021-08-04T03:06:20Z",
+                  "updatedDate": "2021-08-04T03:06:20Z",
+                  "attributeValueOrder": 29,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 235,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Vải Dạ",
+                  "createdDate": "2021-07-31T13:33:52Z",
+                  "updatedDate": "2021-07-31T13:33:52Z",
+                  "attributeValueOrder": 30,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 247,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Vải dệt thoi",
+                  "createdDate": "2021-10-11T02:33:24Z",
+                  "updatedDate": "2021-10-11T02:33:24Z",
+                  "attributeValueOrder": 31,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 441,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Vải xô hoa",
+                  "createdDate": "2026-03-21T23:46:42Z",
+                  "updatedDate": "2026-03-21T23:46:42Z",
+                  "attributeValueOrder": 36,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 229,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Vải xốp",
+                  "createdDate": "2021-07-31T08:46:21Z",
+                  "updatedDate": "2021-07-31T08:46:21Z",
+                  "attributeValueOrder": 32,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 357,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Visco",
+                  "createdDate": "2025-08-22T03:40:16Z",
+                  "updatedDate": "2025-08-22T03:40:16Z",
+                  "attributeValueOrder": 33,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 167,
+                  "attributeId": 7,
+                  "type": "STRING",
+                  "value": "Voan",
+                  "createdDate": "2021-07-30T05:59:31Z",
+                  "updatedDate": "2021-07-30T05:59:31Z",
+                  "attributeValueOrder": 34,
+                  "name": "",
+                  "imageUrl": ""
+              }
+          ],
+          "createdDate": "2021-07-30T05:59:31Z",
+          "updatedDate": "2021-07-30T05:59:31Z",
+          "imageUrl": "/product/6e6dc07a-7282-464a-9d0b-4a5ca19809f4.jpg",
+          "isEnabled": true,
+          "attributeOrder": 5
+      },
+      {
+          "id": 8,
+          "code": "Pattern",
+          "name": "Họa tiết",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "isSystem": true,
+          "values": [
+              {
+                  "id": 182,
+                  "attributeId": 8,
+                  "type": "STRING",
+                  "value": "Caro",
+                  "createdDate": "2021-07-30T06:04:16Z",
+                  "updatedDate": "2021-07-30T06:04:16Z",
+                  "attributeValueOrder": 1,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 181,
+                  "attributeId": 8,
+                  "type": "STRING",
+                  "value": "Chấm bi",
+                  "createdDate": "2021-07-30T06:04:16Z",
+                  "updatedDate": "2021-07-30T06:04:16Z",
+                  "attributeValueOrder": 2,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 299,
+                  "attributeId": 8,
+                  "type": "STRING",
+                  "value": "Chim Thú",
+                  "createdDate": "2024-11-14T07:41:05Z",
+                  "updatedDate": "2024-11-14T07:41:05Z",
+                  "attributeValueOrder": 3,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 228,
+                  "attributeId": 8,
+                  "type": "STRING",
+                  "value": "Chữ viết",
+                  "createdDate": "2021-07-31T08:37:40Z",
+                  "updatedDate": "2021-07-31T08:37:40Z",
+                  "attributeValueOrder": 4,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 243,
+                  "attributeId": 8,
+                  "type": "STRING",
+                  "value": "Colorful",
+                  "createdDate": "2021-08-05T09:31:16Z",
+                  "updatedDate": "2021-08-05T09:31:16Z",
+                  "attributeValueOrder": 5,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 211,
+                  "attributeId": 8,
+                  "type": "STRING",
+                  "value": "Da báo",
+                  "createdDate": "2021-07-30T07:14:01Z",
+                  "updatedDate": "2021-07-30T07:14:01Z",
+                  "attributeValueOrder": 6,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 179,
+                  "attributeId": 8,
+                  "type": "STRING",
+                  "value": "Hoa lá",
+                  "createdDate": "2021-07-30T06:04:16Z",
+                  "updatedDate": "2021-07-30T06:04:16Z",
+                  "attributeValueOrder": 7,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 217,
+                  "attributeId": 8,
+                  "type": "STRING",
+                  "value": "Hoa văn ",
+                  "createdDate": "2021-07-30T08:58:03Z",
+                  "updatedDate": "2021-07-30T08:58:03Z",
+                  "attributeValueOrder": 8,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 216,
+                  "attributeId": 8,
+                  "type": "STRING",
+                  "value": "Hoạt hình",
+                  "createdDate": "2021-07-30T08:13:43Z",
+                  "updatedDate": "2021-07-30T08:13:43Z",
+                  "attributeValueOrder": 9,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 220,
+                  "attributeId": 8,
+                  "type": "STRING",
+                  "value": "Kẻ ngang",
+                  "createdDate": "2021-07-30T12:51:52Z",
+                  "updatedDate": "2021-07-30T12:51:52Z",
+                  "attributeValueOrder": 10,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 184,
+                  "attributeId": 8,
+                  "type": "STRING",
+                  "value": "Kẻ sọc",
+                  "createdDate": "2021-07-30T06:04:16Z",
+                  "updatedDate": "2021-07-30T06:04:16Z",
+                  "attributeValueOrder": 11,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 295,
+                  "attributeId": 8,
+                  "type": "STRING",
+                  "value": "Ombre",
+                  "createdDate": "2024-11-14T04:31:00Z",
+                  "updatedDate": "2024-11-14T04:31:00Z",
+                  "attributeValueOrder": 12,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 183,
+                  "attributeId": 8,
+                  "type": "STRING",
+                  "value": "Trơn",
+                  "createdDate": "2021-07-30T06:04:16Z",
+                  "updatedDate": "2021-07-30T06:04:16Z",
+                  "attributeValueOrder": 13,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 332,
+                  "attributeId": 8,
+                  "type": "STRING",
+                  "value": "Đính hoa/Lá/Bướm vải/Nơ",
+                  "createdDate": "2025-03-07T06:01:24Z",
+                  "updatedDate": "2025-03-07T06:01:24Z",
+                  "attributeValueOrder": 14,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 227,
+                  "attributeId": 8,
+                  "type": "STRING",
+                  "value": "Đính đá- Đính hạt",
+                  "createdDate": "2021-07-31T08:04:00Z",
+                  "updatedDate": "2021-07-31T08:04:00Z",
+                  "attributeValueOrder": 15,
+                  "name": "",
+                  "imageUrl": ""
+              }
+          ],
+          "createdDate": "2021-07-30T06:04:16Z",
+          "updatedDate": "2021-07-30T06:04:16Z",
+          "imageUrl": "/product/9009cf30-4c5a-4ff5-bfc7-a9f5f625bb03.jpg",
+          "isEnabled": true,
+          "attributeOrder": 6
+      },
+      {
+          "id": 9,
+          "code": "Collar style",
+          "name": "Kiểu Cổ (Áo - Đầm)",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "isSystem": true,
+          "values": [
+              {
+                  "id": 410,
+                  "attributeId": 9,
+                  "type": "STRING",
+                  "value": "Bèo Nhún",
+                  "createdDate": "2025-09-16T04:45:14Z",
+                  "updatedDate": "2025-09-16T04:45:14Z",
+                  "attributeValueOrder": 10,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 354,
+                  "attributeId": 9,
+                  "type": "STRING",
+                  "value": "Bẹt Vai/ Trễ Vai/ Ngang Vai",
+                  "createdDate": "2025-08-22T03:27:02Z",
+                  "updatedDate": "2025-08-22T03:27:02Z",
+                  "attributeValueOrder": 11,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 358,
+                  "attributeId": 9,
+                  "type": "STRING",
+                  "value": "Chéo Vai/ Lệch Vai",
+                  "createdDate": "2025-08-22T03:46:22Z",
+                  "updatedDate": "2025-08-22T03:46:22Z",
+                  "attributeValueOrder": 12,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 192,
+                  "attributeId": 9,
+                  "type": "STRING",
+                  "value": "Cổ sơ mi",
+                  "createdDate": "2021-07-30T06:07:57Z",
+                  "updatedDate": "2021-07-30T06:07:57Z",
+                  "attributeValueOrder": 1,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 425,
+                  "attributeId": 9,
+                  "type": "STRING",
+                  "value": "Cổ thuyền",
+                  "createdDate": "2025-10-14T07:45:17Z",
+                  "updatedDate": "2025-10-14T07:45:17Z",
+                  "attributeValueOrder": 7,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 224,
+                  "attributeId": 9,
+                  "type": "STRING",
+                  "value": "Cổ tim - Cổ V",
+                  "createdDate": "2021-07-31T02:53:31Z",
+                  "updatedDate": "2021-07-31T02:53:31Z",
+                  "attributeValueOrder": 2,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 219,
+                  "attributeId": 9,
+                  "type": "STRING",
+                  "value": "Cổ tròn",
+                  "createdDate": "2021-07-30T11:45:52Z",
+                  "updatedDate": "2021-07-30T11:45:52Z",
+                  "attributeValueOrder": 3,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 212,
+                  "attributeId": 9,
+                  "type": "STRING",
+                  "value": "Cổ trụ",
+                  "createdDate": "2021-07-30T07:15:27Z",
+                  "updatedDate": "2021-07-30T07:15:27Z",
+                  "attributeValueOrder": 4,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 214,
+                  "attributeId": 9,
+                  "type": "STRING",
+                  "value": "Cổ vuông",
+                  "createdDate": "2021-07-30T07:15:27Z",
+                  "updatedDate": "2021-07-30T07:15:27Z",
+                  "attributeValueOrder": 5,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 218,
+                  "attributeId": 9,
+                  "type": "STRING",
+                  "value": "Cổ Yếm",
+                  "createdDate": "2021-07-30T11:38:32Z",
+                  "updatedDate": "2021-07-30T11:38:32Z",
+                  "attributeValueOrder": 6,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 426,
+                  "attributeId": 9,
+                  "type": "STRING",
+                  "value": "Cúp Ngực",
+                  "createdDate": "2025-10-14T08:02:46Z",
+                  "updatedDate": "2025-10-14T08:02:46Z",
+                  "attributeValueOrder": 8,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 443,
+                  "attributeId": 9,
+                  "type": "STRING",
+                  "value": "Hai dây",
+                  "createdDate": "2026-06-10T03:36:24Z",
+                  "updatedDate": "2026-06-10T03:36:24Z",
+                  "attributeValueOrder": 13,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 356,
+                  "attributeId": 9,
+                  "type": "STRING",
+                  "value": "Kiểu cổ khác",
+                  "createdDate": "2025-08-22T03:33:43Z",
+                  "updatedDate": "2025-08-22T03:33:43Z",
+                  "attributeValueOrder": 9,
+                  "name": "",
+                  "imageUrl": ""
+              }
+          ],
+          "createdDate": "2021-07-30T06:07:57Z",
+          "updatedDate": "2021-07-30T06:07:57Z",
+          "imageUrl": "/product/40f7a16a-6280-45ee-a33a-d2de9ae3ea82.jpg",
+          "isEnabled": true,
+          "attributeOrder": 7
+      },
+      {
+          "id": 10,
+          "code": "Sleeve style",
+          "name": "Kiểu Tay (Áo - Đầm)",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "isSystem": true,
+          "values": [
+              {
+                  "id": 423,
+                  "attributeId": 10,
+                  "type": "STRING",
+                  "value": "Hai dây",
+                  "createdDate": "2025-10-14T07:05:45Z",
+                  "updatedDate": "2025-10-14T07:05:45Z",
+                  "attributeValueOrder": 7,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 199,
+                  "attributeId": 10,
+                  "type": "STRING",
+                  "value": "Không tay",
+                  "createdDate": "2021-07-30T06:10:40Z",
+                  "updatedDate": "2021-07-30T06:10:40Z",
+                  "attributeValueOrder": 1,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 225,
+                  "attributeId": 10,
+                  "type": "STRING",
+                  "value": "Tay cánh tiên",
+                  "createdDate": "2021-07-31T04:22:01Z",
+                  "updatedDate": "2021-07-31T04:22:01Z",
+                  "attributeValueOrder": 5,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 202,
+                  "attributeId": 10,
+                  "type": "STRING",
+                  "value": "Tay dài",
+                  "createdDate": "2021-07-30T06:10:40Z",
+                  "updatedDate": "2021-07-30T06:10:40Z",
+                  "attributeValueOrder": 3,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 444,
+                  "attributeId": 10,
+                  "type": "STRING",
+                  "value": "Tay loe",
+                  "createdDate": "2026-06-10T03:38:07Z",
+                  "updatedDate": "2026-06-10T03:38:07Z",
+                  "attributeValueOrder": 8,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 201,
+                  "attributeId": 10,
+                  "type": "STRING",
+                  "value": "Tay lửng",
+                  "createdDate": "2021-07-30T06:10:40Z",
+                  "updatedDate": "2021-07-30T06:10:40Z",
+                  "attributeValueOrder": 4,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 200,
+                  "attributeId": 10,
+                  "type": "STRING",
+                  "value": "Tay ngắn",
+                  "createdDate": "2021-07-30T06:10:40Z",
+                  "updatedDate": "2021-07-30T06:10:40Z",
+                  "attributeValueOrder": 2,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 203,
+                  "attributeId": 10,
+                  "type": "STRING",
+                  "value": "Tay phồng",
+                  "createdDate": "2021-07-30T06:10:40Z",
+                  "updatedDate": "2021-07-30T06:10:40Z",
+                  "attributeValueOrder": 6,
+                  "name": "",
+                  "imageUrl": ""
+              }
+          ],
+          "createdDate": "2021-07-30T06:10:40Z",
+          "updatedDate": "2021-07-30T06:10:40Z",
+          "imageUrl": "",
+          "isEnabled": true
+      },
+      {
+          "id": 11,
+          "code": "Clothing length",
+          "name": "Chiều dài váy/quần",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "createdDate": "2021-07-30T06:13:25Z",
+          "updatedDate": "2021-07-30T06:13:25Z",
+          "imageUrl": "",
+          "isEnabled": true
+      },
+      {
+          "id": 12,
+          "code": "Size Phụ Kiện",
+          "name": "Size Phụ Kiện",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "values": [
+              {
+                  "id": 254,
+                  "attributeId": 12,
+                  "type": "STRING",
+                  "value": "Free size",
+                  "createdDate": "2021-10-20T11:54:06Z",
+                  "updatedDate": "2021-10-20T11:54:06Z",
+                  "attributeValueOrder": 1
+              }
+          ],
+          "createdDate": "2021-10-20T11:54:06Z",
+          "updatedDate": "2021-10-20T11:54:06Z",
+          "imageUrl": ""
+      },
+      {
+          "id": 13,
+          "code": "Membership",
+          "name": "Membership",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "values": [
+              {
+                  "id": 263,
+                  "attributeId": 13,
+                  "type": "STRING",
+                  "value": "Gói 1",
+                  "createdDate": "2022-03-08T07:55:16Z",
+                  "updatedDate": "2022-03-08T07:55:16Z",
+                  "attributeValueOrder": 1
+              },
+              {
+                  "id": 264,
+                  "attributeId": 13,
+                  "type": "STRING",
+                  "value": "Gói 2",
+                  "createdDate": "2022-03-08T07:55:16Z",
+                  "updatedDate": "2022-03-08T07:55:16Z",
+                  "attributeValueOrder": 2
+              },
+              {
+                  "id": 266,
+                  "attributeId": 13,
+                  "type": "STRING",
+                  "value": "Gói 3",
+                  "createdDate": "2022-03-31T03:33:24Z",
+                  "updatedDate": "2022-03-31T03:33:24Z",
+                  "attributeValueOrder": 3
+              }
+          ],
+          "createdDate": "2022-03-08T07:41:24Z",
+          "updatedDate": "2022-03-08T07:41:24Z",
+          "imageUrl": ""
+      },
+      {
+          "id": 14,
+          "code": "Tài khoản gốc",
+          "name": "Tài khoản gốc",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_SINGLE_SELECT",
+          "values": [
+              {
+                  "id": 261,
+                  "attributeId": 14,
+                  "type": "STRING",
+                  "value": "Gói 1",
+                  "createdDate": "2022-03-08T07:54:28Z",
+                  "updatedDate": "2022-03-08T07:54:28Z",
+                  "attributeValueOrder": 1
+              },
+              {
+                  "id": 262,
+                  "attributeId": 14,
+                  "type": "STRING",
+                  "value": "Gói 2",
+                  "createdDate": "2022-03-08T07:54:28Z",
+                  "updatedDate": "2022-03-08T07:54:28Z",
+                  "attributeValueOrder": 2
+              }
+          ],
+          "createdDate": "2022-03-08T07:43:36Z",
+          "updatedDate": "2022-03-08T07:43:36Z",
+          "imageUrl": ""
+      },
+      {
+          "id": 15,
+          "code": "Bảo Quản",
+          "name": "Bảo Quản",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "values": [
+              {
+                  "id": 375,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "Bàn Tính Tiền L1",
+                  "createdDate": "2025-08-27T08:02:03Z",
+                  "updatedDate": "2025-08-27T08:02:03Z",
+                  "attributeValueOrder": 1,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 368,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "HỘP L1",
+                  "createdDate": "2025-08-27T08:02:03Z",
+                  "updatedDate": "2025-08-27T08:02:03Z",
+                  "attributeValueOrder": 2,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 372,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "HỘP L2",
+                  "createdDate": "2025-08-27T08:02:03Z",
+                  "updatedDate": "2025-08-27T08:02:03Z",
+                  "attributeValueOrder": 3,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 373,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "HỘP L3",
+                  "createdDate": "2025-08-27T08:02:03Z",
+                  "updatedDate": "2025-08-27T08:02:03Z",
+                  "attributeValueOrder": 4,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 437,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "HỘP PK ĐI KÈM*",
+                  "createdDate": "2025-11-12T00:06:17Z",
+                  "updatedDate": "2025-11-12T00:06:17Z",
+                  "attributeValueOrder": 16,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 485,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "LẦU 7",
+                  "createdDate": "2026-10-06T06:48:33Z",
+                  "updatedDate": "2026-10-06T06:48:33Z",
+                  "attributeValueOrder": 17,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 346,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "SÀN L2",
+                  "createdDate": "2025-08-20T09:22:26Z",
+                  "updatedDate": "2025-08-20T09:22:26Z",
+                  "attributeValueOrder": 5,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 376,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "SÀN L2 Ế",
+                  "createdDate": "2025-08-27T08:02:03Z",
+                  "updatedDate": "2025-08-27T08:02:03Z",
+                  "attributeValueOrder": 6,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 369,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "SÀO L2",
+                  "createdDate": "2025-08-27T08:02:03Z",
+                  "updatedDate": "2025-08-27T08:02:03Z",
+                  "attributeValueOrder": 7,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 370,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "SÀO L3",
+                  "createdDate": "2025-08-27T08:02:03Z",
+                  "updatedDate": "2025-08-27T08:02:03Z",
+                  "attributeValueOrder": 8,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 361,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "SÀO VẮT NGANG L2",
+                  "createdDate": "2025-08-22T04:08:39Z",
+                  "updatedDate": "2025-08-22T04:08:39Z",
+                  "attributeValueOrder": 9,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 363,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "SÀO VẮT NGANG L3",
+                  "createdDate": "2025-08-22T04:08:39Z",
+                  "updatedDate": "2025-08-22T04:08:39Z",
+                  "attributeValueOrder": 10,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 374,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "TỦ L1",
+                  "createdDate": "2025-08-27T08:02:03Z",
+                  "updatedDate": "2025-08-27T08:02:03Z",
+                  "attributeValueOrder": 11,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 438,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "TÚI PK ĐI KÈM*",
+                  "createdDate": "2025-11-12T00:06:17Z",
+                  "updatedDate": "2025-11-12T00:06:17Z",
+                  "attributeValueOrder": 15,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 371,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "ZIP TỦ L2",
+                  "createdDate": "2025-08-27T08:02:03Z",
+                  "updatedDate": "2025-08-27T08:02:03Z",
+                  "attributeValueOrder": 12,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 347,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "ĐỒ TO L2",
+                  "createdDate": "2025-08-20T09:22:26Z",
+                  "updatedDate": "2025-08-20T09:22:26Z",
+                  "attributeValueOrder": 13,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 348,
+                  "attributeId": 15,
+                  "type": "STRING",
+                  "value": "ĐỒ TO L3",
+                  "createdDate": "2025-08-20T09:22:26Z",
+                  "updatedDate": "2025-08-20T09:22:26Z",
+                  "attributeValueOrder": 14,
+                  "name": "",
+                  "imageUrl": ""
+              }
+          ],
+          "createdDate": "2025-08-20T09:22:26Z",
+          "updatedDate": "2025-08-20T09:22:26Z",
+          "imageUrl": ""
+      },
+      {
+          "id": 16,
+          "code": "Vị Trí",
+          "name": "Vị Trí",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "values": [
+              {
+                  "id": 349,
+                  "attributeId": 16,
+                  "type": "STRING",
+                  "value": "1",
+                  "createdDate": "2025-08-20T10:44:08Z",
+                  "updatedDate": "2025-08-20T10:44:08Z",
+                  "attributeValueOrder": 1
+              },
+              {
+                  "id": 350,
+                  "attributeId": 16,
+                  "type": "STRING",
+                  "value": "2",
+                  "createdDate": "2025-08-20T10:44:08Z",
+                  "updatedDate": "2025-08-20T10:44:08Z",
+                  "attributeValueOrder": 2
+              },
+              {
+                  "id": 351,
+                  "attributeId": 16,
+                  "type": "STRING",
+                  "value": "3",
+                  "createdDate": "2025-08-20T10:44:08Z",
+                  "updatedDate": "2025-08-20T10:44:08Z",
+                  "attributeValueOrder": 3
+              }
+          ],
+          "createdDate": "2025-08-20T10:44:08Z",
+          "updatedDate": "2025-08-20T10:44:08Z",
+          "imageUrl": ""
+      },
+      {
+          "id": 17,
+          "code": "Kiểu dáng Đầm/ Váy/ Áo",
+          "name": "Kiểu dáng Đầm/ Váy/ Áo",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "values": [
+              {
+                  "id": 409,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Bèo Nhún",
+                  "createdDate": "2025-09-16T04:43:40Z",
+                  "updatedDate": "2025-09-16T04:43:40Z",
+                  "attributeValueOrder": 5,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 391,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Bồng/ Xoè",
+                  "createdDate": "2025-09-16T04:13:56Z",
+                  "updatedDate": "2025-09-16T04:13:56Z",
+                  "attributeValueOrder": 4,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 429,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Chữ A Chiết Eo",
+                  "createdDate": "2025-10-21T01:22:23Z",
+                  "updatedDate": "2025-10-21T01:22:23Z",
+                  "attributeValueOrder": 3,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 394,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Cut-out",
+                  "createdDate": "2025-09-16T04:19:14Z",
+                  "updatedDate": "2025-09-16T04:19:14Z",
+                  "attributeValueOrder": 6,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 424,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Dáng Bí",
+                  "createdDate": "2025-10-14T07:24:13Z",
+                  "updatedDate": "2025-10-14T07:24:13Z",
+                  "attributeValueOrder": 12,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 433,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Hở Lưng",
+                  "createdDate": "2025-11-11T08:08:46Z",
+                  "updatedDate": "2025-11-11T08:08:46Z",
+                  "attributeValueOrder": 15,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 435,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Khoét eo",
+                  "createdDate": "2025-11-11T08:08:46Z",
+                  "updatedDate": "2025-11-11T08:08:46Z",
+                  "attributeValueOrder": 17,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 393,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Mullet (phía trước ngắn, phía sau dài)",
+                  "createdDate": "2025-09-16T04:13:56Z",
+                  "updatedDate": "2025-09-16T04:13:56Z",
+                  "attributeValueOrder": 13,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 383,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Ôm/Body",
+                  "createdDate": "2025-09-16T02:56:19Z",
+                  "updatedDate": "2025-09-16T02:56:19Z",
+                  "attributeValueOrder": 2,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 405,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Peplum",
+                  "createdDate": "2025-09-16T04:41:02Z",
+                  "updatedDate": "2025-09-16T04:41:02Z",
+                  "attributeValueOrder": 7,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 390,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Suông",
+                  "createdDate": "2025-09-16T04:13:56Z",
+                  "updatedDate": "2025-09-16T04:13:56Z",
+                  "attributeValueOrder": 1,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 432,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Tua Rua",
+                  "createdDate": "2025-11-11T03:54:47Z",
+                  "updatedDate": "2025-11-11T03:54:47Z",
+                  "attributeValueOrder": 14,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 406,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Xẻ Tà",
+                  "createdDate": "2025-09-16T04:43:40Z",
+                  "updatedDate": "2025-09-16T04:43:40Z",
+                  "attributeValueOrder": 8,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 395,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Xếp Li",
+                  "createdDate": "2025-09-16T04:19:14Z",
+                  "updatedDate": "2025-09-16T04:19:14Z",
+                  "attributeValueOrder": 9,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 407,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Xếp Tầng",
+                  "createdDate": "2025-09-16T04:43:40Z",
+                  "updatedDate": "2025-09-16T04:43:40Z",
+                  "attributeValueOrder": 10,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 434,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Xuyên Thấu",
+                  "createdDate": "2025-11-11T08:08:46Z",
+                  "updatedDate": "2025-11-11T08:08:46Z",
+                  "attributeValueOrder": 16,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 408,
+                  "attributeId": 17,
+                  "type": "STRING",
+                  "value": "Đuôi Cá",
+                  "createdDate": "2025-09-16T04:43:40Z",
+                  "updatedDate": "2025-09-16T04:43:40Z",
+                  "attributeValueOrder": 11,
+                  "name": "",
+                  "imageUrl": ""
+              }
+          ],
+          "createdDate": "2025-09-16T02:56:19Z",
+          "updatedDate": "2025-09-16T02:56:19Z",
+          "imageUrl": "/product/e0ab4a2b-66d9-4f37-93b0-88eb420a4ef7.png",
+          "isEnabled": true,
+          "attributeOrder": 8
+      },
+      {
+          "id": 18,
+          "code": "Kiểu dáng quần",
+          "name": "Kiểu dáng quần",
+          "valueType": "VALUE_TYPE_STRING",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "values": [
+              {
+                  "id": 413,
+                  "attributeId": 18,
+                  "type": "STRING",
+                  "value": "Baggy",
+                  "createdDate": "2025-09-18T16:54:44Z",
+                  "updatedDate": "2025-09-18T16:54:44Z",
+                  "attributeValueOrder": 5,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 440,
+                  "attributeId": 18,
+                  "type": "STRING",
+                  "value": "Ống bí",
+                  "createdDate": "2026-03-21T23:46:19Z",
+                  "updatedDate": "2026-03-21T23:46:19Z",
+                  "attributeValueOrder": 6,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 418,
+                  "attributeId": 18,
+                  "type": "STRING",
+                  "value": "Ống loe",
+                  "createdDate": "2025-09-19T10:58:18Z",
+                  "updatedDate": "2025-09-19T10:58:18Z",
+                  "attributeValueOrder": 3,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 427,
+                  "attributeId": 18,
+                  "type": "STRING",
+                  "value": "Ống ôm",
+                  "createdDate": "2025-10-16T08:25:13Z",
+                  "updatedDate": "2025-10-16T08:25:13Z",
+                  "attributeValueOrder": 4,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 416,
+                  "attributeId": 18,
+                  "type": "STRING",
+                  "value": "Ống rộng",
+                  "createdDate": "2025-09-19T10:58:18Z",
+                  "updatedDate": "2025-09-19T10:58:18Z",
+                  "attributeValueOrder": 2,
+                  "name": "",
+                  "imageUrl": ""
+              },
+              {
+                  "id": 417,
+                  "attributeId": 18,
+                  "type": "STRING",
+                  "value": "Ống đứng/suông",
+                  "createdDate": "2025-09-19T10:58:18Z",
+                  "updatedDate": "2025-09-19T10:58:18Z",
+                  "attributeValueOrder": 1,
+                  "name": "",
+                  "imageUrl": ""
+              }
+          ],
+          "createdDate": "2025-09-18T16:54:44Z",
+          "updatedDate": "2025-09-18T16:54:44Z",
+          "imageUrl": "/product/fe04c6e0-86f3-4b6c-9192-c750fc1de24a.png",
+          "isEnabled": true,
+          "attributeOrder": 9
+      },
+      {
+          "id": 19,
+          "code": "Khoảng giá",
+          "name": "Khoảng giá",
+          "valueType": "VALUE_TYPE_NUMBER",
+          "displayType": "DISPLAY_TYPE_MULTIPLE_SELECT",
+          "createdDate": "2025-10-06T13:13:21Z",
+          "updatedDate": "2025-10-06T13:13:21Z",
+          "imageUrl": "",
+          "isEnabled": true,
+          "attributeOrder": 11
+      }
+  ],
+  "prices": [
+      {
+          "priceTo": 100000
+      },
+      {
+          "priceFrom": 100000,
+          "priceTo": 200000
+      },
+      {
+          "priceFrom": 200000,
+          "priceTo": 300000
+      },
+      {
+          "priceFrom": 300000,
+          "priceTo": 400000
+      },
+      {
+          "priceFrom": 400000,
+          "priceTo": 500000
+      },
+      {
+          "priceFrom": 500000,
+          "priceTo": 600000
+      },
+      {
+          "priceFrom": 600000,
+          "priceTo": 700000
+      },
+      {
+          "priceFrom": 700000,
+          "priceTo": 800000
+      },
+      {
+          "priceFrom": 800000,
+          "priceTo": 900000
+      },
+      {
+          "priceFrom": 900000,
+          "priceTo": 1000000
+      },
+      {
+          "priceFrom": 1000000,
+          "priceTo": 1500000
+      }
+  ]
+}

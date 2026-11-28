@@ -1,0 +1,162 @@
+[
+  {
+    "id": 30,
+    "name": "Đồ Thu - Đông",
+    "caption": "Đồ Thu - Đông",
+    "imageUrl": "/banner/72dae0f2-4ce1-4c53-b7a2-b55818a72d72.png",
+    "type": "icon1",
+    "url": "/all-categories?attrs=4%3A276",
+    "beginAt": "2025-11-15T02:02:18Z",
+    "endAt": "2035-11-15T02:09:06Z"
+  },
+  {
+    "id": 29,
+    "name": "Dạo phố - Cà phê",
+    "caption": "Dạo phố - Cà phê",
+    "imageUrl": "/banner/8e6f1e20-76fb-4f0e-a62b-9fb3afcdd771.png",
+    "type": "icon1",
+    "url": "/all-categories?attrs=4%3A399",
+    "beginAt": "2025-11-15T02:01:42Z",
+    "endAt": "2035-12-31T02:01:51Z"
+  },
+  {
+    "id": 28,
+    "name": "Truyền thống (Áo dài)",
+    "caption": "Truyền thống (Áo dài)",
+    "imageUrl": "/banner/86dd0561-faea-4871-9ef9-624266c0c178.jpg",
+    "type": "icon2",
+    "url": "/all-categories?attrs=4%3A403-5%3A293",
+    "beginAt": "2024-02-15T09:37:02Z",
+    "endAt": "2029-12-31T09:37:16Z"
+  },
+  {
+    "id": 25,
+    "name": "Công Chúa",
+    "caption": "Công Chúa",
+    "imageUrl": "/banner/2a19b342-dc8e-4227-a378-196c9eb78d39.png",
+    "type": "icon2",
+    "url": "/all-categories?attrs=5%3A288",
+    "beginAt": "2021-08-09T16:43:35Z",
+    "endAt": "2029-08-31T16:43:40Z"
+  },
+  {
+    "id": 24,
+    "name": "Vintage - Bohemian",
+    "caption": "Vintage - Bohemian",
+    "imageUrl": "/banner/9885dfe4-e168-47c1-a5f7-7763320f9928.png",
+    "type": "icon2",
+    "url": "/all-categories?attrs=5%3A384",
+    "beginAt": "2021-08-09T16:42:36Z",
+    "endAt": "2030-08-31T11:05:10Z"
+  },
+  {
+    "id": 23,
+    "name": "Cá Tính",
+    "caption": "Cá Tính",
+    "imageUrl": "/banner/1e17ff3c-0dc8-40b6-9e23-2b6edf8e6863.png",
+    "type": "icon2",
+    "url": "/all-categories?attrs=5%3A117",
+    "beginAt": "2021-08-09T16:41:42Z",
+    "endAt": "2030-08-31T16:41:46Z"
+  },
+  {
+    "id": 22,
+    "name": "Năng Động",
+    "caption": "Năng Động",
+    "imageUrl": "/banner/6dbd2f92-e058-44e0-bb45-4fe7d4f81431.png",
+    "type": "icon2",
+    "url": "/all-categories?attrs=5%3A120",
+    "beginAt": "2021-08-09T16:40:23Z",
+    "endAt": "2030-08-31T11:04:38Z"
+  },
+  {
+    "id": 21,
+    "name": "Casual",
+    "caption": "Casual",
+    "imageUrl": "/banner/9f18a96a-c313-4431-855e-eea389ca89d3.png",
+    "type": "icon2",
+    "url": "/all-categories?attrs=5%3A161",
+    "beginAt": "2021-08-09T16:39:13Z",
+    "endAt": "2028-08-31T16:39:17Z"
+  },
+  {
+    "id": 20,
+    "name": "Gợi cảm",
+    "caption": "Gợi cảm",
+    "imageUrl": "/banner/aa7eac74-2b63-435c-8cec-42f9013ce2d0.png",
+    "type": "icon2",
+    "url": "/all-categories?attrs=5%3A163",
+    "beginAt": "2021-08-09T16:37:30Z",
+    "endAt": "2029-08-31T16:37:38Z"
+  },
+  {
+    "id": 19,
+    "name": "Thanh Lịch",
+    "caption": "Thanh Lịch",
+    "imageUrl": "/banner/4dcad3b0-dacd-42bf-89e5-a8f7a721fb2d.png",
+    "type": "icon2",
+    "url": "/all-categories?attrs=5%3A122",
+    "beginAt": "2021-08-09T16:36:11Z",
+    "endAt": "2030-01-31T11:03:42Z"
+  },
+  {
+    "id": 18,
+    "name": "Du Lịch",
+    "caption": "Du Lịch",
+    "imageUrl": "/banner/af8c4585-a1b6-4c3a-bc47-df37d0e78a48.png",
+    "type": "icon1",
+    "url": "/all-categories?attrs=4%3A402",
+    "beginAt": "2021-08-09T15:44:01Z",
+    "endAt": "2030-08-31T15:44:08Z"
+  },
+  {
+    "id": 17,
+    "name": "Lễ Tết",
+    "caption": "Lễ Tết",
+    "imageUrl": "/banner/6620c55e-ddac-4740-bd4f-78f88919529c.png",
+    "type": "icon1",
+    "url": "/all-categories?attrs=4%3A403",
+    "beginAt": "2021-08-09T15:33:14Z",
+    "endAt": "2028-08-31T15:33:20Z"
+  },
+  {
+    "id": 15,
+    "name": "Bar Club",
+    "caption": "Bar Club",
+    "imageUrl": "/banner/e8b217b4-8315-435e-8071-bedfe76bfe56.png",
+    "type": "icon1",
+    "url": "/all-categories?attrs=4%3A415",
+    "beginAt": "2021-08-09T14:59:09Z",
+    "endAt": "2029-08-31T14:59:15Z"
+  },
+  {
+    "id": 14,
+    "name": "Dạ hội",
+    "caption": "Dạ hội",
+    "imageUrl": "/banner/76cda10f-cdd3-4bf7-b419-3a79f456b447.png",
+    "type": "icon1",
+    "url": "/all-categories?attrs=4%3A385",
+    "beginAt": "2021-08-09T13:29:48Z",
+    "endAt": "2029-01-31T11:02:38Z"
+  },
+  {
+    "id": 13,
+    "name": "Dự tiệc",
+    "caption": "Dự tiệc",
+    "imageUrl": "/banner/b713e0fb-1b34-4ea7-8a04-2487f4df37a9.png",
+    "type": "icon1",
+    "url": "/all-categories?attrs=4%3A287%2C381",
+    "beginAt": "2021-08-08T05:12:34Z",
+    "endAt": "2030-01-31T11:02:26Z"
+  },
+  {
+    "id": 12,
+    "name": "Công sở",
+    "caption": "Công sở",
+    "imageUrl": "/banner/dbec15f6-1cb1-41b8-8931-342ae101dc30.png",
+    "type": "icon1",
+    "url": "/all-categories?attrs=4%3A301",
+    "beginAt": "2021-08-09T13:24:14Z",
+    "endAt": "2029-01-30T17:00:06Z"
+  }
+]

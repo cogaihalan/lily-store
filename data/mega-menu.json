@@ -1,0 +1,1761 @@
+[
+  {
+    "text": "Danh mục",
+    "link": "#",
+    "categoryItems": [
+      {
+        "id": 62,
+        "code": "Cape",
+        "name": "Áo choàng",
+        "parentId": 9,
+        "path": "9/62",
+        "logoUrl": "/product/c30f810a-fe5c-4015-856c-b0527b41fc76.jpg",
+        "link": "/all-categories?categories=62"
+      },
+      {
+        "id": 64,
+        "code": "Corset",
+        "name": "Áo Corset",
+        "parentId": 8,
+        "path": "8/64",
+        "logoUrl": "/product/4a018f2a-256f-45dc-a888-935c951de8ee.jpg",
+        "description": "Áo corset có lưng dây đan",
+        "link": "/all-categories?categories=64"
+      },
+      {
+        "id": 66,
+        "code": "Set áo váy",
+        "name": "Set áo váy",
+        "parentId": 38,
+        "path": "38/66",
+        "logoUrl": "/product/66b47915-2282-4407-a72e-67b04c9a0757.png",
+        "description": "Sét áo và chân váy",
+        "link": "/all-categories?categories=66"
+      },
+      {
+        "id": 67,
+        "code": "Đầm ngắn body ",
+        "name": "Đầm ngắn body ",
+        "parentId": 12,
+        "path": "7/12/67",
+        "logoUrl": "/product/c0058dca-67ce-4771-8f1f-cc4db53723fc.png",
+        "link": "/all-categories?categories=67"
+      },
+      {
+        "id": 69,
+        "code": "Chân váy đuôi cá",
+        "name": "Chân váy đuôi cá",
+        "parentId": 2,
+        "path": "2/69",
+        "logoUrl": "/product/1a67156d-e705-4439-8945-41a1c83c2483.png",
+        "link": "/all-categories?categories=69"
+      },
+      {
+        "id": 70,
+        "code": "Set Vest",
+        "name": "Set Vest + quần",
+        "parentId": 38,
+        "path": "38/70",
+        "logoUrl": "/product/d1e11448-873c-4ebd-87ef-89ad65906de0.jpg",
+        "link": "/all-categories?categories=70"
+      },
+      {
+        "id": 72,
+        "code": "Áo dài suông",
+        "name": "Áo dài suông",
+        "parentId": 41,
+        "path": "41/72",
+        "logoUrl": "/product/0bab86f7-f863-4229-8f5c-9498381adab3.png",
+        "link": "/all-categories?categories=72"
+      },
+      {
+        "id": 73,
+        "code": "Áo dài ôm",
+        "name": "Áo dài ôm",
+        "parentId": 41,
+        "path": "41/73",
+        "logoUrl": "/product/3b258c89-9cb2-4548-81fd-7c02f89435e5.jpg",
+        "link": "/all-categories?categories=73"
+      },
+      {
+        "id": 75,
+        "code": "Traditional Set",
+        "name": "Set bộ truyền thống",
+        "parentId": 41,
+        "path": "41/75",
+        "logoUrl": "/product/72dc2006-d585-410d-929a-57c845e3cd63.png",
+        "link": "/all-categories?categories=75"
+      },
+      {
+        "id": 76,
+        "code": "Đầm bầu dài",
+        "name": "Đầm bầu dài",
+        "parentId": 54,
+        "path": "54/76",
+        "logoUrl": "/product/6a2c6f8d-c3b5-4c7d-93ac-d2cc2adb04f5.png",
+        "link": "/all-categories?categories=76"
+      },
+      {
+        "id": 77,
+        "code": "Đầm bầu ngắn",
+        "name": "Đầm bầu ngắn",
+        "parentId": 54,
+        "path": "54/77",
+        "logoUrl": "/product/4e4b19df-071e-4bd5-8113-2dc36e55fa33.png",
+        "link": "/all-categories?categories=77"
+      },
+      {
+        "id": 78,
+        "code": "Đầm bầu midi",
+        "name": "Đầm bầu midi",
+        "parentId": 54,
+        "path": "54/78",
+        "logoUrl": "/product/54ea1f14-c64f-4f0f-a6a0-cee936779fdb.png",
+        "link": "/all-categories?categories=78"
+      },
+      {
+        "id": 80,
+        "code": "Quần Tây",
+        "name": "Quần Tây",
+        "parentId": 1,
+        "path": "1/80",
+        "logoUrl": "/product/9e0714cf-984e-4274-9035-bd5bae604758.jpg",
+        "link": "/all-categories?categories=80"
+      },
+      {
+        "id": 84,
+        "code": "Đầm midi bồng/xoè",
+        "name": "Đầm midi bồng/xoè",
+        "parentId": 17,
+        "path": "7/17/84",
+        "logoUrl": "/product/d7ee1c25-a966-4172-ada1-225bf44310e8.png",
+        "link": "/all-categories?categories=84"
+      },
+      {
+        "id": 87,
+        "code": "Set áo quần",
+        "name": "Set áo quần",
+        "parentId": 38,
+        "path": "38/87",
+        "logoUrl": "/product/c076582c-22e5-40c1-a63e-835791682600.png",
+        "link": "/all-categories?categories=87"
+      },
+      {
+        "id": 92,
+        "code": "Đầm dài bồng/xoè",
+        "name": "Đầm dài bồng/xoè",
+        "parentId": 18,
+        "path": "7/18/92",
+        "logoUrl": "/product/5b72a031-ec84-48ec-8541-de466a540ea5.png",
+        "link": "/all-categories?categories=92"
+      },
+      {
+        "id": 93,
+        "code": "Đầm ......",
+        "name": "Đầm......",
+        "parentId": 18,
+        "path": "7/18/93",
+        "logoUrl": "/product/5c3e898e-57b7-4865-af51-a9299bb1f281.png",
+        "link": "/all-categories?categories=93"
+      },
+      {
+        "id": 94,
+        "code": "Đầm dạ hội",
+        "name": "Đầm dạ hội",
+        "parentId": 18,
+        "path": "7/18/94",
+        "logoUrl": "/product/51cedb38-33fa-4696-b60b-d598fb7ff155.png",
+        "link": "/all-categories?categories=94"
+      },
+      {
+        "id": 95,
+        "code": "JEANS",
+        "name": "Quần Jean/ Denim",
+        "parentId": 1,
+        "path": "1/95",
+        "logoUrl": "/product/84856227-8dd5-4c08-8764-4a25bd621063.jpg",
+        "link": "/all-categories?categories=95"
+      },
+      {
+        "id": 100,
+        "code": "Đầm maxi",
+        "name": "Đầm maxi",
+        "parentId": 7,
+        "path": "7/100",
+        "logoUrl": "/product/aa4e7ebc-0b16-40c6-8d3d-c5f576aa6236.jpg",
+        "link": "/all-categories?categories=100"
+      },
+      {
+        "id": 101,
+        "code": "Áo bra",
+        "name": "Áo bra",
+        "parentId": 8,
+        "path": "8/101",
+        "logoUrl": "/product/1263120c-9295-470c-87ae-7d45aa5ce31d.jpg",
+        "link": "/all-categories?categories=101"
+      },
+      {
+        "id": 102,
+        "code": "Trang Phục",
+        "name": "Trang Phục",
+        "path": "102",
+        "link": "/all-categories?categories=102"
+      },
+      {
+        "id": 103,
+        "code": "Áo bodysuit",
+        "name": "Áo bodysuit",
+        "parentId": 8,
+        "path": "8/103",
+        "logoUrl": "/product/88c2dc65-5abd-4236-a8dc-32dba2d4d901.jpg",
+        "link": "/all-categories?categories=103"
+      },
+      {
+        "id": 5,
+        "code": "Short pant",
+        "name": "Quần Ngắn/ Shorts",
+        "parentId": 1,
+        "path": "1/5",
+        "logoUrl": "/product/5e27ea4a-d77e-4e63-ae41-60a083dc2ae2.jfif",
+        "description": "",
+        "link": "/all-categories?categories=5"
+      },
+      {
+        "id": 7,
+        "code": "Dress",
+        "name": "Đầm/ Váy",
+        "parentId": 102,
+        "path": "7",
+        "logoUrl": "/product/765df86e-845b-46d6-9755-65b01e95ffe3.jfif",
+        "description": "",
+        "link": "/all-categories?categories=7"
+      },
+      {
+        "id": 19,
+        "code": "Black tie",
+        "name": "Đầm dạ hội",
+        "parentId": 7,
+        "path": "7/19",
+        "logoUrl": "/product/2bc2221b-eb80-4ca4-881f-7220ace85188.jfif",
+        "link": "/all-categories?categories=19"
+      },
+      {
+        "id": 21,
+        "code": "Pencil skirt",
+        "name": "Chân váy bút chì",
+        "parentId": 2,
+        "path": "2/21",
+        "logoUrl": "/product/32e19763-f1ea-4760-b5ee-6e85f44360f1.png",
+        "link": "/all-categories?categories=21"
+      },
+      {
+        "id": 22,
+        "code": "Fashion top",
+        "name": "Áo kiểu",
+        "parentId": 8,
+        "path": "8/22",
+        "logoUrl": "/product/d7c4dfb3-e274-493a-b0aa-b2fdf6d6400c.png",
+        "link": "/all-categories?categories=22"
+      },
+      {
+        "id": 24,
+        "code": "Vest - Blazer - Waistcoat",
+        "name": "Áo Vest - Blazer - Ghi lê",
+        "parentId": 9,
+        "path": "9/24",
+        "logoUrl": "/product/19923da4-5eb1-4e10-86c4-2d922c1ae8d9.png",
+        "link": "/all-categories?categories=24"
+      },
+      {
+        "id": 32,
+        "code": "Two pieces",
+        "name": "Đồ bơi 2 mảnh",
+        "parentId": 31,
+        "path": "31/32",
+        "logoUrl": "/product/9fa8eead-fd64-4ca5-b8cc-b24e753da8a9.png",
+        "link": "/all-categories?categories=32"
+      },
+      {
+        "id": 36,
+        "code": "Jumpsuit",
+        "name": "Jumpsuit",
+        "parentId": 35,
+        "path": "35/36",
+        "logoUrl": "/product/65247aea-bd56-4120-aa84-968dddd225cb.png",
+        "link": "/all-categories?categories=36"
+      },
+      {
+        "id": 43,
+        "code": "Jewelry",
+        "name": "Trang sức",
+        "parentId": 39,
+        "path": "39/43",
+        "logoUrl": "/product/2361ba50-1dd7-4e91-9bce-8ba8546aa043.png",
+        "link": "/all-categories?categories=43"
+      },
+      {
+        "id": 51,
+        "code": "Vest set",
+        "name": "Set vest + váy",
+        "parentId": 38,
+        "path": "38/51",
+        "logoUrl": "/product/438b0700-4e9b-41e3-958a-293a61998e7e.jpg",
+        "link": "/all-categories?categories=51"
+      },
+      {
+        "id": 3,
+        "code": "Long pant",
+        "name": "Quần Dài",
+        "parentId": 1,
+        "path": "1/3",
+        "logoUrl": "/product/5f305f87-6b9f-49d9-beb8-e2f677240eb0.jfif",
+        "description": "",
+        "link": "/all-categories?categories=3"
+      },
+      {
+        "id": 4,
+        "code": "Mini skirt",
+        "name": "Chân váy ngắn",
+        "parentId": 2,
+        "path": "2/4",
+        "link": "/all-categories?categories=4"
+      },
+      {
+        "id": 8,
+        "code": "Top",
+        "name": "Áo",
+        "parentId": 102,
+        "path": "8",
+        "logoUrl": "/product/ecf6f2c9-9585-4a75-af48-75948855aa6a.jfif",
+        "description": "",
+        "link": "/all-categories?categories=8"
+      },
+      {
+        "id": 18,
+        "code": "Maxi dress",
+        "name": "Đầm dài",
+        "parentId": 7,
+        "path": "7/18",
+        "logoUrl": "/product/f49097c4-3632-418d-bb0f-f1bb703ffae9.jfif",
+        "link": "/all-categories?categories=18"
+      },
+      {
+        "id": 33,
+        "code": "Monokini",
+        "name": "Đồ bơi liền",
+        "parentId": 31,
+        "path": "31/33",
+        "logoUrl": "/product/b1c39170-f177-4b08-b082-c888936d1d49.png",
+        "link": "/all-categories?categories=33"
+      },
+      {
+        "id": 42,
+        "code": "Hat - Cap",
+        "name": "Mũ - nón - mấn",
+        "parentId": 39,
+        "path": "39/42",
+        "logoUrl": "/product/3db356e1-dc2b-42ce-a921-c563c1afa45a.jpg",
+        "description": "",
+        "link": "/all-categories?categories=42"
+      },
+      {
+        "id": 49,
+        "code": "Croptop",
+        "name": "Áo croptop",
+        "parentId": 8,
+        "path": "8/49",
+        "logoUrl": "/product/b372402c-c3ad-4d93-a4bc-16f296f5ac49.jpg",
+        "link": "/all-categories?categories=49"
+      },
+      {
+        "id": 52,
+        "code": "Dress set",
+        "name": "Set đầm",
+        "parentId": 38,
+        "path": "38/52",
+        "logoUrl": "/product/cfd141f0-9476-4c27-90c2-5b1d1f6afdf7.jpg",
+        "link": "/all-categories?categories=52"
+      },
+      {
+        "id": 6,
+        "code": "Maxi skirt",
+        "name": "Chân váy maxi",
+        "parentId": 2,
+        "path": "2/6",
+        "logoUrl": "/product/4bc7c8e2-2716-4be5-b76a-c1637fd6f17d.jfif",
+        "description": "",
+        "link": "/all-categories?categories=6"
+      },
+      {
+        "id": 9,
+        "code": "Outerwear",
+        "name": "Áo khoác",
+        "parentId": 102,
+        "path": "9",
+        "logoUrl": "/product/d13b363c-31c4-4e8a-af1e-6520138f4af8.jfif",
+        "description": "",
+        "link": "/all-categories?categories=9"
+      },
+      {
+        "id": 11,
+        "code": "T-shirt",
+        "name": "Áo thun",
+        "parentId": 8,
+        "path": "8/11",
+        "logoUrl": "/product/a3ed1dbd-453c-493a-9be1-ae6cff0d4f3e.jfif",
+        "link": "/all-categories?categories=11"
+      },
+      {
+        "id": 12,
+        "code": "Cocktail dress",
+        "name": "Đầm ngắn",
+        "parentId": 7,
+        "path": "7/12",
+        "logoUrl": "/product/a17e6170-6588-432a-a0d4-b70baa82ba14.jfif",
+        "link": "/all-categories?categories=12"
+      },
+      {
+        "id": 13,
+        "code": "Jeans - Leather - Bomber jacket ",
+        "name": "Áo jeans - Áo da - Áo bomber",
+        "parentId": 9,
+        "path": "9/13",
+        "logoUrl": "/product/68508021-44b0-4d8b-a561-ccab9fdb3b2c.jfif",
+        "link": "/all-categories?categories=13"
+      },
+      {
+        "id": 40,
+        "code": "Other accessories",
+        "name": "Phụ kiện khác",
+        "parentId": 39,
+        "path": "39/40",
+        "logoUrl": "/product/fdbd292e-49df-4904-a78c-5b5d0c732cc0.png",
+        "link": "/all-categories?categories=40"
+      },
+      {
+        "id": 50,
+        "code": "Capri pants",
+        "name": "Quần Lửng",
+        "parentId": 1,
+        "path": "1/50",
+        "logoUrl": "/product/efd0bff7-e680-4e13-bbb1-54b35382be28.jpg",
+        "link": "/all-categories?categories=50"
+      },
+      {
+        "id": 53,
+        "code": "Other set",
+        "name": "Set khác",
+        "parentId": 38,
+        "path": "38/53",
+        "logoUrl": "/product/45583983-0183-43f1-b47a-646674b80e82.jpg",
+        "link": "/all-categories?categories=53"
+      },
+      {
+        "id": 2,
+        "code": "Skirt",
+        "name": "Chân váy",
+        "parentId": 102,
+        "path": "2",
+        "logoUrl": "/product/56d9b06e-681f-440e-bae5-50eee9a8c69c.jfif",
+        "description": "",
+        "link": "/all-categories?categories=2"
+      },
+      {
+        "id": 10,
+        "code": "Blouse",
+        "name": "Áo sơ mi",
+        "parentId": 8,
+        "path": "8/10",
+        "logoUrl": "/product/0a3acfed-a7b1-4144-b7ce-fd21b062b26e.jfif",
+        "link": "/all-categories?categories=10"
+      },
+      {
+        "id": 14,
+        "code": "Cardigan",
+        "name": "Áo len - Cardigan",
+        "parentId": 9,
+        "path": "9/14",
+        "logoUrl": "/product/bc035f6c-df1b-47a9-bf40-9ad59a5eb276.jfif",
+        "link": "/all-categories?categories=14"
+      },
+      {
+        "id": 17,
+        "code": "Midi dress",
+        "name": "Đầm midi",
+        "parentId": 7,
+        "path": "7/17",
+        "logoUrl": "/product/b8c57432-4aa6-4842-8d18-c20fe126327f.jfif",
+        "link": "/all-categories?categories=17"
+      },
+      {
+        "id": 20,
+        "code": "Midi skirt",
+        "name": "Chân váy midi",
+        "parentId": 2,
+        "path": "2/20",
+        "logoUrl": "/product/cbd660fc-d563-4619-8f55-a4a78dad6fb8.jpeg",
+        "link": "/all-categories?categories=20"
+      },
+      {
+        "id": 58,
+        "code": "Bikini set",
+        "name": "Set đồ bơi",
+        "parentId": 31,
+        "path": "31/58",
+        "logoUrl": "/product/95f6ce71-7692-4045-a5cb-d57046d9f919.jpg",
+        "link": "/all-categories?categories=58"
+      },
+      {
+        "id": 1,
+        "code": "Pant",
+        "name": "Quần",
+        "parentId": 102,
+        "path": "1",
+        "logoUrl": "/product/aab85843-40fb-4dfa-a1a2-3b98334b8659.jfif",
+        "description": "",
+        "link": "/all-categories?categories=1"
+      },
+      {
+        "id": 15,
+        "code": "Fur coat",
+        "name": "Áo lông",
+        "parentId": 9,
+        "path": "9/15",
+        "logoUrl": "/product/7d406693-c881-40d8-a151-1d1c7472c784.jfif",
+        "link": "/all-categories?categories=15"
+      },
+      {
+        "id": 23,
+        "code": "Sexy top",
+        "name": "Áo hai dây",
+        "parentId": 8,
+        "path": "8/23",
+        "logoUrl": "/product/f0e572b5-53a2-42f8-a711-69a05d268222.png",
+        "link": "/all-categories?categories=23"
+      },
+      {
+        "id": 25,
+        "code": "Bodycon dress",
+        "name": "Đầm bodycon",
+        "parentId": 7,
+        "path": "7/25",
+        "logoUrl": "/product/9a3e1a2d-8590-4d01-8711-35a8758f0d26.png",
+        "link": "/all-categories?categories=25"
+      },
+      {
+        "id": 38,
+        "code": "Set",
+        "name": "Set bộ",
+        "parentId": 102,
+        "path": "38",
+        "logoUrl": "/product/540dc81f-8c52-4ad0-b7e0-3da1c4c7989a.png",
+        "link": "/all-categories?categories=38"
+      },
+      {
+        "id": 35,
+        "code": " Overalls",
+        "name": "Đồ liền thân",
+        "parentId": 102,
+        "path": "35",
+        "logoUrl": "/product/d36c109f-10bf-454e-9b25-567f742e2d13.png",
+        "link": "/all-categories?categories=35"
+      },
+      {
+        "id": 31,
+        "code": "Bikini",
+        "name": "Đồ bơi",
+        "parentId": 102,
+        "path": "31",
+        "logoUrl": "/product/39e77d87-c498-47a4-a00e-d8e38a32d70d.png",
+        "link": "/all-categories?categories=31"
+      },
+      {
+        "id": 39,
+        "code": "Accessories",
+        "name": "Phụ kiện",
+        "path": "39",
+        "logoUrl": "/product/a5ee961e-4fc0-4ed4-bb0f-ba626327eab2.png",
+        "link": "/all-categories?categories=39"
+      },
+      {
+        "id": 41,
+        "code": "Ao dai",
+        "name": "Áo dài/ Đồ truyền thống",
+        "parentId": 102,
+        "path": "41",
+        "logoUrl": "/product/6d7e7954-565a-4ebf-958f-95912bea1d46.png",
+        "link": "/all-categories?categories=41"
+      },
+      {
+        "id": 54,
+        "code": "Maternity clothes",
+        "name": "Đồ bầu",
+        "parentId": 102,
+        "path": "54",
+        "logoUrl": "/product/a8492f30-f377-41fe-a879-32d5bfc8fd66.jpg",
+        "link": "/all-categories?categories=54"
+      },
+      {
+        "id": 55,
+        "code": "Shoes - Sandal",
+        "name": "Giày dép",
+        "path": "55",
+        "logoUrl": "/product/1d9a897f-c879-4c6d-8ebe-fd51d13faa8b.jpg",
+        "link": "/all-categories?categories=55"
+      }
+    ]
+  },
+  {
+    "text": "Thương hiệu",
+    "link": "#",
+    "brandItems": [
+      {
+        "id": 440,
+        "name": " XCESSMODE",
+        "description": "Slow fashion sort of love.",
+        "logo": "/product/31cc7a0b-8b7e-4f3a-b4c6-c4edecb87611.png",
+        "link": "/all-categories?brands=440"
+      },
+      {
+        "id": 466,
+        "name": "aaia.stusios",
+        "description": "Based in Ho Chi Minh City",
+        "logo": "/product/7eb530a7-146b-47da-adc7-511e23cfe54b.jpg",
+        "link": "/all-categories?brands=466"
+      },
+      {
+        "id": 470,
+        "name": "AEVA Atelier",
+        "description": "Design and Fashion",
+        "logo": "/product/c801e369-abef-48a3-bae7-01953ffa19ba.jpg",
+        "link": "/all-categories?brands=470"
+      },
+      {
+        "id": 496,
+        "name": "Aiai Studio",
+        "description": "Feeling good, dressing better",
+        "logo": "/product/e7a482cb-05c7-4d50-b3f0-bd0300d4f449.jpg",
+        "link": "/all-categories?brands=496"
+      },
+      {
+        "id": 116,
+        "name": "Angeletta",
+        "description": "Thương hiệu thiết kế thời trang cao cấp",
+        "logo": "/product/d7e4c197-69b2-413f-8686-01ecaf084a10.png",
+        "link": "/all-categories?brands=116"
+      },
+      {
+        "id": 166,
+        "name": "Ayserkris",
+        "description": "Based on Ha Noi",
+        "logo": "/product/f8caebe6-6735-4c16-a00e-4d5bdf8668ae.jpg",
+        "link": "/all-categories?brands=166"
+      },
+      {
+        "id": 471,
+        "name": "Balmsóu",
+        "description": "Ig @balmsou_official",
+        "logo": "/product/73e2b9c5-849d-4563-b495-232e5a573040.jpg",
+        "link": "/all-categories?brands=471"
+      },
+      {
+        "id": 151,
+        "name": "Bandage Dress",
+        "description": "Thời trang nữ US & UK & BANDAGE CAO CẤP",
+        "logo": "/product/fa4c7a3f-980a-492d-acf1-51c444ee396a.jpg",
+        "link": "/all-categories?brands=151"
+      },
+      {
+        "id": 355,
+        "name": "BARC.GARMENT",
+        "description": "Embellishment Yourself !",
+        "logo": "/product/18695240-7be8-439c-8e86-a339105096ba.jpg",
+        "link": "/all-categories?brands=355"
+      },
+      {
+        "id": 174,
+        "name": "Beloved",
+        "description": "Based on HN",
+        "logo": "/product/7338d8da-e0a6-435d-b864-12deb341db22.png",
+        "link": "/all-categories?brands=174"
+      },
+      {
+        "id": 507,
+        "name": "BIGENA",
+        "description": "Thank you for being part of our journey",
+        "logo": "/product/fedf6647-de97-479e-8c49-7d0cce4750be.jpg",
+        "link": "/all-categories?brands=507"
+      },
+      {
+        "id": 388,
+        "name": "BONJOUR",
+        "description": "CONTEMPORARY - ELEGANT - CHARISMATIC\nhttps://www.facebook.com/bonjourindanang",
+        "logo": "/product/0809fb16-d278-4c8b-9658-7807b4d9afcc.jpg",
+        "link": "/all-categories?brands=388"
+      },
+      {
+        "id": 172,
+        "name": "BUPBES",
+        "description": "Based on Sai Gon. \nHotline: 0944994582\n",
+        "logo": "/product/818676f4-fe0b-4c84-8baa-1774e9acecb8.jpg",
+        "link": "/all-categories?brands=172"
+      },
+      {
+        "id": 310,
+        "name": "BY JENNY",
+        "description": "BY JENNY - Thiết kế & Thời trang",
+        "logo": "/product/a8a9149a-2704-4289-97b3-23be7f058502.jpg",
+        "link": "/all-categories?brands=310"
+      },
+      {
+        "id": 126,
+        "name": "BYDI",
+        "description": "BYDI - đồng hành và tôn vinh vẻ đẹp của Nàng. Hotline 0867767576",
+        "logo": "/product/2407ae57-6477-4c65-b144-31edf3f7c95d.jpg",
+        "link": "/all-categories?brands=126"
+      },
+      {
+        "id": 389,
+        "name": "Calissandra Atelier",
+        "description": "Where Elegance Meets Artistry \nhttps://www.facebook.com/calissandra.atelier\n",
+        "logo": "/product/7d53efeb-3957-4f95-b144-ceb5b051203e.jpg",
+        "link": "/all-categories?brands=389"
+      },
+      {
+        "id": 129,
+        "name": "Calista De Minh Thanh",
+        "description": "Bất kì ai cũng có thể trở nên toả sáng, \nhãy để Calista giúp bạn làm điều đó.",
+        "logo": "/product/6d3d82d6-80d7-4f9d-9ea1-c2ae6c165f10.png",
+        "link": "/all-categories?brands=129"
+      },
+      {
+        "id": 6,
+        "name": "CHATS / CDAM",
+        "description": "Chats - A creative Vietnamese fashion brand founded in Hanoi, designed by Cuong Dam. C.Dam - made of you!",
+        "logo": "/product/205f6ae9-b803-41bf-a233-90505fb59e0d.jpeg",
+        "link": "/all-categories?brands=6"
+      },
+      {
+        "id": 444,
+        "name": "CHEN",
+        "description": "A Vietnamese fashion house rooted in Elegance and Sensuality",
+        "logo": "/product/ce807773-2ae1-41d4-8643-ea1b0dd0385c.png",
+        "link": "/all-categories?brands=444"
+      },
+      {
+        "id": 474,
+        "name": "CHÉRIEON",
+        "description": "Chérieon\nWorldwide Shipping",
+        "link": "/all-categories?brands=474"
+      },
+      {
+        "id": 508,
+        "name": "COCO COUTURE",
+        "description": "STORE: 174/40 Đặng Văn Ngữ, Phường Phú Nhuận\n(Hoặc lối vào tại 281/39/16 Lê Văn Sỹ, Phường Tân Sơn Hòa)\n0345670379 ( SMS - ZaLo )\n",
+        "logo": "/product/f7f8de8c-5bc5-455f-82be-91b4354705bb.jpeg",
+        "link": "/all-categories?brands=508"
+      },
+      {
+        "id": 77,
+        "name": "COCO SIN",
+        "description": "COCOSIN is Vietnamese fashion brand based in Ho Chi Minh since 2012. We offer splendidly trendy clothes for women with affordable price.",
+        "logo": "/product/a893373c-1438-4b83-b8c7-77d2b9c5c941.jpg",
+        "link": "/all-categories?brands=77"
+      },
+      {
+        "id": 503,
+        "name": "DAHLIA ATELIER",
+        "description": "WORLDWIDE SHIPPING \nHotline: (+84) 969 546 944\nShipping from HCM City, Vietnam",
+        "logo": "/product/459777ab-15cb-43db-8732-3fe53f802f96.jpg",
+        "link": "/all-categories?brands=503"
+      },
+      {
+        "id": 456,
+        "name": "Daisy and Rose",
+        "description": "Daisy.n.Rose\n•high-end tailor house\n•founded in 2016",
+        "logo": "/product/b7e8facd-7100-49c3-8fa7-9ed46459880d.png",
+        "link": "/all-categories?brands=456"
+      },
+      {
+        "id": 17,
+        "name": "Darling Diva",
+        "description": "Darling Diva nơi bạn tìm thấy sự quyến rũ của chính mình",
+        "logo": "/product/b1ef0791-a78a-409c-b494-bf1412e2eb4f.jpg",
+        "link": "/all-categories?brands=17"
+      },
+      {
+        "id": 111,
+        "name": "Das La Vie",
+        "description": "Design & tayloring measurements - limmited stock",
+        "logo": "/product/69abfcbb-0220-45bf-ba1b-4ebfe0793bd3.jpg",
+        "link": "/all-categories?brands=111"
+      },
+      {
+        "id": 97,
+        "name": "DATT",
+        "description": "Thương hiệu thiết kế thời trang cao cấp.\nHotline: 0961919998",
+        "logo": "/product/e174b14b-febb-4d55-84db-9bb82e0ab143.jpg",
+        "link": "/all-categories?brands=97"
+      },
+      {
+        "id": 15,
+        "name": "De Nio",
+        "description": "Women's Clothing.\nHotline: 0915935838\nStore HCM: 0964830411",
+        "logo": "/product/0d2c323b-5356-424c-839a-42ec509c1f77.jpg",
+        "link": "/all-categories?brands=15"
+      },
+      {
+        "id": 16,
+        "name": "DEAR JOSÉ",
+        "description": "Shop: www.dearjose.com\nCustomer Service: +84 79 845 0679\nStore: 0901437569",
+        "logo": "/product/3c1421f0-4389-4c0a-9955-6918cf96d8eb.jpg",
+        "link": "/all-categories?brands=16"
+      },
+      {
+        "id": 326,
+        "name": "December Chris ",
+        "description": "We aim to redefine minimal and classy fashion for confident-independent-sophisticated women.",
+        "logo": "/product/20c8d237-2565-4de8-99d4-1067c021ecd3.jpg",
+        "link": "/all-categories?brands=326"
+      },
+      {
+        "id": 484,
+        "name": "DELICIAE",
+        "description": "Worldwide shipping",
+        "logo": "/product/0565a558-06c6-4ad3-94d1-251b9c1e775c.jpg",
+        "link": "/all-categories?brands=484"
+      },
+      {
+        "id": 458,
+        "name": "DER MOND",
+        "description": "Empowering you with the beauty of WISDOM and CHARM in our CLASSIC design",
+        "logo": "/product/a4f5c4ee-26a7-44fc-b8b8-f78b147eae98.png",
+        "link": "/all-categories?brands=458"
+      },
+      {
+        "id": 487,
+        "name": "Dési Studio",
+        "description": "My soul in your choice",
+        "logo": "/product/12170bd2-1987-4204-9a65-a2f48c6d503c.png",
+        "link": "/all-categories?brands=487"
+      },
+      {
+        "id": 473,
+        "name": "DeTHEIA",
+        "description": "DeTHEIA Store:\n• 77 Ba Trieu street, Cua Nam ward, Ha Noi \n• May 10 Store, 95 Bach Dang street, Hong Bang ward, Hai Phong City, Viet Nam\n• 1st floor/196 Nguyen Dinh Chieu street, Xuan Hoa ward, Ho Chi Minh City, Viet Nam\nHotline: +84 91 663 11 88",
+        "link": "/all-categories?brands=473"
+      },
+      {
+        "id": 505,
+        "name": "DEZUS",
+        "description": "Thiết kế và thời trang",
+        "logo": "/product/9cbbeede-3707-4ac5-ae22-9ab57f3188da.jpg",
+        "link": "/all-categories?brands=505"
+      },
+      {
+        "id": 479,
+        "name": "DINS Swimwear",
+        "description": "Swimwear Store",
+        "logo": "/product/431716b2-a9c6-421f-9d62-0afd6ad117c4.jpg",
+        "link": "/all-categories?brands=479"
+      },
+      {
+        "id": 340,
+        "name": "DOUBLEBIZZ",
+        "description": "doublebizz2022@gmail.com for more collaboration",
+        "logo": "/product/8cdb0ffd-3787-47e6-a84e-90f349525713.jpg",
+        "link": "/all-categories?brands=340"
+      },
+      {
+        "id": 486,
+        "name": "Du Nhiên",
+        "description": "Du Nhiên tự hào là đơn vị trẻ tiên phong đưa “tơ tằm truyền thống Việt Nam” ứng dụng vào đời sống hiện đại.",
+        "logo": "/product/b4511fc4-6b9b-4568-b58d-26596007ea18.jpeg",
+        "link": "/all-categories?brands=486"
+      },
+      {
+        "id": 448,
+        "name": "Dune De Label",
+        "description": "Bikini ~ Swimwear ~ Ready to wear",
+        "logo": "/product/f0c1a5ef-2c6f-42e0-b5f4-2d9ab5a55e07.jpg",
+        "link": "/all-categories?brands=448"
+      },
+      {
+        "id": 445,
+        "name": "DUU.STU",
+        "description": " Lazy but chic",
+        "logo": "/product/d1c0eca3-5eaa-49ee-a82b-795479254764.png",
+        "link": "/all-categories?brands=445"
+      },
+      {
+        "id": 265,
+        "name": "ĐING ĐANG",
+        "description": "ĐING ĐANG - Nơi những xúc cảm xưa– nay gặp gỡ, những rung động hoài niệm cùng bản thể tự do bất quy tắc giao thoa",
+        "logo": "/product/62a0389e-f3a5-427f-bd06-dbb2ce8651c9.jpg",
+        "link": "/all-categories?brands=265"
+      },
+      {
+        "id": 269,
+        "name": "EDINI",
+        "description": "EDINI - Ra đời để sắp xếp lại những giá trị và tôn vinh tinh thần “indie” trong mỗi cô gái hiện đại",
+        "logo": "/product/3938f142-9248-4d5a-b125-b15e65caebcd.jpg",
+        "link": "/all-categories?brands=269"
+      },
+      {
+        "id": 483,
+        "name": "em.MAD",
+        "description": "Based in Hanoi\n",
+        "logo": "/product/a691e91c-5ba6-4f85-9d25-46da3baf8ab9.jpg",
+        "link": "/all-categories?brands=483"
+      },
+      {
+        "id": 469,
+        "name": "EMPAL",
+        "description": "Design and Fashion",
+        "logo": "/product/cbde74dc-2545-46e8-ac14-512cda334381.jpg",
+        "link": "/all-categories?brands=469"
+      },
+      {
+        "id": 511,
+        "name": "ENKA VIỆT NAM",
+        "description": "ENKA không chỉ là brand thời trang, mà còn là người bạn đồng hành trong mọi phiên bản của nàng",
+        "logo": "/product/0f3fc576-c09f-4096-92f0-9bf1b2b4b8e4.jpg",
+        "link": "/all-categories?brands=511"
+      },
+      {
+        "id": 23,
+        "name": "ERYS STUDIO",
+        "description": "Elegance with a hint of sexiness, simplicity without banality, ERYS is doubtlessly a flawless reflection of modern women – young, stubborn but still immensely attractive with full of confidence.",
+        "logo": "/product/3b756f29-c84b-4eac-81e7-310db40794bb.jpg",
+        "link": "/all-categories?brands=23"
+      },
+      {
+        "id": 213,
+        "name": "ESTHER",
+        "description": "Quần áo (Thương hiệu)",
+        "logo": "/product/e15f0547-d518-4371-9b52-6d4e1c012644.jpeg",
+        "link": "/all-categories?brands=213"
+      },
+      {
+        "id": 337,
+        "name": "ESTHER STUDIOS",
+        "description": "You’re becoming who you are meant to be….",
+        "logo": "/product/fcb3d5b0-6bd8-474c-a5ef-681bea0b8c70.jpg",
+        "link": "/all-categories?brands=337"
+      },
+      {
+        "id": 161,
+        "name": "FANCì CLUB",
+        "description": "VIETNAM BASED\nHotline: 075283991/ 0706540868",
+        "logo": "/product/a37c4443-2b5b-4c36-b303-98070f2b63b7.png",
+        "link": "/all-categories?brands=161"
+      },
+      {
+        "id": 472,
+        "name": "FEIIN Atelier",
+        "description": "Based in HCM",
+        "logo": "/product/8ebd532e-5ba9-4970-908f-05da5cf5c578.jpg",
+        "link": "/all-categories?brands=472"
+      },
+      {
+        "id": 409,
+        "name": "Felixx Brand ",
+        "description": "Felixx Brand ",
+        "logo": "/product/622bd5c5-5863-407d-9114-101d0097477b.jpg",
+        "link": "/all-categories?brands=409"
+      },
+      {
+        "id": 377,
+        "name": "FENG Atelier ",
+        "description": "Gió bên hiên nhà Maison LONG",
+        "logo": "/product/458b8c45-6374-4fda-a6c2-3d74fbbe9633.jpg",
+        "link": "/all-categories?brands=377"
+      },
+      {
+        "id": 510,
+        "name": "FIND YA WINGS",
+        "description": "Thiết kế nội địa Trung",
+        "logo": "/product/84b88f63-51e1-4cbb-bc15-cd9c37df07aa.jpg",
+        "link": "/all-categories?brands=510"
+      },
+      {
+        "id": 322,
+        "name": "Firefly Studio",
+        "description": "Firefly Studio",
+        "logo": "/product/5645603f-68e5-40ba-bee0-230ff998acfd.jpg",
+        "link": "/all-categories?brands=322"
+      },
+      {
+        "id": 83,
+        "name": "GIANA",
+        "description": "Girl at heart.\nDiscover the world of #GIANA\nHotline: 0934192345",
+        "logo": "/product/a1c5ee10-7c44-4584-9cd3-a1e23d826b16.png",
+        "link": "/all-categories?brands=83"
+      },
+      {
+        "id": 481,
+        "name": "GILL BABY",
+        "description": "JOIN OUR TRENDY CLUB!",
+        "logo": "/product/0c291319-5e7b-4411-ad7d-84577686be3b.jpg",
+        "link": "/all-categories?brands=481"
+      },
+      {
+        "id": 26,
+        "name": "Glamdoll",
+        "description": "Fashion for girls by girl",
+        "logo": "/product/faf51c79-f2ec-4ed2-a6e4-9be4829b5755.jpg",
+        "link": "/all-categories?brands=26"
+      },
+      {
+        "id": 443,
+        "name": "Glossy Club",
+        "description": "Glossy Club",
+        "logo": "/product/de61ce4b-ae6f-408c-99d0-d2fb2a17ed22.jpg",
+        "link": "/all-categories?brands=443"
+      },
+      {
+        "id": 110,
+        "name": "H2B à La Mode",
+        "description": "Thương hiệu thời trang thiết kế cao cấp.\nHotline: 0779958916",
+        "logo": "/product/ea5cf4cc-d74d-40dd-9217-01d99dd56766.jpg",
+        "link": "/all-categories?brands=110"
+      },
+      {
+        "id": 262,
+        "name": "HA VU",
+        "description": "HA VU - Thiết kế & Thời trang",
+        "logo": "/product/3cda8b9f-bf8b-4b0c-8814-cc99e1b670e5.jpg",
+        "link": "/all-categories?brands=262"
+      },
+      {
+        "id": 352,
+        "name": "Hangkao",
+        "description": "Cửa hàng quần áo",
+        "logo": "/product/cedc37d4-e6ec-457b-b5a9-4567f192bf0b.jpg",
+        "link": "/all-categories?brands=352"
+      },
+      {
+        "id": 494,
+        "name": "HEBE Design",
+        "description": " HEBE stands for stylish glamorous fashion",
+        "logo": "/product/13b0fcba-f3eb-408f-aa4a-a19091b8e707.jpg",
+        "link": "/all-categories?brands=494"
+      },
+      {
+        "id": 499,
+        "name": "HEIDI HN",
+        "description": "A sense of glamor",
+        "logo": "/product/fbb812f0-5abe-441b-82e8-4b8ac59f1014.jpg",
+        "link": "/all-categories?brands=499"
+      },
+      {
+        "id": 425,
+        "name": "Huelleyhuelley",
+        "description": "Worldwide Shipping\n",
+        "logo": "/product/6c440b1d-9d76-49b3-9381-9919693407d2.jpg",
+        "link": "/all-categories?brands=425"
+      },
+      {
+        "id": 196,
+        "name": "HUELLEYROSE",
+        "description": "@huelleyrose\nCửa hàng quần áo",
+        "logo": "/product/6e4e490b-37b0-48f4-9177-1be28a91a32b.jpeg",
+        "link": "/all-categories?brands=196"
+      },
+      {
+        "id": 80,
+        "name": "Huong Boutique",
+        "description": "Định hướng phong cách thời trang.",
+        "logo": "/product/d2a23b14-e184-4610-bb9d-5f1d436e700c.JPG",
+        "link": "/all-categories?brands=80"
+      },
+      {
+        "id": 286,
+        "name": "IAMCOCO",
+        "description": "IAMCOCO - Quần áo",
+        "logo": "/product/c428c51a-ab72-4929-9609-d222f046a37c.jpg",
+        "link": "/all-categories?brands=286"
+      },
+      {
+        "id": 321,
+        "name": "ibiboss__",
+        "description": "ibiboss__",
+        "logo": "/product/3ec7b4b5-0306-401c-90cc-8bd4e8258744.jpg",
+        "link": "/all-categories?brands=321"
+      },
+      {
+        "id": 370,
+        "name": "iebikinis",
+        "description": "Handcrafted one by one\nHotline:  0835699993",
+        "link": "/all-categories?brands=370"
+      },
+      {
+        "id": 282,
+        "name": "INTO.EIGHT",
+        "description": "INTO.EIGHT - Trang phục & quần áo",
+        "logo": "/product/67fb23b1-be22-48ae-a56f-79d40e7c3c8e.jpg",
+        "link": "/all-categories?brands=282"
+      },
+      {
+        "id": 380,
+        "name": "JENNIE CHOO / JC de JC",
+        "description": "Forever an extra-ordinary princess",
+        "logo": "/product/cee66997-e0c8-4713-b0cd-c053f0b43537.jpeg",
+        "link": "/all-categories?brands=380"
+      },
+      {
+        "id": 490,
+        "name": "JEOR",
+        "description": "Fashion that feels - fashion that gives",
+        "logo": "/product/5d12585e-b2e6-4c4d-ad95-1acd61c3d921.jpg",
+        "link": "/all-categories?brands=490"
+      },
+      {
+        "id": 254,
+        "name": "JIRENE",
+        "description": "JIRENE - Thiết kế & Thời trang",
+        "logo": "/product/d3d8a427-0bea-44e8-8639-396f61de54b4.jpg",
+        "link": "/all-categories?brands=254"
+      },
+      {
+        "id": 500,
+        "name": "JOLIE LADY",
+        "description": "Thiết kế & Thời Trang",
+        "logo": "/product/37bb5b3a-9905-4b34-b5fd-83526b6f52f3.jpg",
+        "link": "/all-categories?brands=500"
+      },
+      {
+        "id": 268,
+        "name": "Joséphine ",
+        "description": "Joséphine  - Thiết kế & Thời trang",
+        "logo": "/product/519d90e2-ed8e-4306-aa73-98ef6e8d2d09.jpg",
+        "link": "/all-categories?brands=268"
+      },
+      {
+        "id": 171,
+        "name": "JUBIN STUDIO",
+        "description": "Vẻ đẹp thanh lịch, sắc sảo cùng tinh thần chủ động, phóng khoáng cho các cô gái, Jubin ra đời với những thiết kế tối giản nhưng vẫn ấn tượng trong từng chi tiết",
+        "logo": "/product/2296e7ce-4948-4a3e-8e82-39c6e5230a41.jpg",
+        "link": "/all-categories?brands=171"
+      },
+      {
+        "id": 115,
+        "name": "K CLOSET",
+        "description": "K CLOSET là thương hiệu thời trang thiết kế Việt dành cho phái đẹp. K CLOSET mang đến tinh thần thiết kế: \"Nữ tính, thanh lịch, tinh tế và sang trọng.\"",
+        "logo": "/product/723c4c6f-aefc-4b9c-8c4f-e06632302e00.jpg",
+        "link": "/all-categories?brands=115"
+      },
+      {
+        "id": 489,
+        "name": "KAD Design",
+        "description": "KAD BRAND - Nơi chiếc váy kể câu chuyện của nàng.",
+        "logo": "/product/a920308c-c082-4c39-84c0-36da9cb3f5de.jpg",
+        "link": "/all-categories?brands=489"
+      },
+      {
+        "id": 36,
+        "name": "KAMOSET",
+        "description": "We're KAMOSET, an online Women's Designer Clothing store. We elevate your inside-out beauty. Let be your own muse.",
+        "logo": "/product/027b253b-090f-4837-b489-20609a84a5e9.jpg",
+        "link": "/all-categories?brands=36"
+      },
+      {
+        "id": 193,
+        "name": "KEIRA TONG",
+        "description": "Launched in September 2022, Keira Tong is a gift that elite women worldwide choose to give themselves",
+        "logo": "/product/1d292835-1ae1-4f43-a74c-c8e0ee54e0e0.jpeg",
+        "link": "/all-categories?brands=193"
+      },
+      {
+        "id": 192,
+        "name": "KISSERINE",
+        "description": "Cửa hàng quần áo nữ",
+        "logo": "/product/d47a5d3e-dda0-4aed-b77c-15ea7a70380b.jpeg",
+        "link": "/all-categories?brands=192"
+      },
+      {
+        "id": 179,
+        "name": "L Seoul / LSOUL",
+        "description": "Based in Viet Nam",
+        "logo": "/product/1942616a-5d3c-4dca-aa52-e183acfcc48c.jpg",
+        "link": "/all-categories?brands=179"
+      },
+      {
+        "id": 330,
+        "name": "La Vierge ",
+        "description": "Where every tough ignites desire ",
+        "logo": "/product/1f1c4067-c256-4b62-9e37-8f935f36f258.jpg",
+        "link": "/all-categories?brands=330"
+      },
+      {
+        "id": 368,
+        "name": "Lace.Lingerielover ",
+        "description": "Established in 2018, we are handmade lingerie brand with love",
+        "logo": "/product/193716d7-9d4a-4ad7-bdb8-70e6bb9245ad.jpg",
+        "link": "/all-categories?brands=368"
+      },
+      {
+        "id": 495,
+        "name": "LALAVIS",
+        "description": "Design & fashion",
+        "logo": "/product/4052c1f7-05b9-4d62-946a-c3e84bbeb54f.jpg",
+        "link": "/all-categories?brands=495"
+      },
+      {
+        "id": 177,
+        "name": "LALIN",
+        "description": "Lalin mong mỏi trở thành nơi gặp gỡ những niềm cảm hứng trên quãng thanh xuân của mỗi cô gái...",
+        "logo": "/product/7501b0eb-63bd-46b1-b5ae-859feaf936b8.jpg",
+        "link": "/all-categories?brands=177"
+      },
+      {
+        "id": 279,
+        "name": "LALING",
+        "description": "LALING by LINH PHUNG BRAND",
+        "logo": "/product/0d332e6d-37e9-43d5-9e75-18ce2540b40a.jpg",
+        "link": "/all-categories?brands=279"
+      },
+      {
+        "id": 504,
+        "name": "LAMAI Atelier",
+        "description": "LAMAI is where handcrafted fashion meets the quiet power of femininity.",
+        "logo": "/product/45e22664-acb7-466b-87ad-461a446dc1df.jpg",
+        "link": "/all-categories?brands=504"
+      },
+      {
+        "id": 461,
+        "name": "lamoss.bikinii",
+        "description": "Bikini-Dress",
+        "logo": "/product/eac22317-7a97-4420-bc18-f91550d8d697.png",
+        "link": "/all-categories?brands=461"
+      },
+      {
+        "id": 39,
+        "name": "LANE JT",
+        "description": "Women's Clothing.",
+        "logo": "/product/795a7222-243c-45d0-a6b3-932458249c6b.jpg",
+        "link": "/all-categories?brands=39"
+      },
+      {
+        "id": 117,
+        "name": "Larmes",
+        "description": "Thương hiệu thiết kế thời trang Larmes với phong cách sang trọng, tinh tế cùng nàng diện từ công sở đến các buổi tiệc sang trọng.",
+        "logo": "/product/351650e5-058a-43ab-92b2-426dde308098.jpg",
+        "link": "/all-categories?brands=117"
+      },
+      {
+        "id": 208,
+        "name": "LAVIICI",
+        "description": "Thiết kế & Thời trang",
+        "logo": "/product/c448fe74-91ba-4407-82c0-7e02e9190ca3.jpeg",
+        "link": "/all-categories?brands=208"
+      },
+      {
+        "id": 405,
+        "name": "LE SOLEIL",
+        "description": "LE SOLEIL là thương hiệu thời trang thiết kế cao cấp trẻ trung - hiện đại",
+        "logo": "/product/4c23bd3e-c0b1-49b3-8aae-86f57ec510d6.jpg",
+        "link": "/all-categories?brands=405"
+      },
+      {
+        "id": 113,
+        "name": "LÉGER",
+        "description": "\"Awake the muse inside you\"",
+        "logo": "/product/684f01b0-9359-4529-ae66-4607ce0c03c4.jpg",
+        "link": "/all-categories?brands=113"
+      },
+      {
+        "id": 463,
+        "name": "LEMON LOVE",
+        "description": "LemonLove - Made of you",
+        "logo": "/product/e8169d30-0677-48d8-8655-8823a1c641fa.jpg",
+        "link": "/all-categories?brands=463"
+      },
+      {
+        "id": 78,
+        "name": "LINH PHUNG BRAND",
+        "description": "LINH PHUNG là đứa con tinh thần đầu tiên của Linh, với niềm đam mê và mong muốn mang đến cho khách hàng những trải nghiệm hoàn toàn khác biệt trong thị trường thời trang thiết kế tại Việt Nam.",
+        "logo": "/product/1fbc7b01-dba0-4af4-96f3-d9733ad09247.jpg",
+        "link": "/all-categories?brands=78"
+      },
+      {
+        "id": 316,
+        "name": "LINISS.OFFICIAL",
+        "description": "Liniss là thương hiệu thời trang nữ theo định hướng hiện đại và cá tính mang trong mình sự khác biệt và nét đặc trưng riêng.\nCác thiết kế của Liniss thể hiện vẻ đẹp đa chiều, tôn vinh sự quyến rũ, nữ quyền và độc lập.",
+        "logo": "/product/b0be343b-cf64-41ba-a35c-092390f7cb98.jpg",
+        "link": "/all-categories?brands=316"
+      },
+      {
+        "id": 46,
+        "name": "LONG NG/ PHUNG MINH LONG",
+        "description": "Enjoy your life with LONG NG - Life with so many interesting things that need you to discover, we will bring the happiest & most meaningful things for you.",
+        "logo": "/product/fc5bbf60-3c15-40f4-b924-b6a1ea4b8557.jpg",
+        "link": "/all-categories?brands=46"
+      },
+      {
+        "id": 112,
+        "name": "Lovelyn",
+        "description": "Asian Designer Brand",
+        "logo": "/product/846e67cf-8aef-45ca-b604-d15555086fa7.jpg",
+        "link": "/all-categories?brands=112"
+      },
+      {
+        "id": 468,
+        "name": "LUCILLA ",
+        "description": "LUCILLA by JOSÉPHINE",
+        "logo": "/product/81e953d9-e259-4876-8f18-b8eaa7e22cff.jpg",
+        "link": "/all-categories?brands=468"
+      },
+      {
+        "id": 485,
+        "name": "Lueysor",
+        "description": "Instagram: lueysor.official",
+        "logo": "/product/c9680e22-9dc4-4123-a0c8-07d654e679e7.jpg",
+        "link": "/all-categories?brands=485"
+      },
+      {
+        "id": 92,
+        "name": "MADDY HATES ROSE",
+        "description": "Ngọt ngào - Lãng mạn -Mộng mơ\nThời trang thiết kế dành cho phái đẹp",
+        "logo": "/product/fbb06d3a-04be-4ee5-a366-d1aea2ef7057.png",
+        "link": "/all-categories?brands=92"
+      },
+      {
+        "id": 134,
+        "name": "Maël Femme",
+        "description": "Sẵn sàng giúp các nàng toả sáng tại mọi bữa tiệc dù ngoài trời hay trong nhà. ",
+        "logo": "/product/1ea54f0c-1c2f-4bd1-baa4-1873ff509b1b.png",
+        "link": "/all-categories?brands=134"
+      },
+      {
+        "id": 492,
+        "name": "Mailei Solie",
+        "description": "Mailéi Solie\n",
+        "logo": "/product/4b98739e-44e6-43e0-ab57-e88f98132d91.jpg",
+        "link": "/all-categories?brands=492"
+      },
+      {
+        "id": 333,
+        "name": "Marble Rose ",
+        "description": "Thương hiệu hướng tới sự tối giản, tính trường tồn và nâng niu trải nghiệm người mặc.",
+        "logo": "/product/bd617f8e-283b-4710-9a4b-90df899e387d.jpg",
+        "link": "/all-categories?brands=333"
+      },
+      {
+        "id": 275,
+        "name": "MARE",
+        "description": "MARE - Quần áo nữ",
+        "logo": "/product/9963001a-849f-443b-a1e5-64e59ef07d39.jpg",
+        "link": "/all-categories?brands=275"
+      },
+      {
+        "id": 475,
+        "name": "Méli",
+        "description": "110B1 PHẠM NGỌC THẠCH, TRUNG TỰ, HÀ NỘI\nTẦNG 2, 56 BÀ TRIỆU, PHƯỜNG CỬA NAM, HÀ NỘI\nTẦNG 2, 132 NGUYỄN TRÃI, PHƯỜNG BẾN THÀNH, TP. HỒ CHÍ MINH",
+        "logo": "/product/5c3ed867-2cdd-4dda-8a13-5b49307d57e4.jpg",
+        "link": "/all-categories?brands=475"
+      },
+      {
+        "id": 506,
+        "name": "MERNE",
+        "description": "Modern - Elegant - Powerful\nMERNE - OWN YOUR STYLE, AS YOU ALWAYS\nHotline : 076 622 0123",
+        "logo": "/product/479b79d6-9297-491d-9f0c-f1f4acf4dbc6.jpg",
+        "link": "/all-categories?brands=506"
+      },
+      {
+        "id": 204,
+        "name": "MIN swimwear",
+        "description": "Swimwear",
+        "logo": "/product/f012ed46-d5d2-4ea7-9075-f173681cff0d.jpeg",
+        "link": "/all-categories?brands=204"
+      },
+      {
+        "id": 369,
+        "name": "MIRAE",
+        "description": "Woman's clothing store",
+        "logo": "/product/a4789675-6bfe-427e-9400-b24d927bd2f1.jpeg",
+        "link": "/all-categories?brands=369"
+      },
+      {
+        "id": 150,
+        "name": "MOLLYNISTA",
+        "description": "Các sản phẩm và hình ảnh được thiết kế và đăng ký độc quyền thuộc tài sản của MOLLYNISTA. Mọi sự sao chép dưới bất cứ hình thức là vi phạm luật sở hữu trí tuệ Việt Nam.",
+        "logo": "/product/c1d66bdf-c1e6-4a82-baaf-67782de74168.jpg",
+        "link": "/all-categories?brands=150"
+      },
+      {
+        "id": 297,
+        "name": "MONICO",
+        "description": "MONICO",
+        "logo": "/product/1f0a9f1c-535a-4140-918d-dc26673af239.jpg",
+        "link": "/all-categories?brands=297"
+      },
+      {
+        "id": 276,
+        "name": "MONTSAND",
+        "description": "MONTSAND - Thiết kế & Thời trang",
+        "logo": "/product/93a9fda2-7bd7-43cc-9b4b-4732c8a88038.jpg",
+        "link": "/all-categories?brands=276"
+      },
+      {
+        "id": 446,
+        "name": "MOOD.EMODE",
+        "description": "Tailor House - Atelie",
+        "logo": "/product/7a046b31-5070-42c3-ac4b-d3367e36d584.png",
+        "link": "/all-categories?brands=446"
+      },
+      {
+        "id": 284,
+        "name": "MOORIS",
+        "description": "A designed fashion brand estanlished in 2022 and proundly made in Vietnam",
+        "logo": "/product/b9b277ad-5532-44dc-b6aa-03e834061fa7.jpg",
+        "link": "/all-categories?brands=284"
+      },
+      {
+        "id": 502,
+        "name": "MUCH MORE",
+        "description": "MORE OF ME.MINE TO BE\nA new label,born in Vietnam.\nWorldwide Shipping Available\nThe next more.",
+        "logo": "/product/e9f674b2-fbdc-4f8a-a031-6198d196d75b.jpg",
+        "link": "/all-categories?brands=502"
+      },
+      {
+        "id": 501,
+        "name": "Muddy Rocky",
+        "description": "Hàng thiết kế nội địa Trung",
+        "logo": "/product/bc1f7b32-9d5b-48fb-afc9-dc15aeced0cb.jpg",
+        "link": "/all-categories?brands=501"
+      },
+      {
+        "id": 54,
+        "name": "MUST HAVE",
+        "description": "Thương hiệu thời trang thiết kế MUST HAVE - mang tới sự mới mẻ trong phong cách xoay quanh gam màu chủ đạo trắng và đen, những phom dáng, đường nét táo bạo nhưng vẫn không kém phần tinh tế, sang trọng.",
+        "logo": "/product/7518aa87-debe-45a9-b8fe-ae1d278041ad.png",
+        "link": "/all-categories?brands=54"
+      },
+      {
+        "id": 477,
+        "name": "N27 CORNER",
+        "description": "N27 CORNER",
+        "logo": "/product/f5b299db-8424-4c6b-b22d-78cdaf37b38b.png",
+        "link": "/all-categories?brands=477"
+      },
+      {
+        "id": 498,
+        "name": "Nana baobeii",
+        "description": "Cửa hàng quần áo",
+        "logo": "/product/00ad170b-8192-4831-bc34-6ae9d6ee590b.jpg",
+        "link": "/all-categories?brands=498"
+      },
+      {
+        "id": 394,
+        "name": "NGỌC NGHIÊN ",
+        "description": "NGỌC NGHIÊN  – Áo dài từ lụa tơ tằm cao cấp thế hệ mới.\nHo Chi Minh City.",
+        "logo": "/product/d628aeb9-ca52-4de8-b5d6-5f37eec30995.jpg",
+        "link": "/all-categories?brands=394"
+      },
+      {
+        "id": 464,
+        "name": "NUDEE",
+        "description": "NÜDEE",
+        "logo": "/product/69c58d08-7852-48ff-9960-ab56031e4bf6.png",
+        "link": "/all-categories?brands=464"
+      },
+      {
+        "id": 57,
+        "name": "Oceana London",
+        "description": "OCEANA is a design studio established in 2007 by designer & human Ms. Dang Thuy Duong.",
+        "logo": "/product/9df7bd76-4208-45f2-9a95-df1b0f8e2b73.jpg",
+        "link": "/all-categories?brands=57"
+      },
+      {
+        "id": 198,
+        "name": "OÍA STUDIOS",
+        "description": "Quần áo thương hiệu",
+        "logo": "/product/80a84c0b-d991-414e-9f0f-1f53f2f66a16.jpeg",
+        "link": "/all-categories?brands=198"
+      },
+      {
+        "id": 103,
+        "name": "OnOn MADE / ONONMM",
+        "description": "Thương hiệu thời trang thiết kế cao cấp",
+        "logo": "/product/54731ded-2c08-4804-8f63-8aa2a85512b8.jpg",
+        "link": "/all-categories?brands=103"
+      },
+      {
+        "id": 378,
+        "name": "Ours.studio ",
+        "description": "Instagram: Ours_stu\nBase in Saigon",
+        "logo": "/product/7c5250a3-f36e-4d18-bd66-a513843efc65.jpg",
+        "link": "/all-categories?brands=378"
+      },
+      {
+        "id": 189,
+        "name": "Páramo",
+        "description": "- Thời trang thiết kế có tính ứng dụng cao.\n- Các thiết kế Páramo được ra đời dựa trên đặc trưng cơ thể phụ nữ Việt Nam",
+        "logo": "/product/73150ee2-59dc-4e1a-a6ae-14687672bf03.jpg",
+        "link": "/all-categories?brands=189"
+      },
+      {
+        "id": 291,
+        "name": "PERLA CI",
+        "description": "PERLA CI - Quần áo",
+        "logo": "/product/59834d05-243f-4a8d-bfa0-69d4a23383dd.jpg",
+        "link": "/all-categories?brands=291"
+      },
+      {
+        "id": 386,
+        "name": "Petbychang",
+        "description": "Thời trang thiết kế\n",
+        "logo": "/product/ebe45128-8cbf-4953-aee4-7b3c3793e399.jpg",
+        "link": "/all-categories?brands=386"
+      },
+      {
+        "id": 287,
+        "name": "PHAM",
+        "description": "Quần áo nữ",
+        "logo": "/product/86bdb678-f841-4122-9d65-115a7b169661.jpg",
+        "link": "/all-categories?brands=287"
+      },
+      {
+        "id": 307,
+        "name": "PHAN LINH CHI",
+        "description": "PHAN LINH CHI - Fashion has two purposes: comfort and love. Beauty comes when fashion succeeds",
+        "logo": "/product/3dfdcfc5-96f7-4e23-a381-abc4434d8957.jpg",
+        "link": "/all-categories?brands=307"
+      },
+      {
+        "id": 493,
+        "name": "Princssclub",
+        "description": "Princssclub",
+        "link": "/all-categories?brands=493"
+      },
+      {
+        "id": 451,
+        "name": "RÉSEL STUDIO",
+        "description": "Slow fasion • Produced in-house",
+        "logo": "/product/68d92efd-ba0d-41aa-bade-b48a7b2239c4.png",
+        "link": "/all-categories?brands=451"
+      },
+      {
+        "id": 327,
+        "name": "RIDKID",
+        "description": "Dresses do not define yourself, but the best one does",
+        "logo": "/product/7a913598-f0f6-4e36-a5b8-960f3480b657.jpg",
+        "link": "/all-categories?brands=327"
+      },
+      {
+        "id": 124,
+        "name": "Rosie",
+        "description": "Thiết kế thời trang",
+        "logo": "/product/111346ca-37bd-4a55-a82d-85488222b35f.jpg",
+        "link": "/all-categories?brands=124"
+      },
+      {
+        "id": 482,
+        "name": "RUE de RUE",
+        "description": "Design & fashion",
+        "logo": "/product/176cbbfc-743a-4341-b6dd-1541e6f5aab4.jpg",
+        "link": "/all-categories?brands=482"
+      },
+      {
+        "id": 491,
+        "name": "SANT SOUSI",
+        "description": "Clothing Brand",
+        "logo": "/product/9670d741-63b2-4aa5-9b0c-be69c9d3c6b8.jpg",
+        "link": "/all-categories?brands=491"
+      },
+      {
+        "id": 361,
+        "name": "SAUVEE",
+        "description": "In order to be irreplaceable one must always be different",
+        "logo": "/product/2d618185-631a-477b-9362-22a8669cd48a.jpg",
+        "link": "/all-categories?brands=361"
+      },
+      {
+        "id": 447,
+        "name": "SAY Studios ",
+        "description": "SAY Studios",
+        "logo": "/product/7a70e43d-5d51-49dd-8126-cdf9b447fa4c.jpg",
+        "link": "/all-categories?brands=447"
+      },
+      {
+        "id": 222,
+        "name": "Sensore.studio",
+        "description": "Sensore studio",
+        "link": "/all-categories?brands=222"
+      },
+      {
+        "id": 462,
+        "name": "SHE BY SHJ",
+        "description": "A clothing brand which based in Vietnam with a whole idea of on-trend and fashionable clothing.",
+        "logo": "/product/88372070-9951-4d05-af00-7ecb904a745a.jpg",
+        "link": "/all-categories?brands=462"
+      },
+      {
+        "id": 465,
+        "name": "SIMOI.design",
+        "description": "SI MOI - Chuyên thiết kế, based online in HaNoi",
+        "logo": "/product/30b2cf26-a888-4eb4-9ac1-a4a412606bac.png",
+        "link": "/all-categories?brands=465"
+      },
+      {
+        "id": 135,
+        "name": "Sissy Nation",
+        "description": "Sissy Nation là đứa con tinh thần của 2 cô gái Việt Nam với mong muốn mang đến những thiết kế thời thượng quyến rũ nhưng không kém phần sang trọng cá tính ",
+        "logo": "/product/8eeec6a9-671f-4c4e-af97-69f7141e3fdd.jpg",
+        "link": "/all-categories?brands=135"
+      },
+      {
+        "id": 65,
+        "name": "Sò Vintage",
+        "description": "Theo đuổi phong cách vintage - bohemian phóng khoáng và đầy màu sắc, Sò Vintage vẫn luôn làm mới mình từng ngày để trở thành một thương hiệu đặc biệt cho những cô gái theo đuổi phong cách cũng rất đặc biệt này.",
+        "logo": "/product/cad22486-565e-4631-9b0f-ad56a2957513.jpg",
+        "link": "/all-categories?brands=65"
+      },
+      {
+        "id": 292,
+        "name": "Sodópe.CLUB ",
+        "description": "Sodope.CLUB is a fashion brand base in Vietnam. Shop our signature designer clothing with a catalog of mini skirts, corsets, crop tops, dresses.\n\nHotline: 0775 753 655\n",
+        "logo": "/product/e0432713-bc22-4cbe-9014-af1368d6ff38.jpg",
+        "link": "/all-categories?brands=292"
+      },
+      {
+        "id": 509,
+        "name": "Sophrosyne.atelier",
+        "description": "Tầng 4, số 9 ngõ 35 Tôn Thất Thiệp, Hanoi",
+        "logo": "/product/b7b58246-bc15-404f-bc5d-af57343af52c.jpeg",
+        "link": "/all-categories?brands=509"
+      },
+      {
+        "id": 467,
+        "name": "StressMama",
+        "description": "WELCOME TO STRESSMAMA",
+        "logo": "/product/95a6fcce-1260-4893-a56d-9a2d367aad0f.jpg",
+        "link": "/all-categories?brands=467"
+      },
+      {
+        "id": 476,
+        "name": "TEBI",
+        "description": "Welcome to the world of Tebi. The only licensed seller of Oh Polly and Bo+Tee brands in Vietnam.\n",
+        "logo": "/product/939abac4-dab7-47bd-b613-cb050d732343.jpg",
+        "link": "/all-categories?brands=476"
+      },
+      {
+        "id": 48,
+        "name": "The MAVEN",
+        "description": "MAVEN is a local brand founded in the heart of Ho Chi Minh - Vietnam with an aim to bring the valuable and meaningful things from our creative designers and meticulous hands of our industrious tailors.",
+        "logo": "/product/6e37e7e9-75c4-470d-831d-2b15d5254327.jpg",
+        "link": "/all-categories?brands=48"
+      },
+      {
+        "id": 253,
+        "name": "THE SOUL",
+        "description": "THE SOUL - Làm mới từ những điều đã cũ",
+        "logo": "/product/4206d8e3-711e-4179-8ac5-006cc05eaaab.jpg",
+        "link": "/all-categories?brands=253"
+      },
+      {
+        "id": 314,
+        "name": "The SWAN Ateliere",
+        "description": "The Swan Ateliere Vietnam\nInstagram: @theswanateliere",
+        "logo": "/product/577b2d8a-77d9-4334-a3d1-0aae0309d82e.jpg",
+        "link": "/all-categories?brands=314"
+      },
+      {
+        "id": 442,
+        "name": "Tinymood.official",
+        "description": "LEADING YOU TO YOURSELF",
+        "logo": "/product/6e0211e8-178a-4343-90c4-648c9ae474ea.jpg",
+        "link": "/all-categories?brands=442"
+      },
+      {
+        "id": 105,
+        "name": "Trio Ji",
+        "description": "Trio Ji khai thác hình ảnh người phụ nữ độc lập, mạnh mẽ nhưng vẫn đầy chất tinh tế của các cô gái hiện đại.",
+        "logo": "/product/2120bf7a-0779-48ac-8a3b-74d86d3288df.jpg",
+        "link": "/all-categories?brands=105"
+      },
+      {
+        "id": 497,
+        "name": "VELVET VENOM",
+        "description": "Slow Fashion - Handcrafted",
+        "logo": "/product/630a82fc-5cd9-4441-9123-bcff92e789d8.png",
+        "link": "/all-categories?brands=497"
+      },
+      {
+        "id": 302,
+        "name": "Viery",
+        "description": "Viery - Thiết kế & Thời trang",
+        "logo": "/product/7a9248ac-8504-4e15-9484-3afbaa1865da.jpg",
+        "link": "/all-categories?brands=302"
+      },
+      {
+        "id": 478,
+        "name": "Vintage.Gout",
+        "description": "15 Hai Ba Trung (Q3), Xuan Hoa Ward, Ho Chi Minh city\n10:00AM-10:00PM\n0938997829",
+        "logo": "/product/6101521d-6c32-4cb6-b9d1-0cf841aa8fa9.jpg",
+        "link": "/all-categories?brands=478"
+      },
+      {
+        "id": 323,
+        "name": "Vontier De Montier",
+        "description": "A gift to indulge yourself and embody elegance in every momentq",
+        "logo": "/product/644e7972-397e-408c-979d-636fa790bf7c.jpg",
+        "link": "/all-categories?brands=323"
+      },
+      {
+        "id": 306,
+        "name": "WEWEAR",
+        "description": "WEWEAR - Thiết kế & Thời trang",
+        "logo": "/product/2b0abb4d-24f2-44b9-95aa-86d32aaec89d.jpg",
+        "link": "/all-categories?brands=306"
+      },
+      {
+        "id": 280,
+        "name": "WHITE ANT",
+        "description": "WHITE ANT - Local Brand thời trang cao cấp, định hướng thời trang bền vững",
+        "logo": "/product/8459571e-52fa-4cbf-acc4-e8d722131e97.jpg",
+        "link": "/all-categories?brands=280"
+      },
+      {
+        "id": 73,
+        "name": "WHITE PLAN",
+        "description": "Thời trang thiết kế cao cấp.",
+        "logo": "/product/34304850-49bb-438b-83f2-fc33c7b0be24.jpg",
+        "link": "/all-categories?brands=73"
+      },
+      {
+        "id": 164,
+        "name": "XÉO XỌ",
+        "description": "Xéo Xọ thành lập rất ngẫu nhiên bởi Hương và Hằng, trong một ngày bình thường ở Hà Nội, chúng tôi đi bên nhau và nghĩ mình nên làm gì đó, suy nghĩ lúc ấy rất đơn giản, muốn làm quần áo, muốn ai cũng có đồ đẹp để mặc. ",
+        "logo": "/product/77eda94b-ab53-4b68-857c-584554ad8e8c.jpg",
+        "link": "/all-categories?brands=164"
+      },
+      {
+        "id": 455,
+        "name": "XINHHA",
+        "description": "Ready-to-wear Design",
+        "logo": "/product/8e293070-0c7b-4e96-ac84-3e288cd97b4f.jpg",
+        "link": "/all-categories?brands=455"
+      },
+      {
+        "id": 215,
+        "name": "XY BYMYXY",
+        "description": "Thời trang & Thiết Kế.\nMay mặc (Thương hiệu)",
+        "logo": "/product/9b0820b9-8d26-4adc-a3b8-6af50695c167.jpeg",
+        "link": "/all-categories?brands=215"
+      },
+      {
+        "id": 75,
+        "name": "ZARA",
+        "description": "Zara là một trong những công ty thời trang quốc tế lớn nhất. Zara thuộc Inditex, một trong những tập đoàn phân phối lớn nhất thế giới.",
+        "logo": "/product/0f7efcff-6c18-40d9-b62c-1a57b7c6d1cd.jpg",
+        "link": "/all-categories?brands=75"
+      }
+    ]
+  },
+  {
+    "text": "Sản phẩm giảm giá",
+    "link": "/thanh-ly"
+  }
+]
