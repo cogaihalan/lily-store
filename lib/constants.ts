@@ -1,4 +1,4 @@
-export const IMAGE_BASE_URL = "https://img.rentzy.vn/";
+export const IMAGE_BASE_URL = "https://img.rentzy.vn";
 export const INSTAGRAM_URL = "https://www.instagram.com/tiemdonhahelenn";
 export const ITEMS_PER_PAGE = 18;
 
@@ -9,8 +9,8 @@ export function getImageUrl(path?: string | null): string {
   if (trimmed.startsWith("http://") || trimmed.startsWith("https://")) {
     return trimmed;
   }
-  const normalized = trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
-  return `${IMAGE_BASE_URL}${normalized}`;
+  const normalized = trimmed.replace(/^\/+/, "");
+  return `${IMAGE_BASE_URL.replace(/\/+$/, "")}/${normalized}`;
 }
 
 export function formatVND(amount?: number | null): string {
