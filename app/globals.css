@@ -1,26 +1,56 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fffbfd;
+  --foreground: #4a2335;
+  --pink-header: #fad7e7;
+  --pink-header-top: #f7c7dd;
+  --pink-surface: #fff5f9;
+  --pink-soft: #fdebf3;
+  --pink-primary: #ea6499;
+  --pink-primary-hover: #d84b84;
+  --pink-text: #9e4769;
+  --pink-heading: #e4568d;
+  --pink-border: #f2c6d8;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-pink-header: var(--pink-header);
+  --color-pink-header-top: var(--pink-header-top);
+  --color-pink-surface: var(--pink-surface);
+  --color-pink-soft: var(--pink-soft);
+  --color-pink-primary: var(--pink-primary);
+  --color-pink-primary-hover: var(--pink-primary-hover);
+  --color-pink-text: var(--pink-text);
+  --color-pink-heading: var(--pink-heading);
+  --color-pink-border: var(--pink-border);
+  --font-sans: var(--font-be-vietnam-pro), system-ui, sans-serif;
+  --font-display: var(--font-quicksand), var(--font-be-vietnam-pro), sans-serif;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+}
+
+/* Custom subtle pink scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #f0b8cf;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ea6499;
 }
