@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Be_Vietnam_Pro, Quicksand } from "next/font/google";
 import { AuthModal } from "@/components/auth/AuthModal";
+import { EmailConfirmationWatcher } from "@/components/auth/EmailConfirmationWatcher";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { InstagramFloatingWidget } from "@/components/layout/InstagramFloatingWidget";
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <MiniCartDrawer />
         <LiquidationModal />
         <AuthModal />
+        <EmailConfirmationWatcher />
         <StylistChatbotWidget />
         <InstagramFloatingWidget />
       </body>

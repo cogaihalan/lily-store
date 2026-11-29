@@ -7,6 +7,7 @@ import { GoogleIcon } from "@/components/auth/GoogleIcon";
 import { mapAuthError } from "@/lib/supabase/auth-errors";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
 import { SUPABASE_CONFIG_ERROR_MESSAGE } from "@/lib/supabase/config";
+import { markPendingEmailConfirm } from "@/lib/supabase/pending-confirm";
 import { type AuthModalTab, useUIStore } from "@/stores/use-ui-store";
 
 const MIN_PASSWORD_LENGTH = 8;
@@ -149,8 +150,9 @@ function AuthModalContent() {
           router.refresh();
           return;
         }
+        markPendingEmailConfirm();
         setInfo(
-          `Chúng tôi đã gửi email xác nhận tới ${cleanEmail}. Vui lòng bấm vào liên kết trong email để hoàn tất đăng ký.`
+          `Chúng tôi đã gửi email xác nhận tới ${cleanEmail}. Vui lòng bấm vào liên kết trong email để hoàn tất đăng ký. Trang này sẽ tự cập nhật khi bạn xác nhận xong.`
         );
         return;
       }
