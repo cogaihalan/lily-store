@@ -17,6 +17,9 @@ export function mapAuthError(message: string): string {
   if (msg.includes("weak") || msg.includes("pwned")) {
     return "Mật khẩu quá yếu hoặc đã bị lộ, vui lòng chọn mật khẩu khác.";
   }
+  if (msg.includes("email rate limit") || msg.includes("over_email_send_rate_limit")) {
+    return "Hệ thống đã gửi quá nhiều email trong thời gian ngắn. Vui lòng thử lại sau khoảng 1 giờ hoặc dùng email đã gửi trước đó.";
+  }
   if (msg.includes("rate limit") || msg.includes("too many")) {
     return "Bạn thao tác quá nhanh. Vui lòng thử lại sau ít phút.";
   }

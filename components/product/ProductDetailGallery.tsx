@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { Flame } from "lucide-react";
-import { getImageUrl } from "@/lib/constants";
+import { IMAGE_SIZE, getImageUrl } from "@/lib/constants";
 
 interface ProductDetailGalleryProps {
   name: string;
@@ -23,10 +23,16 @@ export function ProductDetailGallery({
   const uniqueRaw = Array.from(
     new Set([primaryImageUrl, ...imageUrls].filter(Boolean))
   );
-  const allImages = uniqueRaw.map((u) => getImageUrl(u)).filter(Boolean);
   const [selectedIndex, setSelectedIndex] = useState(0);
 
-  const activeImage = allImages[selectedIndex] ?? allImages[0] ?? "";
+  const mainImages = uniqueRaw
+    .map((u) => getImageUrl(u, IMAGE_SIZE.detail))
+    .filter(Boolean);
+  const thumbImages = uniqueRaw
+    .map((u) => getImageUrl(u, IMAGE_SIZE.thumb))
+    .filter(Boolean);
+
+  const activeImage = mainImages[selectedIndex] ?? mainImages[0] ?? "";
 
   return (
     <div className="space-y-3">
@@ -57,9 +63,9 @@ export function ProductDetailGallery({
         </div>
       </div>
 
-      {allImages.length > 1 && (
+      {thumbImages.length > 1 && (
         <div className="grid grid-cols-5 gap-2.5 sm:grid-cols-6">
-          {allImages.map((src, idx) => (
+          {thumbImages.map((src, idx) => (
             <button
               key={`${src}-${idx}`}
               type="button"

@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Check, Flame, ShoppingBag } from "lucide-react";
-import { formatVND, getImageUrl } from "@/lib/constants";
+import { IMAGE_SIZE, formatVND, getImageUrl } from "@/lib/constants";
 import { brandById } from "@/lib/data";
 import { useCartStore } from "@/stores/use-cart-store";
 import type { CartMode, Product } from "@/types/store";
@@ -23,11 +23,13 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
   const [shouldLoadSecondary, setShouldLoadSecondary] = useState(false);
   const [secondaryLoaded, setSecondaryLoaded] = useState(false);
 
-  const primaryImg = getImageUrl(product.primaryImageUrl);
+  const primaryImg = getImageUrl(product.primaryImageUrl, IMAGE_SIZE.card);
   const secondaryRaw = product.imageUrls?.find(
     (url) => url && url !== product.primaryImageUrl,
   );
-  const secondaryImg = secondaryRaw ? getImageUrl(secondaryRaw) : null;
+  const secondaryImg = secondaryRaw
+    ? getImageUrl(secondaryRaw, IMAGE_SIZE.card)
+    : null;
 
   const brand = product.brandId ? brandById.get(product.brandId) : undefined;
   const purchasePrice = product.salePrice ?? product.originalPrice;
