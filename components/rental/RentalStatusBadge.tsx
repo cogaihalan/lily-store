@@ -57,7 +57,7 @@ export function RentalStatusBadge({
     ) : (
       <p className="mt-1.5 flex items-center gap-1 text-[11px] font-semibold text-emerald-700">
         <CheckCircle2 className="h-3 w-3 shrink-0" />
-        <span>Chưa được thuê</span>
+        <span>Sẵn sàng cho thuê</span>
       </p>
     );
   }
@@ -84,14 +84,16 @@ export function RentalStatusBadge({
         ) : (
           <>
             <CheckCircle2 className="h-4 w-4 shrink-0" />
-            <span>Chưa được thuê · Sẵn sàng cho thuê</span>
+            <span>Sẵn sàng cho thuê</span>
           </>
         )}
       </p>
       {status.isRented && (
         <p className="mt-1 leading-relaxed">
           Bạn có thể thuê tiếp từ ngày{" "}
-          <span className="font-bold">{formatDateVN(status.availableFrom)}</span>
+          <span className="font-bold">
+            {formatDateVN(status.availableFrom)}
+          </span>
           .
         </p>
       )}
