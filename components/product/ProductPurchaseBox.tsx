@@ -1,7 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import { AlertTriangle, CalendarDays, Check, ShoppingBag, Sparkles } from "lucide-react";
+import {
+  AlertTriangle,
+  CalendarDays,
+  Check,
+  ShoppingBag,
+  Sparkles,
+} from "lucide-react";
 import { RentalStatusBadge } from "@/components/rental/RentalStatusBadge";
 import { useStartRentalCheckout } from "@/hooks/use-start-rental-checkout";
 import {
@@ -52,16 +58,21 @@ export function ProductPurchaseBox({ product }: ProductPurchaseBoxProps) {
       : earliestStart;
   const endDate = startDate ? rentalEndDate(startDate, days) : "";
   const conflict =
-    rental && startDate ? findConflict(rental.bookedRanges, startDate, endDate) : null;
+    rental && startDate
+      ? findConflict(rental.bookedRanges, startDate, endDate)
+      : null;
   const quote = quoteRental(product.rentalPrice, days);
 
+  // Coming-soon products are not in stock yet, so they can't be rented.
+  const isComing = Boolean(product.isComing);
   const rentUnavailableReason =
-    product.canBeRented === false
-      ? "Sản phẩm này hiện không cho thuê."
-      : product.isComing
-        ? "Sản phẩm sắp về hàng, chưa thể đặt thuê."
-        : null;
-  const rentBlocked = Boolean(rentUnavailableReason) || !startDate || Boolean(conflict);
+    product.canBeRented === false ? "Sản phẩm này hiện không cho thuê." : null;
+  const canSchedule = !isComing && !rentUnavailableReason;
+  const rentBlocked =
+    isComing ||
+    Boolean(rentUnavailableReason) ||
+    !startDate ||
+    Boolean(conflict);
 
   const handleAddRentToCart = () => {
     if (rentBlocked) return;
@@ -150,14 +161,17 @@ export function ProductPurchaseBox({ product }: ProductPurchaseBoxProps) {
           </button>
         </div>
 
-        {typeof product.depositPrice === "number" && product.depositPrice > 0 && (
-          <div className="flex items-center justify-between rounded-xl bg-white/80 px-3 py-2 text-xs">
-            <span className="text-foreground/70">Tiền cọc thuê (hoàn 100% khi trả đồ)</span>
-            <span className="font-bold text-foreground">
-              {formatVND(product.depositPrice)}
-            </span>
-          </div>
-        )}
+        {typeof product.depositPrice === "number" &&
+          product.depositPrice > 0 && (
+            <div className="flex items-center justify-between rounded-xl bg-white/80 px-3 py-2 text-xs">
+              <span className="text-foreground/70">
+                Tiền cọc thuê (hoàn 100% khi trả đồ)
+              </span>
+              <span className="font-bold text-foreground">
+                {formatVND(product.depositPrice)}
+              </span>
+            </div>
+          )}
 
         {product.moreInfo && (
           <div className="flex items-start gap-2 rounded-xl bg-pink-soft/70 px-3 py-2 text-xs font-medium text-pink-text">
@@ -171,87 +185,12 @@ export function ProductPurchaseBox({ product }: ProductPurchaseBoxProps) {
         <>
           {/* Rental status + schedule */}
           <div className="space-y-3 rounded-2xl border border-pink-border/80 bg-white p-4">
-            <RentalStatusBadge status={rental} variant="full" />
+            <RentalStatusBadge
+              status={rental}
+              isComing={isComing}
+              variant="full"
+            />
 
-            <fieldset>
-              <legend className="mb-2 text-xs font-bold text-foreground">
-                Thời gian thuê
-              </legend>
-              <div className="grid grid-cols-3 gap-2" role="radiogroup">
-                {RENTAL_DURATIONS.map((option) => {
-                  const optionQuote = quoteRental(product.rentalPrice, option.days);
-                  const selected = days === option.days;
-                  return (
-                    <button
-                      key={option.days}
-                      type="button"
-                      role="radio"
-                      aria-checked={selected}
-                      onClick={() => setDays(option.days)}
-                      className={`relative flex cursor-pointer flex-col items-start rounded-xl border p-2.5 text-left transition-all ${
-                        selected
-                          ? "border-pink-primary bg-pink-soft/50 ring-2 ring-pink-primary/20"
-                          : "border-pink-border/80 hover:border-pink-primary/60"
-                      }`}
-                    >
-                      <span className="text-xs font-bold text-foreground">
-                        {option.days} ngày
-                      </span>
-                      <span className="mt-0.5 text-sm font-bold text-pink-primary">
-                        {formatVND(optionQuote.total)}
-                      </span>
-                      {option.discount > 0 ? (
-                        <span className="mt-0.5 text-[10px] font-semibold text-emerald-600">
-                          Giảm {formatVND(option.discount)}
-                        </span>
-                      ) : (
-                        <span className="mt-0.5 text-[10px] text-foreground/45">
-                          Giá gốc
-                        </span>
-                      )}
-                    </button>
-                  );
-                })}
-              </div>
-            </fieldset>
-
-            <div>
-              <label
-                htmlFor="rental-start-date"
-                className="mb-1.5 flex items-center gap-1.5 text-xs font-bold text-foreground"
-              >
-                <CalendarDays className="h-3.5 w-3.5 text-pink-primary" />
-                Ngày bắt đầu thuê
-              </label>
-              <input
-                id="rental-start-date"
-                type="date"
-                value={startDate}
-                min={earliestStart || undefined}
-                onChange={(e) => setPickedStart(e.target.value || null)}
-                className="w-full rounded-xl border border-pink-border bg-white px-3 py-2 text-sm text-foreground focus:border-pink-primary focus:outline-none"
-              />
-              {startDate && (
-                <p className="mt-1.5 text-[11px] text-foreground/65">
-                  {days === 1
-                    ? `Thuê trong ngày ${formatDateVN(startDate)}`
-                    : `Thuê từ ${formatDateVN(startDate)} đến hết ${formatDateVN(endDate)}`}
-                </p>
-              )}
-            </div>
-
-            {conflict && (
-              <p
-                role="alert"
-                className="flex items-start gap-1.5 rounded-xl bg-rose-50 px-3 py-2 text-xs font-medium text-rose-600"
-              >
-                <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
-                <span>
-                  Sản phẩm đã có lịch thuê từ {formatDateVN(conflict.startDate)} đến{" "}
-                  {formatDateVN(conflict.endDate)}. Vui lòng chọn ngày khác.
-                </span>
-              </p>
-            )}
             {rentUnavailableReason && (
               <p
                 role="alert"
@@ -262,21 +201,108 @@ export function ProductPurchaseBox({ product }: ProductPurchaseBoxProps) {
               </p>
             )}
 
-            <div className="flex items-center justify-between border-t border-pink-border/60 pt-3">
-              <span className="text-xs font-semibold text-foreground/70">
-                Tổng tiền thuê
-              </span>
-              <span className="text-right">
-                <span className="text-lg font-bold text-pink-primary">
-                  {formatVND(quote.total)}
-                </span>
-                {quote.discount > 0 && (
-                  <span className="block text-[11px] font-semibold text-emerald-600">
-                    Đã giảm {formatVND(quote.discount)}
-                  </span>
+            {canSchedule && (
+              <>
+                <fieldset>
+                  <legend className="mb-2 text-xs font-bold text-foreground">
+                    Thời gian thuê
+                  </legend>
+                  <div className="grid grid-cols-3 gap-2" role="radiogroup">
+                    {RENTAL_DURATIONS.map((option) => {
+                      const optionQuote = quoteRental(
+                        product.rentalPrice,
+                        option.days,
+                      );
+                      const selected = days === option.days;
+                      return (
+                        <button
+                          key={option.days}
+                          type="button"
+                          role="radio"
+                          aria-checked={selected}
+                          onClick={() => setDays(option.days)}
+                          className={`relative flex cursor-pointer flex-col items-start rounded-xl border p-2.5 text-left transition-all ${
+                            selected
+                              ? "border-pink-primary bg-pink-soft/50 ring-2 ring-pink-primary/20"
+                              : "border-pink-border/80 hover:border-pink-primary/60"
+                          }`}
+                        >
+                          <span className="text-xs font-bold text-foreground">
+                            {option.days} ngày
+                          </span>
+                          <span className="mt-0.5 text-sm font-bold text-pink-primary">
+                            {formatVND(optionQuote.total)}
+                          </span>
+                          {option.discount > 0 ? (
+                            <span className="mt-0.5 text-[10px] font-semibold text-emerald-600">
+                              Giảm {formatVND(option.discount)}
+                            </span>
+                          ) : (
+                            <span className="mt-0.5 text-[10px] text-foreground/45">
+                              Giá gốc
+                            </span>
+                          )}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </fieldset>
+
+                <div>
+                  <label
+                    htmlFor="rental-start-date"
+                    className="mb-1.5 flex items-center gap-1.5 text-xs font-bold text-foreground"
+                  >
+                    <CalendarDays className="h-3.5 w-3.5 text-pink-primary" />
+                    Ngày bắt đầu thuê
+                  </label>
+                  <input
+                    id="rental-start-date"
+                    type="date"
+                    value={startDate}
+                    min={earliestStart || undefined}
+                    onChange={(e) => setPickedStart(e.target.value || null)}
+                    className="w-full rounded-xl border border-pink-border bg-white px-3 py-2 text-sm text-foreground focus:border-pink-primary focus:outline-none"
+                  />
+                  {startDate && (
+                    <p className="mt-1.5 text-[11px] text-foreground/65">
+                      {days === 1
+                        ? `Thuê trong ngày ${formatDateVN(startDate)}`
+                        : `Thuê từ ${formatDateVN(startDate)} đến hết ${formatDateVN(endDate)}`}
+                    </p>
+                  )}
+                </div>
+
+                {conflict && (
+                  <p
+                    role="alert"
+                    className="flex items-start gap-1.5 rounded-xl bg-rose-50 px-3 py-2 text-xs font-medium text-rose-600"
+                  >
+                    <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                    <span>
+                      Sản phẩm đã có lịch thuê từ{" "}
+                      {formatDateVN(conflict.startDate)} đến{" "}
+                      {formatDateVN(conflict.endDate)}. Vui lòng chọn ngày khác.
+                    </span>
+                  </p>
                 )}
-              </span>
-            </div>
+                <div className="flex items-center justify-between border-t border-pink-border/60 pt-3">
+                  <span className="text-xs font-semibold text-foreground/70">
+                    Tổng tiền thuê
+                  </span>
+                  <span className="text-right">
+                    <span className="text-lg font-bold text-pink-primary">
+                      {formatVND(quote.total)}
+                    </span>
+                    {quote.discount > 0 && (
+                      <span className="block text-[11px] font-semibold text-emerald-600">
+                        Đã giảm {formatVND(quote.discount)}
+                      </span>
+                    )}
+                  </span>
+                </div>
+              </>
+            )}
           </div>
 
           <div className="grid grid-cols-5 gap-2">
@@ -287,7 +313,7 @@ export function ProductPurchaseBox({ product }: ProductPurchaseBoxProps) {
               className="col-span-3 flex cursor-pointer items-center justify-center gap-2 rounded-2xl bg-pink-primary px-4 py-3.5 text-sm font-bold text-white shadow-sm transition-all hover:bg-pink-primary-hover active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-50"
             >
               <CalendarDays className="h-4 w-4" />
-              <span>Thuê ngay</span>
+              <span>{isComing ? "Sắp về hàng" : "Thuê ngay"}</span>
             </button>
             <button
               type="button"
@@ -312,9 +338,11 @@ export function ProductPurchaseBox({ product }: ProductPurchaseBoxProps) {
               )}
             </button>
           </div>
-          <p className="-mt-2 text-center text-[11px] text-foreground/55">
-            Cần đăng nhập để đặt thuê. Cửa hàng sẽ liên hệ xác nhận lịch thuê.
-          </p>
+          {!isComing && (
+            <p className="-mt-2 text-center text-[11px] text-foreground/55">
+              Cần đăng nhập để đặt thuê. Cửa hàng sẽ liên hệ xác nhận lịch thuê.
+            </p>
+          )}
         </>
       ) : (
         <button

@@ -3,7 +3,11 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import { IMAGE_SIZE, getImageUrl } from "@/lib/constants";
-import { DEFAULT_RENTAL_DAYS, quoteRental, type RentalDays } from "@/lib/rental";
+import {
+  DEFAULT_RENTAL_DAYS,
+  quoteRental,
+  type RentalDays,
+} from "@/lib/rental";
 import type { CartItem, CartMode, Product } from "@/types/store";
 
 export interface RentalOptions {
@@ -43,6 +47,8 @@ export const useCartStore = create<CartStoreState>()(
 
       addItem: (product, mode, options) =>
         set((state) => {
+          if (mode === "rent" && product.isComing) return state;
+
           const key = `${product.id}-${mode}`;
           const existing = state.items.find((item) => item.key === key);
 

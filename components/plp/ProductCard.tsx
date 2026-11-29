@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Check, Flame, ShoppingBag } from "lucide-react";
+import { Check, Clock, Flame, ShoppingBag } from "lucide-react";
 import { RentalStatusBadge } from "@/components/rental/RentalStatusBadge";
 import { IMAGE_SIZE, formatVND, getImageUrl } from "@/lib/constants";
 import { brandById } from "@/lib/data";
@@ -45,7 +45,12 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
       )
     : 0;
 
+  // Coming-soon products are not in stock yet, so they can't be rented.
+  const isComing = Boolean(product.isComing);
+  const rentDisabled = mode === "rent" && isComing;
+
   const handleAddToCart = () => {
+    if (rentDisabled) return;
     addItem(product, mode);
     setJustAdded(true);
     window.setTimeout(() => setJustAdded(false), 1200);
@@ -116,6 +121,12 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
               HOT
             </span>
           )}
+          {isComing && (
+            <span className="inline-flex w-fit items-center gap-1 rounded-full bg-violet-600 px-2.5 py-0.5 text-[10px] font-bold tracking-wide text-white shadow-xs">
+              <Clock className="h-3 w-3" />
+              SẮP VỀ
+            </span>
+          )}
           {hasRentalDiscount && discountPercent > 0 && (
             <span className="inline-flex w-fit items-center rounded-full bg-rose-600 px-2 py-0.5 text-[10px] font-bold text-white shadow-xs">
               -{discountPercent}%
@@ -162,7 +173,7 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
         </Link>
 
         {/* Rental status: not rented / rented until ... */}
-        <RentalStatusBadge status={product.rental} />
+        <RentalStatusBadge status={product.rental} isComing={isComing} />
 
         {/* Dual Pricing: Giá thuê & Giá mua */}
         <div className="mt-2.5 space-y-1.5 rounded-xl border border-pink-border/60 bg-pink-surface/70 p-2">
@@ -253,13 +264,21 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
           <button
             type="button"
             onClick={handleAddToCart}
-            className={`flex w-full cursor-pointer items-center justify-center gap-1.5 rounded-xl px-3 py-2 text-xs font-bold transition-all ${
-              justAdded
-                ? "bg-emerald-500 text-white"
-                : "bg-pink-primary text-white hover:bg-pink-primary-hover active:scale-[0.98]"
+            disabled={rentDisabled}
+            className={`flex w-full cursor-pointer items-center justify-center gap-1.5 rounded-xl px-3 py-2 text-xs font-bold transition-all disabled:cursor-not-allowed ${
+              rentDisabled
+                ? "bg-violet-100 text-violet-700"
+                : justAdded
+                  ? "bg-emerald-500 text-white"
+                  : "bg-pink-primary text-white hover:bg-pink-primary-hover active:scale-[0.98]"
             }`}
           >
-            {justAdded ? (
+            {rentDisabled ? (
+              <>
+                <Clock className="h-3.5 w-3.5" />
+                <span>Sắp về hàng</span>
+              </>
+            ) : justAdded ? (
               <>
                 <Check className="h-3.5 w-3.5" />
                 <span>Đã thêm vào giỏ</span>

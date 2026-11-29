@@ -1,17 +1,46 @@
-import { CalendarClock, CheckCircle2 } from "lucide-react";
+import { CalendarClock, CheckCircle2, Clock } from "lucide-react";
 import { formatDateVN, type ProductRentalStatus } from "@/lib/rental";
 
 interface RentalStatusBadgeProps {
   status?: ProductRentalStatus;
+  /** Product is not in stock yet ("sắp về hàng"): it can't be rented. */
+  isComing?: boolean;
   /** `compact` for cards / lists, `full` for the product page. */
   variant?: "compact" | "full";
 }
 
-/** "Chưa được thuê" / "Đang được thuê - thuê tiếp được từ ngày ..." */
+/**
+ * "Sắp về hàng" / "Chưa được thuê" / "Đang được thuê - thuê tiếp được từ ngày ..."
+ */
 export function RentalStatusBadge({
   status,
+  isComing = false,
   variant = "compact",
 }: RentalStatusBadgeProps) {
+  // Coming-soon products can't be rented, so booking status is irrelevant.
+  if (isComing) {
+    if (variant === "compact") {
+      return (
+        <p className="mt-1.5 flex items-center gap-1 text-[11px] font-semibold text-violet-700">
+          <Clock className="h-3 w-3 shrink-0" />
+          <span>Sắp về hàng · chưa thể thuê</span>
+        </p>
+      );
+    }
+    return (
+      <div className="rounded-xl border border-violet-200 bg-violet-50 px-3 py-2.5 text-xs text-violet-900">
+        <p className="flex items-center gap-1.5 font-bold">
+          <Clock className="h-4 w-4 shrink-0" />
+          <span>Sắp về hàng</span>
+        </p>
+        <p className="mt-1 leading-relaxed">
+          Sản phẩm này chưa về đến cửa hàng nên chưa thể đặt thuê. Liên hệ Lily
+          Store qua Instagram để biết ngày hàng về nhé.
+        </p>
+      </div>
+    );
+  }
+
   if (!status) return null;
 
   if (variant === "compact") {

@@ -93,8 +93,12 @@ function ChatOutfitCard({
     outfit.mannequinImageUrl ?? outfit.items[0]?.product.primaryImageUrl
   );
 
+  const rentableItems = outfit.items.filter((item) => !item.product.isComing);
+  const comingCount = outfit.items.length - rentableItems.length;
+
   const handleRentAll = () => {
-    for (const item of outfit.items) {
+    if (rentableItems.length === 0) return;
+    for (const item of rentableItems) {
       addItem(item.product, "rent");
     }
     setAddedAll(true);
@@ -102,6 +106,7 @@ function ChatOutfitCard({
   };
 
   const handleRentSingle = (item: OutfitDto["items"][number]) => {
+    if (item.product.isComing) return;
     addItem(item.product, "rent");
     setAddedItemIds((prev) => ({ ...prev, [item.id]: true }));
     window.setTimeout(() => {
@@ -212,18 +217,28 @@ function ChatOutfitCard({
                   {formatVND(item.product.rentalPrice)}
                   <span className="font-semibold text-pink-text/70">/ngày</span>
                 </p>
-                <RentalStatusBadge status={item.product.rental} />
+                <RentalStatusBadge
+                  status={item.product.rental}
+                  isComing={item.product.isComing}
+                />
               </div>
               <button
                 type="button"
                 onClick={() => handleRentSingle(item)}
-                className={`shrink-0 cursor-pointer rounded-lg px-2 py-1 text-[10px] font-bold transition-colors ${
-                  isItemAdded
-                    ? "bg-emerald-500 text-white"
-                    : "border border-pink-border bg-white text-pink-text hover:border-pink-primary hover:bg-pink-soft/60 hover:text-pink-primary"
+                disabled={item.product.isComing}
+                className={`shrink-0 cursor-pointer rounded-lg px-2 py-1 text-[10px] font-bold transition-colors disabled:cursor-not-allowed ${
+                  item.product.isComing
+                    ? "bg-violet-100 text-violet-700"
+                    : isItemAdded
+                      ? "bg-emerald-500 text-white"
+                      : "border border-pink-border bg-white text-pink-text hover:border-pink-primary hover:bg-pink-soft/60 hover:text-pink-primary"
                 }`}
               >
-                {isItemAdded ? "Đã thêm" : "+ Thuê"}
+                {item.product.isComing
+                  ? "Sắp về"
+                  : isItemAdded
+                    ? "Đã thêm"
+                    : "+ Thuê"}
               </button>
             </div>
           );
@@ -235,7 +250,8 @@ function ChatOutfitCard({
         <button
           type="button"
           onClick={handleRentAll}
-          className={`flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-xl px-3 py-2 text-xs font-bold transition-all ${
+          disabled={rentableItems.length === 0}
+          className={`flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-xl px-3 py-2 text-xs font-bold transition-all disabled:cursor-not-allowed disabled:opacity-50 ${
             addedAll
               ? "bg-emerald-500 text-white"
               : "bg-pink-primary text-white hover:bg-pink-primary-hover"
@@ -249,7 +265,13 @@ function ChatOutfitCard({
           ) : (
             <>
               <ShoppingBag className="h-3.5 w-3.5" />
-              <span>Thuê cả set ({outfit.items.length} món)</span>
+              <span>
+                {rentableItems.length === 0
+                  ? "Set sắp về hàng"
+                  : comingCount > 0
+                    ? `Thuê ${rentableItems.length} món có sẵn`
+                    : `Thuê cả set (${outfit.items.length} món)`}
+              </span>
             </>
           )}
         </button>
