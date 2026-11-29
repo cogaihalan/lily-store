@@ -2,14 +2,22 @@
 
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
-import { getImageUrl } from "@/lib/constants";
+import { IMAGE_SIZE, getImageUrl } from "@/lib/constants";
+import { DEFAULT_RENTAL_DAYS, quoteRental, type RentalDays } from "@/lib/rental";
 import type { CartItem, CartMode, Product } from "@/types/store";
+
+export interface RentalOptions {
+  days?: RentalDays;
+  /** First rental day, `YYYY-MM-DD`. */
+  startDate?: string | null;
+}
 
 interface CartStoreState {
   items: CartItem[];
   isOpen: boolean;
 
-  addItem: (product: Product, mode: CartMode) => void;
+  addItem: (product: Product, mode: CartMode, options?: RentalOptions) => void;
+  setRentalOptions: (key: string, options: RentalOptions) => void;
   removeItem: (key: string) => void;
   updateQuantity: (key: string, quantity: number) => void;
   clearCart: () => void;
@@ -18,44 +26,100 @@ interface CartStoreState {
   toggleCart: () => void;
 }
 
+/** What a cart line costs: rent = days x price/day - discount, buy = price x qty. */
+export function getCartLineTotal(item: CartItem): number {
+  if (item.mode === "rent") {
+    return quoteRental(item.unitPrice, item.rentalDays ?? DEFAULT_RENTAL_DAYS)
+      .total;
+  }
+  return item.unitPrice * item.quantity;
+}
+
 export const useCartStore = create<CartStoreState>()(
   persist(
     (set) => ({
       items: [],
       isOpen: false,
 
-      addItem: (product, mode) =>
+      addItem: (product, mode, options) =>
         set((state) => {
           const key = `${product.id}-${mode}`;
-          const unitPrice =
-            mode === "rent"
-              ? product.rentalPrice
-              : product.salePrice ?? product.originalPrice ?? product.rentalPrice;
-
           const existing = state.items.find((item) => item.key === key);
+
+          // A physical item can only be rented once per order: update its options.
+          if (existing && mode === "rent") {
+            return {
+              items: state.items.map((item) =>
+                item.key === key
+                  ? {
+                      ...item,
+                      rentalDays: options?.days ?? item.rentalDays,
+                      startDate:
+                        options?.startDate !== undefined
+                          ? options.startDate
+                          : item.startDate,
+                      availableFrom:
+                        product.rental?.availableFrom ?? item.availableFrom,
+                    }
+                  : item,
+              ),
+            };
+          }
+
           if (existing) {
             return {
               items: state.items.map((item) =>
                 item.key === key
                   ? { ...item, quantity: item.quantity + 1 }
-                  : item
+                  : item,
               ),
             };
           }
+
+          const unitPrice =
+            mode === "rent"
+              ? product.rentalPrice
+              : (product.salePrice ??
+                product.originalPrice ??
+                product.rentalPrice);
 
           const newItem: CartItem = {
             key,
             productId: product.id,
             productCode: product.productCode.trim(),
             name: product.name.trim(),
-            imageUrl: getImageUrl(product.primaryImageUrl),
+            imageUrl: getImageUrl(product.primaryImageUrl, IMAGE_SIZE.thumb),
             mode,
             unitPrice,
             quantity: 1,
+            ...(mode === "rent"
+              ? {
+                  rentalDays: options?.days ?? DEFAULT_RENTAL_DAYS,
+                  startDate:
+                    options?.startDate ?? product.rental?.availableFrom ?? null,
+                  availableFrom: product.rental?.availableFrom,
+                }
+              : {}),
           };
 
           return { items: [newItem, ...state.items] };
         }),
+
+      setRentalOptions: (key, options) =>
+        set((state) => ({
+          items: state.items.map((item) =>
+            item.key === key && item.mode === "rent"
+              ? {
+                  ...item,
+                  rentalDays: options.days ?? item.rentalDays,
+                  startDate:
+                    options.startDate !== undefined
+                      ? options.startDate
+                      : item.startDate,
+                }
+              : item,
+          ),
+        })),
 
       removeItem: (key) =>
         set((state) => ({
@@ -69,7 +133,10 @@ export const useCartStore = create<CartStoreState>()(
           }
           return {
             items: state.items.map((item) =>
-              item.key === key ? { ...item, quantity } : item
+              // Rent lines are always a single item.
+              item.key === key && item.mode === "buy"
+                ? { ...item, quantity }
+                : item,
             ),
           };
         }),
@@ -80,8 +147,9 @@ export const useCartStore = create<CartStoreState>()(
       toggleCart: () => set((state) => ({ isOpen: !state.isOpen })),
     }),
     {
-      name: "lily-store-cart-v1",
+      // v2: rental prices changed and rent lines now carry days / start date.
+      name: "lily-store-cart-v2",
       partialize: (state) => ({ items: state.items }),
-    }
-  )
+    },
+  ),
 );

@@ -18,6 +18,7 @@ import {
   Wand2,
   X,
 } from "lucide-react";
+import { RentalStatusBadge } from "@/components/rental/RentalStatusBadge";
 import { INSTAGRAM_URL, formatVND, getImageUrl } from "@/lib/constants";
 import type { OccasionSummary, OutfitDto } from "@/lib/db/outfits";
 import { useCartStore } from "@/stores/use-cart-store";
@@ -146,7 +147,7 @@ function ChatOutfitCard({
           </div>
           <div className="mt-1.5 flex items-baseline justify-between">
             <span className="text-[10px] font-medium text-foreground/60">
-              Tổng thuê cả set
+              Tổng giá thuê/ngày cả set
             </span>
             <span className="text-xs font-bold text-pink-primary">
               {formatVND(outfit.totalRentalPrice)}
@@ -209,7 +210,9 @@ function ChatOutfitCard({
                 </Link>
                 <p className="text-[11px] font-bold text-pink-primary">
                   {formatVND(item.product.rentalPrice)}
+                  <span className="font-semibold text-pink-text/70">/ngày</span>
                 </p>
+                <RentalStatusBadge status={item.product.rental} />
               </div>
               <button
                 type="button"

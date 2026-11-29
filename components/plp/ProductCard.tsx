@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Check, Flame, ShoppingBag } from "lucide-react";
+import { RentalStatusBadge } from "@/components/rental/RentalStatusBadge";
 import { IMAGE_SIZE, formatVND, getImageUrl } from "@/lib/constants";
 import { brandById } from "@/lib/data";
 import { useCartStore } from "@/stores/use-cart-store";
@@ -160,6 +161,9 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
           </h3>
         </Link>
 
+        {/* Rental status: not rented / rented until ... */}
+        <RentalStatusBadge status={product.rental} />
+
         {/* Dual Pricing: Giá thuê & Giá mua */}
         <div className="mt-2.5 space-y-1.5 rounded-xl border border-pink-border/60 bg-pink-surface/70 p-2">
           <div
@@ -177,6 +181,9 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
             <div className="flex flex-col items-end">
               <span className="text-sm font-bold text-pink-primary">
                 {formatVND(product.rentalPrice)}
+                <span className="text-[10px] font-semibold text-pink-text/70">
+                  /ngày
+                </span>
               </span>
               {hasRentalDiscount && (
                 <span className="text-[11px] text-foreground/40 line-through">

@@ -1,8 +1,25 @@
 "use client";
 
 import { useState } from "react";
-import { Check, ShoppingBag, Sparkles } from "lucide-react";
-import { INSTAGRAM_URL, formatVND } from "@/lib/constants";
+import { AlertTriangle, CalendarDays, Check, ShoppingBag, Sparkles } from "lucide-react";
+import { RentalStatusBadge } from "@/components/rental/RentalStatusBadge";
+import { useStartRentalCheckout } from "@/hooks/use-start-rental-checkout";
+import {
+  IMAGE_SIZE,
+  INSTAGRAM_URL,
+  formatVND,
+  getImageUrl,
+} from "@/lib/constants";
+import {
+  DEFAULT_RENTAL_DAYS,
+  RENTAL_DURATIONS,
+  findConflict,
+  formatDateVN,
+  isValidIsoDate,
+  quoteRental,
+  rentalEndDate,
+  type RentalDays,
+} from "@/lib/rental";
 import { useCartStore } from "@/stores/use-cart-store";
 import type { CartMode, Product } from "@/types/store";
 
@@ -14,16 +31,64 @@ interface ProductPurchaseBoxProps {
 
 export function ProductPurchaseBox({ product }: ProductPurchaseBoxProps) {
   const addItem = useCartStore((s) => s.addItem);
+  const { startCheckout } = useStartRentalCheckout();
   const [mode, setMode] = useState<CartMode>("rent");
   const [justAdded, setJustAdded] = useState(false);
+  const [days, setDays] = useState<RentalDays>(DEFAULT_RENTAL_DAYS);
+  const [pickedStart, setPickedStart] = useState<string | null>(null);
 
   const purchasePrice = product.salePrice ?? product.originalPrice;
   const hasRentalDiscount =
     typeof product.originalRentalPrice === "number" &&
     product.originalRentalPrice > product.rentalPrice;
 
-  const handleAddToCart = () => {
-    addItem(product, mode);
+  // --- Rental schedule -------------------------------------------------------
+  const rental = product.rental;
+  const earliestStart = rental?.availableFrom ?? "";
+  // Fall back to the earliest free day if nothing (valid) was picked.
+  const startDate =
+    pickedStart && isValidIsoDate(pickedStart) && pickedStart >= earliestStart
+      ? pickedStart
+      : earliestStart;
+  const endDate = startDate ? rentalEndDate(startDate, days) : "";
+  const conflict =
+    rental && startDate ? findConflict(rental.bookedRanges, startDate, endDate) : null;
+  const quote = quoteRental(product.rentalPrice, days);
+
+  const rentUnavailableReason =
+    product.canBeRented === false
+      ? "Sản phẩm này hiện không cho thuê."
+      : product.isComing
+        ? "Sản phẩm sắp về hàng, chưa thể đặt thuê."
+        : null;
+  const rentBlocked = Boolean(rentUnavailableReason) || !startDate || Boolean(conflict);
+
+  const handleAddRentToCart = () => {
+    if (rentBlocked) return;
+    addItem(product, "rent", { days, startDate });
+    setJustAdded(true);
+    window.setTimeout(() => setJustAdded(false), 1500);
+  };
+
+  const handleRentNow = () => {
+    if (rentBlocked) return;
+    startCheckout({
+      fromCart: false,
+      lines: [
+        {
+          productId: product.id,
+          name: product.name.trim(),
+          imageUrl: getImageUrl(product.primaryImageUrl, IMAGE_SIZE.thumb),
+          pricePerDay: product.rentalPrice,
+          days,
+          startDate,
+        },
+      ],
+    });
+  };
+
+  const handleAddBuyToCart = () => {
+    addItem(product, "buy");
     setJustAdded(true);
     window.setTimeout(() => setJustAdded(false), 1500);
   };
@@ -53,6 +118,10 @@ export function ProductPurchaseBox({ product }: ProductPurchaseBoxProps) {
             </span>
             <span className="mt-0.5 text-lg font-bold text-pink-primary">
               {formatVND(product.rentalPrice)}
+              <span className="text-xs font-semibold text-pink-text/70">
+                {" "}
+                / ngày
+              </span>
             </span>
             {hasRentalDiscount && (
               <span className="text-xs text-foreground/45 line-through">
@@ -98,30 +167,178 @@ export function ProductPurchaseBox({ product }: ProductPurchaseBoxProps) {
         )}
       </div>
 
-      {/* Add to cart */}
-      <button
-        type="button"
-        onClick={handleAddToCart}
-        className={`flex w-full cursor-pointer items-center justify-center gap-2 rounded-2xl px-5 py-3.5 text-sm font-bold shadow-sm transition-all ${
-          justAdded
-            ? "bg-emerald-500 text-white"
-            : "bg-pink-primary text-white hover:bg-pink-primary-hover active:scale-[0.99]"
-        }`}
-      >
-        {justAdded ? (
-          <>
-            <Check className="h-4 w-4" />
-            <span>Đã thêm vào giỏ hàng</span>
-          </>
-        ) : (
-          <>
-            <ShoppingBag className="h-4 w-4" />
-            <span>
-              {mode === "rent" ? "Thuê mẫu này ngay" : "Thêm vào giỏ mua"}
-            </span>
-          </>
-        )}
-      </button>
+      {mode === "rent" ? (
+        <>
+          {/* Rental status + schedule */}
+          <div className="space-y-3 rounded-2xl border border-pink-border/80 bg-white p-4">
+            <RentalStatusBadge status={rental} variant="full" />
+
+            <fieldset>
+              <legend className="mb-2 text-xs font-bold text-foreground">
+                Thời gian thuê
+              </legend>
+              <div className="grid grid-cols-3 gap-2" role="radiogroup">
+                {RENTAL_DURATIONS.map((option) => {
+                  const optionQuote = quoteRental(product.rentalPrice, option.days);
+                  const selected = days === option.days;
+                  return (
+                    <button
+                      key={option.days}
+                      type="button"
+                      role="radio"
+                      aria-checked={selected}
+                      onClick={() => setDays(option.days)}
+                      className={`relative flex cursor-pointer flex-col items-start rounded-xl border p-2.5 text-left transition-all ${
+                        selected
+                          ? "border-pink-primary bg-pink-soft/50 ring-2 ring-pink-primary/20"
+                          : "border-pink-border/80 hover:border-pink-primary/60"
+                      }`}
+                    >
+                      <span className="text-xs font-bold text-foreground">
+                        {option.days} ngày
+                      </span>
+                      <span className="mt-0.5 text-sm font-bold text-pink-primary">
+                        {formatVND(optionQuote.total)}
+                      </span>
+                      {option.discount > 0 ? (
+                        <span className="mt-0.5 text-[10px] font-semibold text-emerald-600">
+                          Giảm {formatVND(option.discount)}
+                        </span>
+                      ) : (
+                        <span className="mt-0.5 text-[10px] text-foreground/45">
+                          Giá gốc
+                        </span>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            </fieldset>
+
+            <div>
+              <label
+                htmlFor="rental-start-date"
+                className="mb-1.5 flex items-center gap-1.5 text-xs font-bold text-foreground"
+              >
+                <CalendarDays className="h-3.5 w-3.5 text-pink-primary" />
+                Ngày bắt đầu thuê
+              </label>
+              <input
+                id="rental-start-date"
+                type="date"
+                value={startDate}
+                min={earliestStart || undefined}
+                onChange={(e) => setPickedStart(e.target.value || null)}
+                className="w-full rounded-xl border border-pink-border bg-white px-3 py-2 text-sm text-foreground focus:border-pink-primary focus:outline-none"
+              />
+              {startDate && (
+                <p className="mt-1.5 text-[11px] text-foreground/65">
+                  {days === 1
+                    ? `Thuê trong ngày ${formatDateVN(startDate)}`
+                    : `Thuê từ ${formatDateVN(startDate)} đến hết ${formatDateVN(endDate)}`}
+                </p>
+              )}
+            </div>
+
+            {conflict && (
+              <p
+                role="alert"
+                className="flex items-start gap-1.5 rounded-xl bg-rose-50 px-3 py-2 text-xs font-medium text-rose-600"
+              >
+                <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                <span>
+                  Sản phẩm đã có lịch thuê từ {formatDateVN(conflict.startDate)} đến{" "}
+                  {formatDateVN(conflict.endDate)}. Vui lòng chọn ngày khác.
+                </span>
+              </p>
+            )}
+            {rentUnavailableReason && (
+              <p
+                role="alert"
+                className="flex items-start gap-1.5 rounded-xl bg-amber-50 px-3 py-2 text-xs font-medium text-amber-800"
+              >
+                <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                <span>{rentUnavailableReason}</span>
+              </p>
+            )}
+
+            <div className="flex items-center justify-between border-t border-pink-border/60 pt-3">
+              <span className="text-xs font-semibold text-foreground/70">
+                Tổng tiền thuê
+              </span>
+              <span className="text-right">
+                <span className="text-lg font-bold text-pink-primary">
+                  {formatVND(quote.total)}
+                </span>
+                {quote.discount > 0 && (
+                  <span className="block text-[11px] font-semibold text-emerald-600">
+                    Đã giảm {formatVND(quote.discount)}
+                  </span>
+                )}
+              </span>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-5 gap-2">
+            <button
+              type="button"
+              onClick={handleRentNow}
+              disabled={rentBlocked}
+              className="col-span-3 flex cursor-pointer items-center justify-center gap-2 rounded-2xl bg-pink-primary px-4 py-3.5 text-sm font-bold text-white shadow-sm transition-all hover:bg-pink-primary-hover active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-50"
+            >
+              <CalendarDays className="h-4 w-4" />
+              <span>Thuê ngay</span>
+            </button>
+            <button
+              type="button"
+              onClick={handleAddRentToCart}
+              disabled={rentBlocked}
+              className={`col-span-2 flex cursor-pointer items-center justify-center gap-1.5 rounded-2xl border px-3 py-3.5 text-sm font-bold transition-all disabled:cursor-not-allowed disabled:opacity-50 ${
+                justAdded
+                  ? "border-emerald-500 bg-emerald-500 text-white"
+                  : "border-pink-primary bg-white text-pink-primary hover:bg-pink-soft"
+              }`}
+            >
+              {justAdded ? (
+                <>
+                  <Check className="h-4 w-4" />
+                  <span>Đã thêm</span>
+                </>
+              ) : (
+                <>
+                  <ShoppingBag className="h-4 w-4" />
+                  <span>Thêm vào giỏ</span>
+                </>
+              )}
+            </button>
+          </div>
+          <p className="-mt-2 text-center text-[11px] text-foreground/55">
+            Cần đăng nhập để đặt thuê. Cửa hàng sẽ liên hệ xác nhận lịch thuê.
+          </p>
+        </>
+      ) : (
+        <button
+          type="button"
+          onClick={handleAddBuyToCart}
+          className={`flex w-full cursor-pointer items-center justify-center gap-2 rounded-2xl px-5 py-3.5 text-sm font-bold shadow-sm transition-all ${
+            justAdded
+              ? "bg-emerald-500 text-white"
+              : "bg-pink-primary text-white hover:bg-pink-primary-hover active:scale-[0.99]"
+          }`}
+        >
+          {justAdded ? (
+            <>
+              <Check className="h-4 w-4" />
+              <span>Đã thêm vào giỏ hàng</span>
+            </>
+          ) : (
+            <>
+              <ShoppingBag className="h-4 w-4" />
+              <span>Thêm vào giỏ mua</span>
+            </>
+          )}
+        </button>
+      )}
 
       {/* Instagram Support Channel Card */}
       <a

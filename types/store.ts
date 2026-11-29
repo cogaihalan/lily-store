@@ -1,3 +1,5 @@
+import type { ProductRentalStatus, RentalDays } from "@/lib/rental";
+
 export interface CategoryItem {
   id: number;
   code: string;
@@ -98,6 +100,8 @@ export interface Product {
   moreInfo?: string;
   moreInfoOutside?: string;
   description?: string;
+  /** Rental availability, attached by the server for DB-backed product lists. */
+  rental?: ProductRentalStatus;
 }
 
 export interface ProductsDataFile {
@@ -133,8 +137,16 @@ export interface CartItem {
   name: string;
   imageUrl: string;
   mode: CartMode;
+  /** Rent: price per day. Buy: price per item. */
   unitPrice: number;
+  /** Always 1 for rent lines (one physical item per rental). */
   quantity: number;
+  /** Rent lines only: number of rental days. */
+  rentalDays?: RentalDays;
+  /** Rent lines only: first rental day (`YYYY-MM-DD`). */
+  startDate?: string | null;
+  /** Rent lines only: earliest day the product can be rented from. */
+  availableFrom?: string;
 }
 
 export interface LiquidationSubmission {

@@ -2,6 +2,7 @@ import { asc, eq, sql } from "drizzle-orm";
 import { db } from "@/db";
 import { occasions, outfits } from "@/db/schema";
 import { toProductDto } from "@/lib/db/products";
+import { attachRentalStatus } from "@/lib/db/rentals";
 import type { Product } from "@/types/store";
 
 export interface OccasionSummary {
@@ -76,11 +77,17 @@ export async function getOutfitsByOccasionId(
     },
   });
 
+  // One availability query for every product across all outfits.
+  const allProducts = await attachRentalStatus(
+    rows.flatMap((outfit) => outfit.items.map((i) => toProductDto(i.product))),
+  );
+  const productById = new Map(allProducts.map((p) => [p.id, p]));
+
   return rows.map((outfit) => {
     const items: OutfitItemDto[] = outfit.items.map((item) => ({
       id: item.id,
       role: item.role,
-      product: toProductDto(item.product),
+      product: productById.get(item.product.id) ?? toProductDto(item.product),
     }));
 
     return {

@@ -2,6 +2,7 @@ import { relations } from "drizzle-orm";
 import {
   type AnyPgColumn,
   boolean,
+  date,
   index,
   integer,
   pgTable,
@@ -179,6 +180,49 @@ export const reviews = pgTable(
 );
 
 // ============================================================================
+// 2b. Rentals (user bookings; also drives product "rented / available" status)
+// ============================================================================
+
+export const rentals = pgTable(
+  "rentals",
+  {
+    id: serial("id").primaryKey(),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    productId: integer("product_id")
+      .notNull()
+      .references(() => products.id, { onDelete: "cascade" }),
+    /** First rental day, `YYYY-MM-DD` (Vietnam time). */
+    startDate: date("start_date", { mode: "string" }).notNull(),
+    /** Last rental day (inclusive), `YYYY-MM-DD`. */
+    endDate: date("end_date", { mode: "string" }).notNull(),
+    days: integer("days").notNull(),
+    /** Rental price per day at booking time. */
+    pricePerDay: integer("price_per_day").notNull(),
+    /** Flat discount for 3 / 7 day rentals. */
+    discount: integer("discount").default(0).notNull(),
+    totalPrice: integer("total_price").notNull(),
+    depositPrice: integer("deposit_price"),
+    /** 'pending' | 'confirmed' | 'returned' | 'cancelled' (see lib/rental.ts) */
+    status: text("status").default("pending").notNull(),
+    contactName: text("contact_name").notNull(),
+    contactPhone: text("contact_phone").notNull(),
+    note: text("note"),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .defaultNow()
+      .notNull(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .defaultNow()
+      .notNull(),
+  },
+  (t) => [
+    index("rentals_product_dates_idx").on(t.productId, t.startDate, t.endDate),
+    index("rentals_user_id_idx").on(t.userId, t.createdAt),
+  ],
+);
+
+// ============================================================================
 // 3. Occasions & Pre-styled Outfits (Mannequin Lookbook / AI Styling)
 // ============================================================================
 
@@ -292,11 +336,24 @@ export const productsRelations = relations(products, ({ one, many }) => ({
     references: [brands.id],
   }),
   reviews: many(reviews),
+  rentals: many(rentals),
   outfitItems: many(outfitItems),
 }));
 
 export const usersRelations = relations(users, ({ many }) => ({
   reviews: many(reviews),
+  rentals: many(rentals),
+}));
+
+export const rentalsRelations = relations(rentals, ({ one }) => ({
+  user: one(users, {
+    fields: [rentals.userId],
+    references: [users.id],
+  }),
+  product: one(products, {
+    fields: [rentals.productId],
+    references: [products.id],
+  }),
 }));
 
 export const reviewsRelations = relations(reviews, ({ one }) => ({
@@ -342,6 +399,7 @@ export type DbBrand = typeof brands.$inferSelect;
 export type DbProduct = typeof products.$inferSelect;
 export type DbUser = typeof users.$inferSelect;
 export type DbReview = typeof reviews.$inferSelect;
+export type DbRental = typeof rentals.$inferSelect;
 export type DbOccasion = typeof occasions.$inferSelect;
 export type DbOutfit = typeof outfits.$inferSelect;
 export type DbOutfitItem = typeof outfitItems.$inferSelect;

@@ -11,6 +11,7 @@ import {
 } from "@/db/schema";
 import { buildDescendantMap } from "@/lib/category-tree";
 import { ITEMS_PER_PAGE } from "@/lib/constants";
+import { attachRentalStatus } from "@/lib/db/rentals";
 import type {
   PLPFilterState,
   PaginatedProductsResult,
@@ -155,7 +156,7 @@ export async function queryProductsFromDb(
     .offset(offset);
 
   return {
-    items: rows.map(toProductDto),
+    items: await attachRentalStatus(rows.map(toProductDto)),
     total,
     totalPages,
     currentPage,
@@ -302,9 +303,15 @@ export async function getProductDetailById(
         )
       : 0;
 
+  // Main product + related products share one availability query.
+  const [mainWithRental, ...relatedWithRental] = await attachRentalStatus([
+    toProductDto(row),
+    ...relatedRows.map(toProductDto),
+  ]);
+
   return {
     product: {
-      ...toProductDto(row),
+      ...mainWithRental,
       washingInstructions: row.washingInstructions ?? undefined,
       brandSizeChartImageUrl: row.brandSizeChartImageUrl ?? undefined,
     },
@@ -317,6 +324,6 @@ export async function getProductDetailById(
     reviews: reviewList,
     averageRating,
     reviewCount,
-    relatedProducts: relatedRows.map(toProductDto),
+    relatedProducts: relatedWithRental,
   };
 }

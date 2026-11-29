@@ -3,12 +3,12 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { sql } from "drizzle-orm";
 import { db, pgClient } from "./index";
+import { buildAdjustedRentalPrices } from "./rental-pricing";
 import {
   attributeGroups,
   attributeValues,
   brands,
   categories,
-  occasions,
   products,
 } from "./schema";
 import type { MenuFilterData, Product } from "@/types/store";
@@ -60,52 +60,6 @@ function sortCategoriesTopologically(
 
   return result;
 }
-
-const DEFAULT_OCCASIONS = [
-  {
-    slug: "di-tiec-cuoi",
-    name: "Đi tiệc cưới",
-    description: "Đầm dạ hội, đầm midi thanh lịch và sang trọng cho tiệc cưới.",
-    icon: "sparkles",
-    sortOrder: 1,
-  },
-  {
-    slug: "di-bien-du-lich",
-    name: "Đi biển / Du lịch",
-    description: "Đầm maxi bay bổng, chất liệu thoáng mát, lên hình nổi bật.",
-    icon: "sun",
-    sortOrder: 2,
-  },
-  {
-    slug: "hen-ho-cafe",
-    name: "Hẹn hò / Cafe",
-    description: "Set đồ nữ tính, nhẹ nhàng, trẻ trung cho buổi hẹn cuối tuần.",
-    icon: "coffee",
-    sortOrder: 3,
-  },
-  {
-    slug: "su-kien-gala",
-    name: "Sự kiện / Gala",
-    description:
-      "Thiết kế nổi bật, tôn dáng cho tiệc tối và sự kiện quan trọng.",
-    icon: "crown",
-    sortOrder: 4,
-  },
-  {
-    slug: "cong-so-gap-doi-tac",
-    name: "Công sở / Gặp đối tác",
-    description: "Thanh lịch, chỉn chu nhưng vẫn tinh tế và hiện đại.",
-    icon: "briefcase",
-    sortOrder: 5,
-  },
-  {
-    slug: "chup-anh-ky-yeu",
-    name: "Chụp ảnh / Kỷ yếu",
-    description: "Áo dài, sườn xám và trang phục thiết kế ăn ảnh.",
-    icon: "camera",
-    sortOrder: 6,
-  },
-];
 
 async function seed() {
   console.log("Reading JSON data files...");
@@ -235,6 +189,8 @@ async function seed() {
     uniqueProductsMap.set(item.id, item);
   }
   const uniqueProducts = Array.from(uniqueProductsMap.values());
+  // Rental prices are rescaled to 150k - 200k / day (see db/rental-pricing.ts).
+  const adjustedPrices = buildAdjustedRentalPrices(uniqueProducts);
   console.log(
     `Seeding ${uniqueProducts.length} unique products (from ${productsFile.items.length} raw items)...`,
   );
@@ -254,8 +210,9 @@ async function seed() {
           madeIn: p.madeIn?.trim() || null,
           salePrice: p.salePrice ?? null,
           originalPrice: p.originalPrice ?? null,
-          rentalPrice: p.rentalPrice ?? 0,
-          originalRentalPrice: p.originalRentalPrice ?? null,
+          rentalPrice: adjustedPrices.get(p.id)?.rentalPrice ?? 0,
+          originalRentalPrice:
+            adjustedPrices.get(p.id)?.originalRentalPrice ?? null,
           depositPrice: p.depositPrice ?? null,
           costPrice: p.costPrice ?? null,
           canBeRented: p.canBeRented ?? true,
@@ -303,20 +260,7 @@ async function seed() {
       });
   }
 
-  // 5. Seed Default Occasions for Outfit Styling
-  console.log(`Seeding ${DEFAULT_OCCASIONS.length} default occasions...`);
-  await db
-    .insert(occasions)
-    .values(DEFAULT_OCCASIONS)
-    .onConflictDoUpdate({
-      target: occasions.slug,
-      set: {
-        name: sql`excluded.name`,
-        description: sql`excluded.description`,
-        icon: sql`excluded.icon`,
-        sortOrder: sql`excluded.sort_order`,
-      },
-    });
+  // Occasions & outfits are owned by `npm run db:seed-outfits`.
 
   console.log("Seed completed successfully!");
 }

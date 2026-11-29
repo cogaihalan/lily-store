@@ -2,19 +2,42 @@
 
 import { useEffect, useSyncExternalStore } from "react";
 import Link from "next/link";
-import { Minus, Plus, ShoppingBag, Trash2, X } from "lucide-react";
+import { CalendarDays, Minus, Plus, ShoppingBag, Trash2, X } from "lucide-react";
+import { useStartRentalCheckout } from "@/hooks/use-start-rental-checkout";
 import { formatVND } from "@/lib/constants";
-import { useCartStore } from "@/stores/use-cart-store";
+import {
+  DEFAULT_RENTAL_DAYS,
+  RENTAL_DURATIONS,
+  formatDateVN,
+  isValidIsoDate,
+  quoteRental,
+  rentalEndDate,
+} from "@/lib/rental";
+import { getCartLineTotal, useCartStore } from "@/stores/use-cart-store";
+import type { CartItem } from "@/types/store";
 
 const emptySubscribe = () => () => {};
+
+/** A rent line is ready to order once it has a valid start date. */
+function getRentLineIssue(item: CartItem): string | null {
+  if (!item.startDate || !isValidIsoDate(item.startDate)) {
+    return "Vui lòng chọn ngày bắt đầu thuê.";
+  }
+  if (item.availableFrom && item.startDate < item.availableFrom) {
+    return `Sản phẩm đang được thuê, có thể thuê từ ${formatDateVN(item.availableFrom)}.`;
+  }
+  return null;
+}
 
 export function MiniCartDrawer() {
   const isOpen = useCartStore((s) => s.isOpen);
   const storeItems = useCartStore((s) => s.items);
   const closeCart = useCartStore((s) => s.closeCart);
   const updateQuantity = useCartStore((s) => s.updateQuantity);
+  const setRentalOptions = useCartStore((s) => s.setRentalOptions);
   const removeItem = useCartStore((s) => s.removeItem);
   const clearCart = useCartStore((s) => s.clearCart);
+  const { startCheckout } = useStartRentalCheckout();
 
   const hydrated = useSyncExternalStore(
     emptySubscribe,
@@ -35,7 +58,24 @@ export function MiniCartDrawer() {
   }, [isOpen, closeCart]);
 
   const totalItems = items.reduce((sum, i) => sum + i.quantity, 0);
-  const subtotal = items.reduce((sum, i) => sum + i.unitPrice * i.quantity, 0);
+  const subtotal = items.reduce((sum, i) => sum + getCartLineTotal(i), 0);
+  const rentItems = items.filter((i) => i.mode === "rent");
+  const rentBlocked = rentItems.some((i) => getRentLineIssue(i) !== null);
+
+  const handleRentCheckout = () => {
+    if (rentItems.length === 0 || rentBlocked) return;
+    startCheckout({
+      fromCart: true,
+      lines: rentItems.map((item) => ({
+        productId: item.productId,
+        name: item.name,
+        imageUrl: item.imageUrl,
+        pricePerDay: item.unitPrice,
+        days: item.rentalDays ?? DEFAULT_RENTAL_DAYS,
+        startDate: item.startDate as string,
+      })),
+    });
+  };
 
   return (
     <>
@@ -100,78 +140,152 @@ export function MiniCartDrawer() {
             </div>
           ) : (
             <ul className="space-y-4">
-              {items.map((item) => (
-                <li
-                  key={item.key}
-                  className="flex gap-3.5 rounded-xl border border-pink-border/70 bg-pink-surface/40 p-3"
-                >
-                  <div className="h-24 w-18 shrink-0 overflow-hidden rounded-lg border border-pink-border/60 bg-white">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={item.imageUrl}
-                      alt={item.name}
-                      className="h-full w-full object-cover"
-                    />
-                  </div>
-                  <div className="flex min-w-0 flex-1 flex-col justify-between">
-                    <div>
-                      <div className="mb-1 flex items-center justify-between gap-2">
-                        <span
-                          className={`inline-flex items-center rounded-full px-2 py-0.5 text-[10px] font-bold uppercase ${
-                            item.mode === "rent"
-                              ? "bg-pink-primary/15 text-pink-primary"
-                              : "bg-amber-100 text-amber-800"
-                          }`}
-                        >
-                          {item.mode === "rent" ? "Thuê đồ" : "Mua sản phẩm"}
-                        </span>
-                        <button
-                          type="button"
-                          onClick={() => removeItem(item.key)}
-                          className="text-pink-text/60 transition-colors hover:text-red-500"
-                          aria-label={`Xóa ${item.name}`}
-                        >
-                          <Trash2 className="h-4 w-4" />
-                        </button>
-                      </div>
-                      <p className="line-clamp-2 text-xs font-semibold text-foreground">
-                        {item.name}
-                      </p>
-                    </div>
+              {items.map((item) => {
+                const isRent = item.mode === "rent";
+                const days = item.rentalDays ?? DEFAULT_RENTAL_DAYS;
+                const quote = quoteRental(item.unitPrice, days);
+                const issue = isRent ? getRentLineIssue(item) : null;
 
-                    <div className="mt-2 flex items-center justify-between">
-                      <span className="text-sm font-bold text-pink-primary">
-                        {formatVND(item.unitPrice)}
-                      </span>
-                      <div className="flex items-center rounded-lg border border-pink-border bg-white">
-                        <button
-                          type="button"
-                          onClick={() =>
-                            updateQuantity(item.key, item.quantity - 1)
-                          }
-                          className="p-1 text-pink-text hover:text-pink-primary"
-                          aria-label="Giảm số lượng"
-                        >
-                          <Minus className="h-3.5 w-3.5" />
-                        </button>
-                        <span className="min-w-7 text-center text-xs font-semibold">
-                          {item.quantity}
-                        </span>
-                        <button
-                          type="button"
-                          onClick={() =>
-                            updateQuantity(item.key, item.quantity + 1)
-                          }
-                          className="p-1 text-pink-text hover:text-pink-primary"
-                          aria-label="Tăng số lượng"
-                        >
-                          <Plus className="h-3.5 w-3.5" />
-                        </button>
-                      </div>
+                return (
+                  <li
+                    key={item.key}
+                    className="flex gap-3.5 rounded-xl border border-pink-border/70 bg-pink-surface/40 p-3"
+                  >
+                    <div className="h-24 w-18 shrink-0 overflow-hidden rounded-lg border border-pink-border/60 bg-white">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={item.imageUrl}
+                        alt={item.name}
+                        className="h-full w-full object-cover object-top"
+                      />
                     </div>
-                  </div>
-                </li>
-              ))}
+                    <div className="flex min-w-0 flex-1 flex-col justify-between">
+                      <div>
+                        <div className="mb-1 flex items-center justify-between gap-2">
+                          <span
+                            className={`inline-flex items-center rounded-full px-2 py-0.5 text-[10px] font-bold uppercase ${
+                              isRent
+                                ? "bg-pink-primary/15 text-pink-primary"
+                                : "bg-amber-100 text-amber-800"
+                            }`}
+                          >
+                            {isRent ? "Thuê đồ" : "Mua sản phẩm"}
+                          </span>
+                          <button
+                            type="button"
+                            onClick={() => removeItem(item.key)}
+                            className="text-pink-text/60 transition-colors hover:text-red-500"
+                            aria-label={`Xóa ${item.name}`}
+                          >
+                            <Trash2 className="h-4 w-4" />
+                          </button>
+                        </div>
+                        <p className="line-clamp-2 text-xs font-semibold text-foreground">
+                          {item.name}
+                        </p>
+                      </div>
+
+                      {isRent ? (
+                        <div className="mt-2 space-y-2">
+                          <div
+                            className="grid grid-cols-3 gap-1"
+                            role="radiogroup"
+                            aria-label="Số ngày thuê"
+                          >
+                            {RENTAL_DURATIONS.map((option) => (
+                              <button
+                                key={option.days}
+                                type="button"
+                                role="radio"
+                                aria-checked={days === option.days}
+                                onClick={() =>
+                                  setRentalOptions(item.key, { days: option.days })
+                                }
+                                className={`cursor-pointer rounded-lg border px-1 py-1 text-[11px] font-bold transition-colors ${
+                                  days === option.days
+                                    ? "border-pink-primary bg-pink-primary text-white"
+                                    : "border-pink-border bg-white text-pink-text hover:border-pink-primary"
+                                }`}
+                              >
+                                {option.days} ngày
+                              </button>
+                            ))}
+                          </div>
+
+                          <label className="flex items-center gap-1.5 text-[11px] text-foreground/70">
+                            <CalendarDays className="h-3 w-3 shrink-0 text-pink-primary" />
+                            <input
+                              type="date"
+                              value={item.startDate ?? ""}
+                              min={item.availableFrom}
+                              onChange={(e) =>
+                                setRentalOptions(item.key, {
+                                  startDate: e.target.value || null,
+                                })
+                              }
+                              aria-label={`Ngày bắt đầu thuê ${item.name}`}
+                              className="min-w-0 flex-1 rounded-md border border-pink-border bg-white px-1.5 py-0.5 text-[11px] text-foreground focus:border-pink-primary focus:outline-none"
+                            />
+                          </label>
+
+                          {item.startDate && isValidIsoDate(item.startDate) && (
+                            <p className="text-[11px] text-foreground/60">
+                              Trả đồ: {formatDateVN(rentalEndDate(item.startDate, days))}
+                            </p>
+                          )}
+                          {issue && (
+                            <p className="text-[11px] font-medium text-rose-600">
+                              {issue}
+                            </p>
+                          )}
+
+                          <div className="flex items-baseline justify-between">
+                            <span className="text-[11px] text-foreground/55">
+                              {formatVND(item.unitPrice)} x {days} ngày
+                              {quote.discount > 0 &&
+                                ` - ${formatVND(quote.discount)}`}
+                            </span>
+                            <span className="text-sm font-bold text-pink-primary">
+                              {formatVND(quote.total)}
+                            </span>
+                          </div>
+                        </div>
+                      ) : (
+                        <div className="mt-2 flex items-center justify-between">
+                          <span className="text-sm font-bold text-pink-primary">
+                            {formatVND(item.unitPrice)}
+                          </span>
+                          <div className="flex items-center rounded-lg border border-pink-border bg-white">
+                            <button
+                              type="button"
+                              onClick={() =>
+                                updateQuantity(item.key, item.quantity - 1)
+                              }
+                              className="p-1 text-pink-text hover:text-pink-primary"
+                              aria-label="Giảm số lượng"
+                            >
+                              <Minus className="h-3.5 w-3.5" />
+                            </button>
+                            <span className="min-w-7 text-center text-xs font-semibold">
+                              {item.quantity}
+                            </span>
+                            <button
+                              type="button"
+                              onClick={() =>
+                                updateQuantity(item.key, item.quantity + 1)
+                              }
+                              className="p-1 text-pink-text hover:text-pink-primary"
+                              aria-label="Tăng số lượng"
+                            >
+                              <Plus className="h-3.5 w-3.5" />
+                            </button>
+                          </div>
+                        </div>
+                      )}
+                    </div>
+                  </li>
+                );
+              })}
             </ul>
           )}
         </div>
@@ -195,14 +309,30 @@ export function MiniCartDrawer() {
               >
                 Xóa hết
               </button>
-              <button
-                type="button"
-                onClick={closeCart}
-                className="flex-1 rounded-xl bg-pink-primary px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-pink-primary-hover"
-              >
-                Tiếp tục đặt hàng
-              </button>
+              {rentItems.length > 0 ? (
+                <button
+                  type="button"
+                  onClick={handleRentCheckout}
+                  disabled={rentBlocked}
+                  className="flex-1 cursor-pointer rounded-xl bg-pink-primary px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-pink-primary-hover disabled:cursor-not-allowed disabled:opacity-50"
+                >
+                  Đặt thuê ({rentItems.length} món)
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={closeCart}
+                  className="flex-1 rounded-xl bg-pink-primary px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-pink-primary-hover"
+                >
+                  Tiếp tục đặt hàng
+                </button>
+              )}
             </div>
+            {rentItems.length > 0 && (
+              <p className="mt-2 text-center text-[11px] text-foreground/55">
+                Đặt thuê yêu cầu đăng nhập.
+              </p>
+            )}
           </div>
         )}
       </aside>

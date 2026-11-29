@@ -7,6 +7,7 @@ import { Header } from "@/components/layout/Header";
 import { InstagramFloatingWidget } from "@/components/layout/InstagramFloatingWidget";
 import { MiniCartDrawer } from "@/components/layout/MiniCartDrawer";
 import { LiquidationModal } from "@/components/liquidation/LiquidationModal";
+import { RentalCheckoutDialog } from "@/components/rental/RentalCheckoutDialog";
 import { StylistChatbotWidget } from "@/components/stylist/StylistChatbotWidget";
 import "./globals.css";
 
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Footer />
         <MiniCartDrawer />
         <LiquidationModal />
+        <RentalCheckoutDialog />
         <AuthModal />
         <EmailConfirmationWatcher />
         <StylistChatbotWidget />

@@ -5,7 +5,6 @@ import Link from "next/link";
 import {
   ChevronDown,
   ChevronRight,
-  Menu,
   Search,
   Sparkles,
   X,

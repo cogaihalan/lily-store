@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { ChevronDown, LogOut, User as UserIcon } from "lucide-react";
+import { CalendarDays, ChevronDown, LogOut, User as UserIcon } from "lucide-react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useSupabaseUser } from "@/hooks/use-supabase-user";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
@@ -108,6 +109,14 @@ export function AuthButton() {
               </p>
             )}
           </div>
+          <Link
+            href="/account/rentals"
+            onClick={() => setMenuOpen(false)}
+            className="mt-1 flex w-full items-center gap-2 rounded-xl px-3 py-2 text-xs font-semibold text-pink-text transition-colors hover:bg-pink-soft/60 hover:text-pink-primary"
+          >
+            <CalendarDays className="h-3.5 w-3.5" />
+            <span>Đơn thuê của tôi</span>
+          </Link>
           <button
             type="button"
             onClick={handleSignOut}
