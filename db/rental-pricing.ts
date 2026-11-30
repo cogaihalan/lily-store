@@ -1,18 +1,19 @@
 /**
  * Rescales product prices so that:
  * - `rentalPrice` stays in 150k - 200k / day (10k steps).
- * - `originalPrice`, `salePrice`, and `depositPrice` sit ~15% - 20% above
- *   `rentalPrice` (5k steps, e.g. 150k -> 175k, 200k -> 240k).
+ * - `originalPrice`, `salePrice`, and `depositPrice` sit in 800k - 1,800k
+ *   (50k steps), so `rentalPrice` is strictly 10% - 20% of them
+ *   (specifically 11.1% - 18.75%).
  *
  * Products keep their relative order by percentile rank.
  */
 export const MIN_RENTAL_PRICE = 150_000;
 export const MAX_RENTAL_PRICE = 200_000;
+export const MIN_ORIGINAL_PRICE = 800_000;
+export const MAX_ORIGINAL_PRICE = 1_800_000;
 
 const RENTAL_STEP = 10_000;
-const MARKUP_STEP = 5_000;
-const MIN_MARKUP_RATIO = 1.15;
-const MAX_MARKUP_RATIO = 1.2;
+const RETAIL_STEP = 50_000;
 
 function roundToStep(value: number, step: number): number {
   return Math.round(value / step) * step;
@@ -65,21 +66,16 @@ export function buildAdjustedRentalPrices(
       RENTAL_STEP,
     );
 
-    // Retail & deposit sit 15% - 20% above rentalPrice.
-    const ratio =
-      MIN_MARKUP_RATIO + percentile * (MAX_MARKUP_RATIO - MIN_MARKUP_RATIO);
-    const minAllowed =
-      Math.ceil((rentalPrice * MIN_MARKUP_RATIO) / MARKUP_STEP) * MARKUP_STEP;
-    const maxAllowed =
-      Math.floor((rentalPrice * MAX_MARKUP_RATIO) / MARKUP_STEP) * MARKUP_STEP;
-    const adjustedRetail = Math.min(
-      maxAllowed,
-      Math.max(minAllowed, roundToStep(rentalPrice * ratio, MARKUP_STEP)),
+    // Retail & deposit sit at ~5.3x - 9x of rentalPrice (rental is 11.1% - 18.75%).
+    const retailPrice = roundToStep(
+      MIN_ORIGINAL_PRICE +
+        percentile * (MAX_ORIGINAL_PRICE - MIN_ORIGINAL_PRICE),
+      RETAIL_STEP,
     );
 
-    const originalPrice = adjustedRetail;
-    const salePrice = adjustedRetail;
-    const depositPrice = adjustedRetail;
+    const originalPrice = retailPrice;
+    const salePrice = retailPrice;
+    const depositPrice = retailPrice;
 
     // Keep the "was / now" ratio for items that had a struck-through rental price.
     let originalRentalPrice: number | null = null;
