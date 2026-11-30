@@ -1,17 +1,18 @@
 "use client";
 
-import { useEffect, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { CalendarDays, Minus, Plus, ShoppingBag, Trash2, X } from "lucide-react";
+import { RentalCalendarDialog } from "@/components/rental/RentalCalendarDialog";
 import { useStartRentalCheckout } from "@/hooks/use-start-rental-checkout";
 import { formatVND } from "@/lib/constants";
 import {
   DEFAULT_RENTAL_DAYS,
-  RENTAL_DURATIONS,
   formatDateVN,
   isValidIsoDate,
   quoteRental,
   rentalEndDate,
+  type ProductRentalStatus,
 } from "@/lib/rental";
 import { getCartLineTotal, useCartStore } from "@/stores/use-cart-store";
 import type { CartItem } from "@/types/store";
@@ -21,7 +22,7 @@ const emptySubscribe = () => () => {};
 /** A rent line is ready to order once it has a valid start date. */
 function getRentLineIssue(item: CartItem): string | null {
   if (!item.startDate || !isValidIsoDate(item.startDate)) {
-    return "Vui lòng chọn ngày bắt đầu thuê.";
+    return "Vui lòng chọn lịch thuê.";
   }
   if (item.availableFrom && item.startDate < item.availableFrom) {
     return `Sản phẩm đang được thuê, có thể thuê từ ${formatDateVN(item.availableFrom)}.`;
@@ -39,15 +40,22 @@ export function MiniCartDrawer() {
   const clearCart = useCartStore((s) => s.clearCart);
   const { startCheckout } = useStartRentalCheckout();
 
+  // Calendar dialog state for editing a rent item's schedule from the cart
+  const [calendarItem, setCalendarItem] = useState<CartItem | null>(null);
+  const [calendarStatus, setCalendarStatus] =
+    useState<ProductRentalStatus | null>(null);
+  const [calendarLoading, setCalendarLoading] = useState(false);
+  const [calendarError, setCalendarError] = useState<string | null>(null);
+
   const hydrated = useSyncExternalStore(
     emptySubscribe,
     () => true,
-    () => false
+    () => false,
   );
   const items = hydrated ? storeItems : [];
 
   useEffect(() => {
-    if (!isOpen) return;
+    if (!isOpen || calendarItem) return;
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") closeCart();
     };
@@ -55,7 +63,32 @@ export function MiniCartDrawer() {
     return () => {
       window.removeEventListener("keydown", onKeyDown);
     };
-  }, [isOpen, closeCart]);
+  }, [isOpen, calendarItem, closeCart]);
+
+  const openCalendarForItem = async (item: CartItem) => {
+    setCalendarItem(item);
+    setCalendarStatus(null);
+    setCalendarError(null);
+    setCalendarLoading(true);
+    try {
+      const res = await fetch(`/api/products/${item.productId}/availability`);
+      const data = (await res.json().catch(() => ({}))) as {
+        rental?: ProductRentalStatus;
+        error?: string;
+      };
+      if (!res.ok || !data.rental) {
+        setCalendarError(
+          data.error ?? "Không thể tải lịch thuê, vui lòng thử lại.",
+        );
+        return;
+      }
+      setCalendarStatus(data.rental);
+    } catch {
+      setCalendarError("Lỗi kết nối, vui lòng thử lại sau.");
+    } finally {
+      setCalendarLoading(false);
+    }
+  };
 
   const totalItems = items.reduce((sum, i) => sum + i.quantity, 0);
   const subtotal = items.reduce((sum, i) => sum + getCartLineTotal(i), 0);
@@ -145,6 +178,11 @@ export function MiniCartDrawer() {
                 const days = item.rentalDays ?? DEFAULT_RENTAL_DAYS;
                 const quote = quoteRental(item.unitPrice, days);
                 const issue = isRent ? getRentLineIssue(item) : null;
+                const hasValidStart =
+                  Boolean(item.startDate) && isValidIsoDate(item.startDate);
+                const endDate = hasValidStart
+                  ? rentalEndDate(item.startDate as string, days)
+                  : "";
 
                 return (
                   <li
@@ -186,53 +224,27 @@ export function MiniCartDrawer() {
                       </div>
 
                       {isRent ? (
-                        <div className="mt-2 space-y-2">
-                          <div
-                            className="grid grid-cols-3 gap-1"
-                            role="radiogroup"
-                            aria-label="Số ngày thuê"
+                        <div className="mt-2 space-y-1.5">
+                          <button
+                            type="button"
+                            onClick={() => openCalendarForItem(item)}
+                            className="flex w-full cursor-pointer items-center justify-between gap-2 rounded-lg border border-pink-border bg-white px-2.5 py-1.5 text-left text-[11px] transition-colors hover:border-pink-primary hover:bg-pink-soft/40"
                           >
-                            {RENTAL_DURATIONS.map((option) => (
-                              <button
-                                key={option.days}
-                                type="button"
-                                role="radio"
-                                aria-checked={days === option.days}
-                                onClick={() =>
-                                  setRentalOptions(item.key, { days: option.days })
-                                }
-                                className={`cursor-pointer rounded-lg border px-1 py-1 text-[11px] font-bold transition-colors ${
-                                  days === option.days
-                                    ? "border-pink-primary bg-pink-primary text-white"
-                                    : "border-pink-border bg-white text-pink-text hover:border-pink-primary"
-                                }`}
-                              >
-                                {option.days} ngày
-                              </button>
-                            ))}
-                          </div>
+                            <span className="flex min-w-0 items-center gap-1.5 text-foreground/80">
+                              <CalendarDays className="h-3.5 w-3.5 shrink-0 text-pink-primary" />
+                              <span className="truncate font-medium">
+                                {hasValidStart
+                                  ? days === 1
+                                    ? `${formatDateVN(item.startDate as string)} (1 ngày)`
+                                    : `${formatDateVN(item.startDate as string)} → ${formatDateVN(endDate)} (${days} ngày)`
+                                  : "Chọn ngày trên lịch"}
+                              </span>
+                            </span>
+                            <span className="shrink-0 font-bold text-pink-primary">
+                              {hasValidStart ? "Đổi lịch" : "Chọn"}
+                            </span>
+                          </button>
 
-                          <label className="flex items-center gap-1.5 text-[11px] text-foreground/70">
-                            <CalendarDays className="h-3 w-3 shrink-0 text-pink-primary" />
-                            <input
-                              type="date"
-                              value={item.startDate ?? ""}
-                              min={item.availableFrom}
-                              onChange={(e) =>
-                                setRentalOptions(item.key, {
-                                  startDate: e.target.value || null,
-                                })
-                              }
-                              aria-label={`Ngày bắt đầu thuê ${item.name}`}
-                              className="min-w-0 flex-1 rounded-md border border-pink-border bg-white px-1.5 py-0.5 text-[11px] text-foreground focus:border-pink-primary focus:outline-none"
-                            />
-                          </label>
-
-                          {item.startDate && isValidIsoDate(item.startDate) && (
-                            <p className="text-[11px] text-foreground/60">
-                              Trả đồ: {formatDateVN(rentalEndDate(item.startDate, days))}
-                            </p>
-                          )}
                           {issue && (
                             <p className="text-[11px] font-medium text-rose-600">
                               {issue}
@@ -241,9 +253,12 @@ export function MiniCartDrawer() {
 
                           <div className="flex items-baseline justify-between">
                             <span className="text-[11px] text-foreground/55">
-                              {formatVND(item.unitPrice)} x {days} ngày
-                              {quote.discount > 0 &&
-                                ` - ${formatVND(quote.discount)}`}
+                              {formatVND(item.unitPrice)} × {days} ngày
+                              {quote.discount > 0 && (
+                                <span className="ml-1 font-semibold text-emerald-600">
+                                  -{formatVND(quote.discount)}
+                                </span>
+                              )}
                             </span>
                             <span className="text-sm font-bold text-pink-primary">
                               {formatVND(quote.total)}
@@ -336,6 +351,27 @@ export function MiniCartDrawer() {
           </div>
         )}
       </aside>
+
+      {/* Reusable calendar dialog (z-70, sits above the cart drawer) */}
+      <RentalCalendarDialog
+        open={Boolean(calendarItem)}
+        onClose={() => setCalendarItem(null)}
+        productName={calendarItem?.name ?? ""}
+        pricePerDay={calendarItem?.unitPrice ?? 0}
+        status={calendarStatus}
+        loading={calendarLoading}
+        error={calendarError}
+        initialStartDate={calendarItem?.startDate ?? null}
+        initialDays={calendarItem?.rentalDays ?? DEFAULT_RENTAL_DAYS}
+        onConfirm={({ startDate, days }) => {
+          if (!calendarItem) return;
+          setRentalOptions(calendarItem.key, {
+            startDate,
+            days,
+            availableFrom: calendarStatus?.availableFrom,
+          });
+        }}
+      />
     </>
   );
 }

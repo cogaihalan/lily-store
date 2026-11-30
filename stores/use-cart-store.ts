@@ -14,6 +14,7 @@ export interface RentalOptions {
   days?: RentalDays;
   /** First rental day, `YYYY-MM-DD`. */
   startDate?: string | null;
+  availableFrom?: string;
 }
 
 interface CartStoreState {
@@ -122,6 +123,7 @@ export const useCartStore = create<CartStoreState>()(
                     options.startDate !== undefined
                       ? options.startDate
                       : item.startDate,
+                  availableFrom: options.availableFrom ?? item.availableFrom,
                 }
               : item,
           ),

@@ -5,7 +5,12 @@ import {
   getUserRentals,
   type RentalRequestItem,
 } from "@/lib/db/rentals";
-import { isRentalDays, isValidIsoDate } from "@/lib/rental";
+import {
+  MAX_RENTAL_DAYS,
+  MIN_RENTAL_DAYS,
+  isRentalDays,
+  isValidIsoDate,
+} from "@/lib/rental";
 import { requireUser } from "@/lib/supabase/require-user";
 import { syncSupabaseUserToDb } from "@/lib/supabase/sync-user";
 
@@ -77,7 +82,10 @@ export async function POST(request: NextRequest) {
     }
     if (!isRentalDays(days)) {
       return NextResponse.json(
-        { error: "Số ngày thuê chỉ có thể là 1, 3 hoặc 7 ngày", productId },
+        {
+          error: `Số ngày thuê cần từ ${MIN_RENTAL_DAYS} đến ${MAX_RENTAL_DAYS} ngày`,
+          productId,
+        },
         { status: 400 },
       );
     }

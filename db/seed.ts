@@ -208,12 +208,14 @@ async function seed() {
           brandId: p.brandId ?? null,
           attributeSets: p.attributeSets ?? [],
           madeIn: p.madeIn?.trim() || null,
-          salePrice: p.salePrice ?? null,
-          originalPrice: p.originalPrice ?? null,
+          salePrice: adjustedPrices.get(p.id)?.salePrice ?? p.salePrice ?? null,
+          originalPrice:
+            adjustedPrices.get(p.id)?.originalPrice ?? p.originalPrice ?? null,
           rentalPrice: adjustedPrices.get(p.id)?.rentalPrice ?? 0,
           originalRentalPrice:
             adjustedPrices.get(p.id)?.originalRentalPrice ?? null,
-          depositPrice: p.depositPrice ?? null,
+          depositPrice:
+            adjustedPrices.get(p.id)?.depositPrice ?? p.depositPrice ?? null,
           costPrice: p.costPrice ?? null,
           canBeRented: p.canBeRented ?? true,
           allowToPurchasing: p.allowToPurchasing ?? false,

@@ -11,16 +11,22 @@
 // ---------------------------------------------------------------------------
 
 /**
- * Rental durations. `rentalPrice` on a product is the price PER DAY;
- * longer rentals get a flat discount on the total.
+ * Rental duration tiers & quick presets.
+ * Customers can rent for any number of days (1..MAX_RENTAL_DAYS):
+ * - 1-2 days: no discount
+ * - 3-6 days: -20,000đ
+ * - 7+ days:  -50,000đ
  */
+export const MIN_RENTAL_DAYS = 1;
+export const MAX_RENTAL_DAYS = 30;
+
 export const RENTAL_DURATIONS = [
   { days: 1, discount: 0 },
   { days: 3, discount: 20_000 },
   { days: 7, discount: 50_000 },
 ] as const;
 
-export type RentalDays = (typeof RENTAL_DURATIONS)[number]["days"];
+export type RentalDays = number;
 
 export const DEFAULT_RENTAL_DAYS: RentalDays = 1;
 
@@ -28,11 +34,18 @@ export const DEFAULT_RENTAL_DAYS: RentalDays = 1;
 export const MAX_ADVANCE_BOOKING_DAYS = 365;
 
 export function isRentalDays(value: unknown): value is RentalDays {
-  return RENTAL_DURATIONS.some((d) => d.days === value);
+  return (
+    typeof value === "number" &&
+    Number.isInteger(value) &&
+    value >= MIN_RENTAL_DAYS &&
+    value <= MAX_RENTAL_DAYS
+  );
 }
 
 export function getRentalDiscount(days: RentalDays): number {
-  return RENTAL_DURATIONS.find((d) => d.days === days)?.discount ?? 0;
+  if (days >= 7) return 50_000;
+  if (days >= 3) return 20_000;
+  return 0;
 }
 
 export interface RentalQuote {
@@ -121,6 +134,13 @@ export function rentalEndDate(startDate: string, days: RentalDays): string {
   return addDays(startDate, days - 1);
 }
 
+/** Inclusive day count between two `YYYY-MM-DD` strings (`a === b` -> `1`). */
+export function daysBetweenInclusive(startDate: string, endDate: string): number {
+  const start = new Date(`${startDate}T00:00:00Z`).getTime();
+  const end = new Date(`${endDate}T00:00:00Z`).getTime();
+  return Math.round((end - start) / 86_400_000) + 1;
+}
+
 /** `2026-12-05` -> `05/12/2026` */
 export function formatDateVN(isoDate: string): string {
   const match = ISO_DATE_RE.exec(isoDate);
@@ -147,12 +167,38 @@ export interface BookedRange {
 }
 
 export interface ProductRentalStatus {
+  /** Today's date in Vietnam (`YYYY-MM-DD`), computed on the server. */
+  today: string;
   /** True when an active booking covers today. */
   isRented: boolean;
   /** First day a new rental can start (today when the product is free). */
   availableFrom: string;
   /** Current + upcoming booked ranges, ascending by start date. */
   bookedRanges: BookedRange[];
+}
+
+export type CalendarDayState = "past" | "wearing" | "booked" | "available";
+
+/**
+ * Classifies a calendar date for a product:
+ * - `wearing` (red): belongs to a rental currently in progress (covers `today`).
+ * - `booked` (orange): belongs to a future reservation (`startDate > today`).
+ * - `past`: before `today` and not part of the active rental.
+ * - `available` (white): free to book.
+ */
+export function getCalendarDayState(
+  isoDate: string,
+  status: ProductRentalStatus,
+): CalendarDayState {
+  for (const range of status.bookedRanges) {
+    if (range.startDate <= isoDate && isoDate <= range.endDate) {
+      const isActiveNow =
+        range.startDate <= status.today && status.today <= range.endDate;
+      return isActiveNow ? "wearing" : "booked";
+    }
+  }
+  if (isoDate < status.today) return "past";
+  return "available";
 }
 
 /**
@@ -182,6 +228,7 @@ export function computeRentalStatus(
   }
 
   return {
+    today,
     isRented: cursor !== today,
     availableFrom: cursor,
     bookedRanges,
